@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-11-28T17:43:43Z",
+ "updated_at": "2026-11-29T17:57:23Z",
  "simulado": false,
  "n_quiz": 0,
- "textos": 21121,
+ "textos": 22417,
  "figuras": [
   {
    "nombre": "Agustín Tosco",
@@ -50,7 +50,7 @@
    "sov": 0.0,
    "brecha": 0.0,
    "tono": null,
-   "n": 2
+   "n": 3
   },
   {
    "nombre": "Eduardo de Pedro",
@@ -138,7 +138,7 @@
    "sov": 0.0,
    "brecha": 0.0,
    "tono": null,
-   "n": 4
+   "n": 5
   },
   {
    "nombre": "Julián Domínguez",
@@ -146,7 +146,7 @@
    "sov": 0.0,
    "brecha": 0.0,
    "tono": null,
-   "n": 4
+   "n": 5
   },
   {
    "nombre": "Luis Zamora",
@@ -187,14 +187,6 @@
    "brecha": 0.0,
    "tono": null,
    "n": 1
-  },
-  {
-   "nombre": "María Eugenia Vidal",
-   "afinidad": 0.0,
-   "sov": 0.0,
-   "brecha": 0.0,
-   "tono": null,
-   "n": 5
   },
   {
    "nombre": "Nicolás Márquez",
@@ -306,7 +298,7 @@
    "sov": 0.1,
    "brecha": -0.1,
    "tono": null,
-   "n": 16
+   "n": 17
   },
   {
    "nombre": "Domingo Faustino Sarmiento",
@@ -355,6 +347,14 @@
    "brecha": -0.1,
    "tono": null,
    "n": 11
+  },
+  {
+   "nombre": "Hugo Moyano",
+   "afinidad": 0.0,
+   "sov": 0.1,
+   "brecha": -0.1,
+   "tono": null,
+   "n": 17
   },
   {
    "nombre": "Hugo Yasky",
@@ -418,7 +418,7 @@
    "sov": 0.1,
    "brecha": -0.1,
    "tono": null,
-   "n": 15
+   "n": 16
   },
   {
    "nombre": "Lisandro de la Torre",
@@ -426,7 +426,15 @@
    "sov": 0.1,
    "brecha": -0.1,
    "tono": null,
-   "n": 13
+   "n": 15
+  },
+  {
+   "nombre": "María Eugenia Vidal",
+   "afinidad": 0.0,
+   "sov": 0.1,
+   "brecha": -0.1,
+   "tono": null,
+   "n": 7
   },
   {
    "nombre": "Pablo Moyano",
@@ -498,31 +506,23 @@
    "sov": 0.2,
    "brecha": -0.2,
    "tono": null,
-   "n": 17
+   "n": 18
   },
   {
    "nombre": "Guillermo Moreno",
    "afinidad": 0.0,
    "sov": 0.2,
    "brecha": -0.2,
-   "tono": -19.3,
-   "n": 26
+   "tono": -14.8,
+   "n": 27
   },
   {
    "nombre": "Gustavo Valdés",
    "afinidad": 0.0,
    "sov": 0.2,
    "brecha": -0.2,
-   "tono": null,
-   "n": 18
-  },
-  {
-   "nombre": "Hugo Moyano",
-   "afinidad": 0.0,
-   "sov": 0.2,
-   "brecha": -0.2,
-   "tono": null,
-   "n": 17
+   "tono": 0.0,
+   "n": 26
   },
   {
    "nombre": "Juan Domingo Perón",
@@ -537,8 +537,8 @@
    "afinidad": 0.0,
    "sov": 0.2,
    "brecha": -0.2,
-   "tono": null,
-   "n": 18
+   "tono": -4.8,
+   "n": 21
   },
   {
    "nombre": "Leandro Santoro",
@@ -594,7 +594,7 @@
    "sov": 0.3,
    "brecha": -0.3,
    "tono": -2.6,
-   "n": 38
+   "n": 39
   },
   {
    "nombre": "Nicolás Avellaneda",
@@ -602,39 +602,39 @@
    "sov": 0.3,
    "brecha": -0.3,
    "tono": 0.0,
-   "n": 37
+   "n": 38
   },
   {
    "nombre": "Raúl Alfonsín",
    "afinidad": 0.0,
    "sov": 0.3,
    "brecha": -0.3,
-   "tono": 2.6,
-   "n": 38
+   "tono": 2.5,
+   "n": 40
   },
   {
    "nombre": "Rogelio Frigerio",
    "afinidad": 0.0,
    "sov": 0.3,
    "brecha": -0.3,
-   "tono": 5.9,
-   "n": 34
+   "tono": 5.2,
+   "n": 38
   },
   {
    "nombre": "Agustín Rossi",
    "afinidad": 0.0,
    "sov": 0.4,
    "brecha": -0.4,
-   "tono": -21.9,
-   "n": 41
+   "tono": -23.2,
+   "n": 43
   },
   {
    "nombre": "Carlos Sadir",
    "afinidad": 0.0,
    "sov": 0.4,
    "brecha": -0.4,
-   "tono": 16.0,
-   "n": 44
+   "tono": 15.3,
+   "n": 46
   },
   {
    "nombre": "Fernando Gray",
@@ -649,16 +649,16 @@
    "afinidad": 0.0,
    "sov": 0.4,
    "brecha": -0.4,
-   "tono": 15.2,
-   "n": 46
+   "tono": 16.4,
+   "n": 49
   },
   {
    "nombre": "Leandro N. Alem",
    "afinidad": 0.0,
    "sov": 0.4,
    "brecha": -0.4,
-   "tono": 7.1,
-   "n": 42
+   "tono": 8.9,
+   "n": 45
   },
   {
    "nombre": "Luis Petri",
@@ -673,8 +673,8 @@
    "afinidad": 0.0,
    "sov": 0.4,
    "brecha": -0.4,
-   "tono": -6.2,
-   "n": 48
+   "tono": -6.0,
+   "n": 50
   },
   {
    "nombre": "Sergio Uñac",
@@ -682,7 +682,7 @@
    "sov": 0.4,
    "brecha": -0.4,
    "tono": 0.0,
-   "n": 42
+   "n": 43
   },
   {
    "nombre": "Domingo Cavallo",
@@ -705,16 +705,16 @@
    "afinidad": 0.0,
    "sov": 0.5,
    "brecha": -0.5,
-   "tono": -14.8,
-   "n": 54
+   "tono": -15.5,
+   "n": 58
   },
   {
    "nombre": "Ignacio Torres",
    "afinidad": 0.0,
    "sov": 0.5,
    "brecha": -0.5,
-   "tono": -5.6,
-   "n": 53
+   "tono": -5.5,
+   "n": 54
   },
   {
    "nombre": "Osvaldo Jaldo",
@@ -722,31 +722,39 @@
    "sov": 0.5,
    "brecha": -0.5,
    "tono": 0.0,
-   "n": 55
+   "n": 57
+  },
+  {
+   "nombre": "Rodolfo Walsh",
+   "afinidad": 0.0,
+   "sov": 0.5,
+   "brecha": -0.5,
+   "tono": -30.7,
+   "n": 62
   },
   {
    "nombre": "Gustavo Sáenz",
    "afinidad": 0.0,
    "sov": 0.6,
    "brecha": -0.6,
-   "tono": -2.9,
-   "n": 71
+   "tono": -2.7,
+   "n": 73
   },
   {
    "nombre": "Hipólito Yrigoyen",
    "afinidad": 0.0,
    "sov": 0.6,
    "brecha": -0.6,
-   "tono": -9.4,
-   "n": 64
+   "tono": -9.2,
+   "n": 65
   },
   {
    "nombre": "Myriam Bregman",
    "afinidad": 0.0,
    "sov": 0.6,
    "brecha": -0.6,
-   "tono": -28.8,
-   "n": 66
+   "tono": -28.0,
+   "n": 68
   },
   {
    "nombre": "Ricardo Quintela",
@@ -754,79 +762,79 @@
    "sov": 0.6,
    "brecha": -0.6,
    "tono": 2.8,
-   "n": 71
-  },
-  {
-   "nombre": "Rodolfo Walsh",
-   "afinidad": 0.0,
-   "sov": 0.6,
-   "brecha": -0.6,
-   "tono": -31.2,
-   "n": 61
+   "n": 72
   },
   {
    "nombre": "Eva Perón",
    "afinidad": 0.0,
    "sov": 0.7,
    "brecha": -0.7,
-   "tono": 0.0,
-   "n": 77
+   "tono": 1.3,
+   "n": 78
   },
   {
    "nombre": "José Luis Espert",
    "afinidad": 0.0,
    "sov": 0.7,
    "brecha": -0.7,
-   "tono": -15.2,
-   "n": 79
+   "tono": -14.8,
+   "n": 81
   },
   {
    "nombre": "Manuel Belgrano",
    "afinidad": 0.0,
    "sov": 0.7,
    "brecha": -0.7,
-   "tono": 5.1,
-   "n": 78
+   "tono": 3.6,
+   "n": 83
   },
   {
    "nombre": "Mario Roberto Santucho",
    "afinidad": 0.0,
    "sov": 0.7,
    "brecha": -0.7,
-   "tono": -26.7,
-   "n": 75
+   "tono": -25.6,
+   "n": 78
   },
   {
    "nombre": "Miguel Ángel Pichetto",
    "afinidad": 0.0,
-   "sov": 0.8,
-   "brecha": -0.8,
-   "tono": -44.0,
-   "n": 84
+   "sov": 0.7,
+   "brecha": -0.7,
+   "tono": -43.5,
+   "n": 85
   },
   {
    "nombre": "Raúl Jalil",
    "afinidad": 0.0,
-   "sov": 0.8,
-   "brecha": -0.8,
+   "sov": 0.7,
+   "brecha": -0.7,
    "tono": 2.4,
    "n": 85
   },
   {
    "nombre": "Sandra Pettovello",
    "afinidad": 0.0,
-   "sov": 0.9,
-   "brecha": -0.9,
+   "sov": 0.8,
+   "brecha": -0.8,
    "tono": 0.0,
    "n": 97
   },
   {
    "nombre": "Mariano Moreno",
    "afinidad": 0.0,
+   "sov": 0.9,
+   "brecha": -0.9,
+   "tono": 8.5,
+   "n": 106
+  },
+  {
+   "nombre": "Marcela Pagano",
+   "afinidad": 0.0,
    "sov": 1.0,
    "brecha": -1.0,
-   "tono": 8.5,
-   "n": 105
+   "tono": -29.2,
+   "n": 120
   },
   {
    "nombre": "Néstor Kirchner",
@@ -841,47 +849,39 @@
    "afinidad": 0.0,
    "sov": 1.0,
    "brecha": -1.0,
-   "tono": 10.6,
-   "n": 104
+   "tono": 11.9,
+   "n": 109
   },
   {
    "nombre": "Claudio Vidal",
    "afinidad": 0.0,
    "sov": 1.1,
    "brecha": -1.1,
-   "tono": 7.5,
-   "n": 121
+   "tono": 7.1,
+   "n": 127
+  },
+  {
+   "nombre": "Federico Sturzenegger",
+   "afinidad": 0.0,
+   "sov": 1.1,
+   "brecha": -1.1,
+   "tono": -19.2,
+   "n": 130
   },
   {
    "nombre": "Juan Grabois",
    "afinidad": 0.0,
    "sov": 1.1,
    "brecha": -1.1,
-   "tono": -14.9,
-   "n": 121
-  },
-  {
-   "nombre": "Marcela Pagano",
-   "afinidad": 0.0,
-   "sov": 1.1,
-   "brecha": -1.1,
-   "tono": -30.1,
-   "n": 116
+   "tono": -16.8,
+   "n": 125
   },
   {
    "nombre": "Martín Menem",
    "afinidad": 0.0,
    "sov": 1.1,
    "brecha": -1.1,
-   "tono": -23.0,
-   "n": 122
-  },
-  {
-   "nombre": "Federico Sturzenegger",
-   "afinidad": 0.0,
-   "sov": 1.2,
-   "brecha": -1.2,
-   "tono": -18.1,
+   "tono": -22.8,
    "n": 127
   },
   {
@@ -889,31 +889,23 @@
    "afinidad": 0.0,
    "sov": 1.2,
    "brecha": -1.2,
-   "tono": -15.9,
-   "n": 132
+   "tono": -16.9,
+   "n": 136
   },
   {
    "nombre": "Alberto Fernández",
    "afinidad": 0.0,
    "sov": 1.3,
    "brecha": -1.3,
-   "tono": -16.9,
-   "n": 142
+   "tono": -16.2,
+   "n": 148
   },
   {
    "nombre": "Lilia Lemoine",
    "afinidad": 0.0,
    "sov": 1.3,
    "brecha": -1.3,
-   "tono": -27.9,
-   "n": 140
-  },
-  {
-   "nombre": "Manuel Adorni",
-   "afinidad": 0.0,
-   "sov": 1.3,
-   "brecha": -1.3,
-   "tono": -28.3,
+   "tono": -26.9,
    "n": 145
   },
   {
@@ -921,136 +913,144 @@
    "afinidad": 0.0,
    "sov": 1.3,
    "brecha": -1.3,
-   "tono": 5.7,
-   "n": 142
+   "tono": 5.9,
+   "n": 153
+  },
+  {
+   "nombre": "Manuel Adorni",
+   "afinidad": 0.0,
+   "sov": 1.4,
+   "brecha": -1.4,
+   "tono": -26.1,
+   "n": 161
   },
   {
    "nombre": "Maximiliano Pullaro",
    "afinidad": 0.0,
-   "sov": 1.7,
-   "brecha": -1.7,
-   "tono": 8.1,
-   "n": 185
+   "sov": 1.8,
+   "brecha": -1.8,
+   "tono": 10.2,
+   "n": 206
   },
   {
    "nombre": "Facundo Quiroga",
    "afinidad": 0.0,
-   "sov": 1.8,
-   "brecha": -1.8,
-   "tono": -1.6,
-   "n": 198
+   "sov": 2.0,
+   "brecha": -2.0,
+   "tono": -3.9,
+   "n": 229
   },
   {
    "nombre": "Alfredo Cornejo",
    "afinidad": 0.0,
    "sov": 2.1,
    "brecha": -2.1,
-   "tono": -3.6,
-   "n": 226
+   "tono": -3.9,
+   "n": 235
   },
   {
    "nombre": "Karina Milei",
    "afinidad": 0.0,
    "sov": 2.1,
    "brecha": -2.1,
-   "tono": -0.8,
-   "n": 234
+   "tono": -0.4,
+   "n": 242
   },
   {
    "nombre": "Máximo Kirchner",
    "afinidad": 0.0,
-   "sov": 2.2,
-   "brecha": -2.2,
-   "tono": -6.0,
-   "n": 236
+   "sov": 2.1,
+   "brecha": -2.1,
+   "tono": -5.8,
+   "n": 242
   },
   {
    "nombre": "Martín Llaryora",
    "afinidad": 0.0,
-   "sov": 2.4,
-   "brecha": -2.4,
+   "sov": 2.3,
+   "brecha": -2.3,
    "tono": 2.3,
-   "n": 258
+   "n": 264
   },
   {
    "nombre": "Victoria Villarruel",
    "afinidad": 0.0,
-   "sov": 2.4,
-   "brecha": -2.4,
-   "tono": -22.7,
-   "n": 260
+   "sov": 2.3,
+   "brecha": -2.3,
+   "tono": -22.2,
+   "n": 266
+  },
+  {
+   "nombre": "Jorge Macri",
+   "afinidad": 0.0,
+   "sov": 2.5,
+   "brecha": -2.5,
+   "tono": -14.9,
+   "n": 289
   },
   {
    "nombre": "Luis Caputo",
    "afinidad": 0.0,
    "sov": 2.5,
    "brecha": -2.5,
-   "tono": -27.8,
-   "n": 277
-  },
-  {
-   "nombre": "Jorge Macri",
-   "afinidad": 0.0,
-   "sov": 2.6,
-   "brecha": -2.6,
-   "tono": -14.4,
-   "n": 279
-  },
-  {
-   "nombre": "Mauricio Macri",
-   "afinidad": 0.0,
-   "sov": 2.8,
-   "brecha": -2.8,
-   "tono": -15.1,
-   "n": 311
+   "tono": -28.0,
+   "n": 282
   },
   {
    "nombre": "Sergio Massa",
    "afinidad": 0.0,
+   "sov": 2.8,
+   "brecha": -2.8,
+   "tono": -2.8,
+   "n": 324
+  },
+  {
+   "nombre": "Mauricio Macri",
+   "afinidad": 0.0,
    "sov": 2.9,
    "brecha": -2.9,
-   "tono": -2.9,
-   "n": 312
+   "tono": -14.2,
+   "n": 337
   },
   {
    "nombre": "Diego Santilli",
    "afinidad": 0.0,
-   "sov": 3.6,
-   "brecha": -3.6,
-   "tono": -5.2,
-   "n": 389
-  },
-  {
-   "nombre": "Cristina Kirchner",
-   "afinidad": 0.0,
-   "sov": 4.7,
-   "brecha": -4.7,
-   "tono": -8.6,
-   "n": 509
+   "sov": 3.4,
+   "brecha": -3.4,
+   "tono": -5.1,
+   "n": 394
   },
   {
    "nombre": "Patricia Bullrich",
    "afinidad": 0.0,
-   "sov": 4.7,
-   "brecha": -4.7,
-   "tono": -10.3,
-   "n": 512
+   "sov": 4.8,
+   "brecha": -4.8,
+   "tono": -10.0,
+   "n": 553
+  },
+  {
+   "nombre": "Cristina Kirchner",
+   "afinidad": 0.0,
+   "sov": 4.9,
+   "brecha": -4.9,
+   "tono": -8.8,
+   "n": 560
   },
   {
    "nombre": "Axel Kicillof",
    "afinidad": 0.0,
-   "sov": 5.3,
-   "brecha": -5.3,
+   "sov": 5.2,
+   "brecha": -5.2,
    "tono": -7.6,
-   "n": 579
+   "n": 593
   },
   {
    "nombre": "Javier Milei",
    "afinidad": 0.0,
-   "sov": 19.3,
-   "brecha": -19.3,
-   "tono": -16.4,
-   "n": 2113
+   "sov": 19.6,
+   "brecha": -19.6,
+   "tono": -16.3,
+   "n": 2241
   }
  ],
  "ejes": [
@@ -1063,9 +1063,9 @@
    "sd": null,
    "extremos": null,
    "encuadre": 0.0,
-   "share": 12.3,
-   "n": 1202,
-   "tono": -7.0,
+   "share": 12.2,
+   "n": 1256,
+   "tono": -7.5,
    "brecha": null
   },
   {
@@ -1076,10 +1076,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 33.8,
+   "encuadre": 33.5,
    "share": 7.0,
-   "n": 680,
-   "tono": -14.4,
+   "n": 719,
+   "tono": -14.7,
    "brecha": null
   },
   {
@@ -1090,10 +1090,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 93.1,
-   "share": 10.0,
-   "n": 976,
-   "tono": -8.7,
+   "encuadre": 94.0,
+   "share": 10.4,
+   "n": 1076,
+   "tono": -9.1,
    "brecha": null
   },
   {
@@ -1104,10 +1104,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 4.0,
-   "share": 7.8,
-   "n": 765,
-   "tono": -3.9,
+   "encuadre": 3.7,
+   "share": 8.0,
+   "n": 826,
+   "tono": -4.0,
    "brecha": null
   },
   {
@@ -1118,10 +1118,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 8.3,
-   "share": 7.3,
-   "n": 712,
-   "tono": -10.8,
+   "encuadre": 10.3,
+   "share": 7.4,
+   "n": 759,
+   "tono": -10.7,
    "brecha": null
   },
   {
@@ -1132,10 +1132,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 76.6,
-   "share": 3.8,
-   "n": 375,
-   "tono": -8.8,
+   "encuadre": 76.8,
+   "share": 3.7,
+   "n": 382,
+   "tono": -9.2,
    "brecha": null
   },
   {
@@ -1146,10 +1146,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 98.6,
-   "share": 13.9,
-   "n": 1357,
-   "tono": 4.1,
+   "encuadre": 98.7,
+   "share": 13.8,
+   "n": 1424,
+   "tono": 3.7,
    "brecha": null
   },
   {
@@ -1160,10 +1160,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 53.9,
-   "share": 11.2,
-   "n": 1092,
-   "tono": -6.8,
+   "encuadre": 53.7,
+   "share": 11.1,
+   "n": 1146,
+   "tono": -6.7,
    "brecha": null
   },
   {
@@ -1174,10 +1174,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 21.2,
+   "encuadre": 21.4,
    "share": 2.9,
-   "n": 284,
-   "tono": -20.1,
+   "n": 297,
+   "tono": -20.2,
    "brecha": null
   },
   {
@@ -1188,9 +1188,9 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 47.1,
+   "encuadre": 46.3,
    "share": 7.0,
-   "n": 686,
+   "n": 719,
    "tono": -28.7,
    "brecha": null
   },
@@ -1202,10 +1202,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 78.4,
-   "share": 9.5,
-   "n": 923,
-   "tono": -6.4,
+   "encuadre": 78.9,
+   "share": 9.3,
+   "n": 961,
+   "tono": -6.6,
    "brecha": null
   },
   {
@@ -1216,10 +1216,10 @@
    "quiz": null,
    "sd": null,
    "extremos": null,
-   "encuadre": 20.2,
+   "encuadre": 20.7,
    "share": 7.2,
-   "n": 702,
-   "tono": -5.3,
+   "n": 740,
+   "tono": -5.1,
    "brecha": null
   }
  ],
@@ -1228,7 +1228,7 @@
    "id": "fed",
    "nombre": "Territorio",
    "divide": null,
-   "se_habla": 12.3
+   "se_habla": 12.2
   },
   {
    "id": "dem",
@@ -1240,37 +1240,37 @@
    "id": "int",
    "nombre": "Mundo",
    "divide": null,
-   "se_habla": 10.0
+   "se_habla": 10.4
   },
   {
    "id": "mil",
    "nombre": "Defensa",
    "divide": null,
-   "se_habla": 7.8
+   "se_habla": 8.0
   },
   {
    "id": "lib",
    "nombre": "Seguridad",
    "divide": null,
-   "se_habla": 7.3
+   "se_habla": 7.4
   },
   {
    "id": "col",
    "nombre": "Propiedad",
    "divide": null,
-   "se_habla": 3.8
+   "se_habla": 3.7
   },
   {
    "id": "rel",
    "nombre": "Religión",
    "divide": null,
-   "se_habla": 13.9
+   "se_habla": 13.8
   },
   {
    "id": "pro",
    "nombre": "Valores",
    "divide": null,
-   "se_habla": 11.2
+   "se_habla": 11.1
   },
   {
    "id": "mig",
@@ -1288,7 +1288,7 @@
    "id": "glo",
    "nombre": "Comercio",
    "divide": null,
-   "se_habla": 9.5
+   "se_habla": 9.3
   },
   {
    "id": "tec",
@@ -1302,35 +1302,31 @@
  "alertas": [
   {
    "nivel": "media",
-   "t": "Lilia Lemoine: 41 menciones en 7 días, 2,6× la semana anterior."
+   "t": "Manuel Adorni: 35 menciones en 7 días, 8,8× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Marcela Pagano: 43 menciones en 7 días, 2,1× la semana anterior."
+   "t": "Diego Santilli: 286 menciones en 7 días, 5,5× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Diego Santilli: 287 menciones en 7 días, 5,7× la semana anterior."
+   "t": "Martín Lousteau: 35 menciones en 7 días, 11,7× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Martín Lousteau: 33 menciones en 7 días, 8,2× la semana anterior."
+   "t": "Miguel Ángel Pichetto: 61 menciones en 7 días, 4,4× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Miguel Ángel Pichetto: 63 menciones en 7 días, 5,7× la semana anterior."
+   "t": "Ricardo Quintela: 27 menciones en 7 días, 4,5× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Ricardo Quintela: 26 menciones en 7 días, 4,3× la semana anterior."
+   "t": "Hugo Passalacqua: 32 menciones en 7 días, 4,0× la semana anterior."
   },
   {
    "nivel": "media",
-   "t": "Hugo Passalacqua: 29 menciones en 7 días, 3,2× la semana anterior."
-  },
-  {
-   "nivel": "media",
-   "t": "Mario Roberto Santucho: 75 menciones en 7 días, 75,0× la semana anterior."
+   "t": "Mario Roberto Santucho: 75 menciones en 7 días, 37,5× la semana anterior."
   },
   {
    "nivel": "info",
