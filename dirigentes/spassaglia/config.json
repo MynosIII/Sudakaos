@@ -1,0 +1,759 @@
+{
+ "nombre": "Monitor Santiago Passaglia",
+ "slug": "spassaglia",
+ "color": "#d6336c",
+ "distrito": "San Nicolás · Argentina",
+ "perfil": {
+  "nombre": "Santiago Passaglia",
+  "corto": "Santiago",
+  "cargo": "Intendente de San Nicolás (Hechos)",
+  "resumen": "Abogado, 41 años. Intendente de San Nicolás desde diciembre de 2023 (ganó con 42,22%) y antes diputado bonaerense. Fundó Hechos con su hermano Manuel en 2025 y en octubre de 2026 anunciaron que uno de los dos será candidato a presidente en 2027.",
+  "objetivo": "Llevar el \"modelo San Nicolás\" a la escala nacional y encabezar en 2027 la fórmula presidencial o la candidatura a gobernador de Hechos.",
+  "fuentes": [
+   "https://www.lanacion.com.ar/politica/los-hermanos-passaglia-anunciaron-que-competiran-para-la-presidencia-lejos-de-milei-y-del-nid28102026/",
+   "https://www.perfil.com/noticias/politica/san-nicolas-hechos-del-intendente-passaglia-arrasa-en-el-partido-y-se-alza-como-opcion-antipolarizacion-en-la-segunda-seccion-electoral.phtml"
+  ]
+ },
+ "focos": [
+  "Santiago Passaglia"
+ ],
+ "rivales": [
+  "Javier Milei",
+  "Axel Kicillof",
+  "Diego Santilli",
+  "Mauricio Macri"
+ ],
+ "co_clave": [
+  "Manuel Passaglia",
+  "Javier Milei",
+  "Axel Kicillof",
+  "Mauricio Macri",
+  "Cristina Kirchner"
+ ],
+ "window_days": 365,
+ "conversacion_dias": 365,
+ "eleccion": "2027-10-24",
+ "eleccion_nota": "Fecha de referencia: generales de octubre de 2027. Hechos anunció que uno de los hermanos irá por la presidencia y el otro por la gobernación de Buenos Aires.",
+ "tema_elecciones": "Elecciones 2027 y candidaturas",
+ "figuras": {
+  "Santiago Passaglia": {
+   "alias": [
+    "santiago passaglia",
+    "santi passaglia",
+    "@santiago.passaglia",
+    "intendente passaglia",
+    "intendente de san nicolás",
+    "intendente de san nicolas",
+    "hermanos passaglia",
+    "los passaglia",
+    "clan passaglia",
+    "passaglia 2027",
+    "@hermanospassaglia"
+   ],
+   "bando": "Hechos",
+   "cargo": "Intendente de San Nicolás",
+   "wiki": [
+    "Santiago Passaglia"
+   ],
+   "trends": "Santiago Passaglia",
+   "foco": true
+  },
+  "Manuel Passaglia": {
+   "alias": [
+    "manuel passaglia",
+    "manu passaglia",
+    "@manupassaglia",
+    "diputado passaglia"
+   ],
+   "bando": "Hechos (hermano)",
+   "cargo": "Diputado bonaerense, fundador de Hechos",
+   "wiki": [
+    "Manuel Passaglia"
+   ],
+   "trends": "Manuel Passaglia"
+  },
+  "Javier Milei": {
+   "alias": [
+    "javier milei",
+    "milei"
+   ],
+   "bando": "LLA",
+   "cargo": "Presidente",
+   "wiki": [
+    "Javier Milei"
+   ],
+   "trends": "Javier Milei"
+  },
+  "Axel Kicillof": {
+   "alias": [
+    "axel kicillof",
+    "kicillof"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Gobernador de Buenos Aires",
+   "wiki": [
+    "Axel Kicillof"
+   ],
+   "trends": "Axel Kicillof"
+  },
+  "Diego Santilli": {
+   "alias": [
+    "diego santilli",
+    "santilli"
+   ],
+   "bando": "LLA / PRO",
+   "cargo": "Jefe de Gabinete; referente de LLA-PRO en la provincia",
+   "wiki": [
+    "Diego Santilli"
+   ],
+   "trends": "Diego Santilli"
+  },
+  "Mauricio Macri": {
+   "alias": [
+    "mauricio macri",
+    "macri"
+   ],
+   "bando": "PRO",
+   "cargo": "Presidente del PRO",
+   "wiki": [
+    "Mauricio Macri"
+   ],
+   "trends": "Mauricio Macri"
+  },
+  "Cristina Kirchner": {
+   "alias": [
+    "cristina kirchner",
+    "cristina fernández de kirchner",
+    "cristina fernandez de kirchner",
+    "cfk"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Ex presidenta, presidenta del PJ",
+   "wiki": [
+    "Cristina Fernández de Kirchner"
+   ]
+  }
+ },
+ "obj_fig": {
+  "passaglia": "Santiago Passaglia",
+  "milei": "Milei",
+  "kicillof": "Kicillof",
+  "santilli": "Santilli",
+  "macri": "Macri",
+  "cristina": "Cristina Kirchner"
+ },
+ "mapa_poder": {
+  "metodo": "Codificación editorial inicial, a revisar con el cliente. Eje horizontal: 0 = kirchnerismo, 100 = Milei/LLA. Eje vertical: peso propio (cargo, aparato, votos o audiencia). El tamaño de cada punto sale de las menciones medidas.",
+  "eje_x": "← kirchnerismo · · · centro / gestión · · · LLA →",
+  "anot": [
+   [
+    6,
+    "KIRCHNERISMO",
+    "#5fb3c9"
+   ],
+   [
+    52,
+    "HECHOS / CENTRO",
+    "#e84393"
+   ],
+   [
+    94,
+    "LLA",
+    "#9085e9"
+   ]
+  ],
+  "puntos": {
+   "Santiago Passaglia": {
+    "alineamiento": 58,
+    "peso": 32,
+    "nota": "Intendente de San Nicolás; cara de la gestión y de las propuestas fiscales."
+   },
+   "Manuel Passaglia": {
+    "alineamiento": 58,
+    "peso": 28,
+    "nota": "Su hermano, diputado bonaerense; voz política del dúo."
+   },
+   "Javier Milei": {
+    "alineamiento": 95,
+    "peso": 98,
+    "nota": "Presidente; el adversario que eligieron para instalarse."
+   },
+   "Axel Kicillof": {
+    "alineamiento": 8,
+    "peso": 85,
+    "nota": "Gobernador; rival directo en la provincia."
+   },
+   "Diego Santilli": {
+    "alineamiento": 80,
+    "peso": 60,
+    "nota": "Cara del acuerdo LLA-PRO en la provincia; Manuel lo critica como vieja política."
+   },
+   "Mauricio Macri": {
+    "alineamiento": 68,
+    "peso": 55,
+    "nota": "Ex aliado; elogió el IVA 0 y borró el tuit. Si cierra con Milei libera el centro."
+   },
+   "Cristina Kirchner": {
+    "alineamiento": 4,
+    "peso": 75,
+    "nota": "Blanco frecuente de Manuel."
+   }
+  }
+ },
+ "intenciones": {
+  "quiere": [
+   "queremos",
+   "quiero",
+   "hay que",
+   "necesitamos",
+   "necesita",
+   "necesitan",
+   "hace falta",
+   "falta de",
+   "que se vaya",
+   "que se vayan",
+   "se tiene que ir",
+   "que renuncie",
+   "fuera",
+   "pedimos",
+   "exigimos",
+   "reclamamos",
+   "que pongan",
+   "que arreglen",
+   "que paguen",
+   "aumento",
+   "trabajo genuino",
+   "que vuelva",
+   "que gobierne",
+   "que se presente",
+   "candidato ya",
+   "que investiguen",
+   "que expliquen",
+   "que devuelvan"
+  ],
+  "espera": [
+   "ojalá",
+   "ojala",
+   "espero",
+   "esperamos",
+   "a ver si",
+   "tengo fe",
+   "fe en",
+   "confío",
+   "confio",
+   "confiamos",
+   "se viene",
+   "se vienen",
+   "en 2027",
+   "el año que viene",
+   "vamos a ganar",
+   "vamos a volver",
+   "volver a gobernar",
+   "recuperar la provincia",
+   "ilusión",
+   "ilusion",
+   "esperanza",
+   "sueño",
+   "próximo gobierno",
+   "proximo gobierno",
+   "que gane",
+   "ojalá sea",
+   "ojala sea"
+  ],
+  "critica": [
+   "vergüenza",
+   "verguenza",
+   "desastre",
+   "fracaso",
+   "horrible",
+   "inútil",
+   "inutil",
+   "no sabe",
+   "no saben",
+   "mediocre",
+   "culpa",
+   "culpable",
+   "pésimo",
+   "pesimo",
+   "un asco",
+   "basta",
+   "lamentable",
+   "patético",
+   "patetico",
+   "ridículo",
+   "ridiculo",
+   "nefasto",
+   "incapaz",
+   "chanta",
+   "mentiroso",
+   "mentira",
+   "se robó",
+   "se robo",
+   "chorro",
+   "chorros",
+   "ladrón",
+   "ladron",
+   "corrupto",
+   "corruptos",
+   "corrupción",
+   "corrupcion",
+   "kukas",
+   "kuka",
+   "caradura",
+   "decepción",
+   "decepcion",
+   "hipócrita",
+   "hipocrita",
+   "traidor",
+   "oportunista",
+   "cínico",
+   "cinico",
+   "peor",
+   "fundieron",
+   "destruyeron",
+   "nunca más",
+   "nunca mas"
+  ],
+  "apoya": [
+   "gracias",
+   "excelente",
+   "bien ahí",
+   "bien ahi",
+   "acierto",
+   "felicitaciones",
+   "bravo",
+   "aplausos",
+   "el mejor",
+   "impecable",
+   "lo banco",
+   "bancamos",
+   "todos con",
+   "gran persona",
+   "gran tipo",
+   "un lujo",
+   "coherente",
+   "honesto",
+   "buena gestión",
+   "buena gestion",
+   "orgullo",
+   "genio",
+   "capo",
+   "querido",
+   "sí se puede",
+   "si se puede",
+   "mi voto",
+   "tiene mi voto",
+   "lo voto",
+   "la voto",
+   "valiente",
+   "la única",
+   "la unica",
+   "el único",
+   "el unico",
+   "gran trabajo",
+   "buen trabajo",
+   "tiene razón",
+   "tiene razon",
+   "dice la verdad"
+  ]
+ },
+ "temas": {
+  "Candidatura presidencial 2027": [
+   "presidencia",
+   "presidente",
+   "presidencial",
+   "casa rosada",
+   "2027",
+   "candidatura",
+   "candidato",
+   "fórmula",
+   "formula",
+   "quién carajo",
+   "quien carajo",
+   "quiénes son",
+   "quienes son"
+  ],
+  "Gestión en San Nicolás": [
+   "san nicolás",
+   "san nicolas",
+   "intendente",
+   "municipio",
+   "superávit",
+   "superavit",
+   "empleados públicos",
+   "empleados publicos",
+   "obras",
+   "tasas",
+   "costanera",
+   "expoagro"
+  ],
+  "Seguridad y orden": [
+   "inseguridad",
+   "seguridad",
+   "policía",
+   "policia",
+   "motos",
+   "escape",
+   "compactar",
+   "compactación",
+   "compactacion",
+   "delito",
+   "menores",
+   "imputabilidad"
+  ],
+  "Economía, impuestos y empleo": [
+   "iva",
+   "tasa",
+   "impuestos",
+   "caputo",
+   "salarios",
+   "empleo",
+   "desempleo",
+   "recesión",
+   "recesion",
+   "pymes",
+   "industria",
+   "inflación",
+   "inflacion"
+  ],
+  "Inmigración y trabajo": [
+   "extranjeros",
+   "inmigración",
+   "inmigracion",
+   "inmigrantes",
+   "migrantes",
+   "mercosur",
+   "primero el trabajo",
+   "residentes"
+  ],
+  "Milei y el gobierno nacional": [
+   "milei",
+   "motosierra",
+   "libertad avanza",
+   "lla",
+   "casta",
+   "colectoras",
+   "adorni",
+   "santilli"
+  ],
+  "Kirchnerismo y Kicillof": [
+   "kirchnerismo",
+   "kirchnerista",
+   "cristina",
+   "kicillof",
+   "kuka",
+   "kukas",
+   "peronismo",
+   "la cámpora",
+   "la campora"
+  ],
+  "Armado de Hechos": [
+   "hechos",
+   "bloque",
+   "legislatura",
+   "senado",
+   "diputados",
+   "ahumada",
+   "leguizamón",
+   "leguizamon",
+   "la plata",
+   "zárate",
+   "zarate",
+   "alianza"
+  ],
+  "Causas y denuncias": [
+   "causa",
+   "denuncia",
+   "juicio político",
+   "juicio politico",
+   "jury",
+   "allanamiento",
+   "enriquecimiento",
+   "lavado",
+   "fiscal",
+   "juez"
+  ],
+  "Elecciones 2027 y candidaturas": [
+   "2027",
+   "elecciones",
+   "encuesta",
+   "gobernación",
+   "gobernacion",
+   "gobernador",
+   "paso",
+   "listas"
+  ]
+ },
+ "narrativas": {
+  "Ni Milei ni kirchnerismo": [
+   "ni milei",
+   "ni kirchnerismo",
+   "dos fracasos",
+   "grieta",
+   "enfrente",
+   "tercera vía",
+   "tercera via",
+   "avenida del medio"
+  ],
+  "El modelo San Nicolás": [
+   "gestión",
+   "gestion",
+   "modelo",
+   "superávit",
+   "superavit",
+   "eficiencia",
+   "funciona",
+   "hechos concretos"
+  ],
+  "Mano dura y orden": [
+   "motos",
+   "compactar",
+   "mano dura",
+   "inseguridad",
+   "pendejos",
+   "imputabilidad",
+   "orden"
+  ],
+  "Clan familiar / feudo": [
+   "clan",
+   "feudo",
+   "familia",
+   "dinastía",
+   "dinastia",
+   "hermanos",
+   "padre",
+   "ismael",
+   "hereditario"
+  ],
+  "¿Quiénes son?": [
+   "quiénes son",
+   "quienes son",
+   "quién carajo",
+   "quien carajo",
+   "no los conoce",
+   "desconocidos",
+   "de qué partido",
+   "de que partido"
+  ],
+  "Corrupción y causas": [
+   "corrupción",
+   "corrupcion",
+   "causa",
+   "enriquecimiento",
+   "lavado",
+   "allanamiento",
+   "denuncia"
+  ]
+ },
+ "positivo": [
+  "gracias",
+  "excelente",
+  "bien hecho",
+  "muy bien",
+  "felicit",
+  "impecable",
+  "genial",
+  "bravo",
+  "gran persona",
+  "orgullo",
+  "el mejor",
+  "esperanza",
+  "honesto",
+  "coherente",
+  "claro",
+  "explica bien",
+  "clarísimo",
+  "clarisimo",
+  "crack",
+  "gestión",
+  "buena gestion",
+  "modelo",
+  "ejemplo"
+ ],
+ "negativo": [
+  "vergüenza",
+  "verguenza",
+  "desastre",
+  "fracaso",
+  "inútil",
+  "inutil",
+  "mentiroso",
+  "chorro",
+  "corrupto",
+  "mediocre",
+  "basta",
+  "patético",
+  "patetico",
+  "horrible",
+  "peor",
+  "nefasto",
+  "kuka",
+  "traidora",
+  "traidor",
+  "panquequ",
+  "operador",
+  "ensobrado",
+  "militante",
+  "relato",
+  "feudo",
+  "clan",
+  "nepotismo",
+  "dinastía"
+ ],
+ "contexto": [
+  "passaglia",
+  "san nicolás",
+  "san nicolas",
+  "hechos",
+  "nicoleño",
+  "nicoleños"
+ ],
+ "excluir_frases": [],
+ "excluir_textos": [
+  "raverta",
+  "otermin",
+  "otermín",
+  "rehl",
+  "letcher",
+  "strada",
+  "moreira",
+  "zicarelli",
+  "casielles",
+  "pagano"
+ ],
+ "medios_locales": [
+  "el norte",
+  "diario el norte",
+  "opinando san nicolás",
+  "opinando san nicolas",
+  "prensa libre",
+  "la verdad",
+  "sn noticias",
+  "infocielo",
+  "la tecla"
+ ],
+ "sitios_locales": [
+  "diarioelnorte.com.ar",
+  "opinandosannicolas.ar",
+  "prensalibresn.com",
+  "diariolaverdad.com.ar",
+  "infocielo.com",
+  "latecla.info"
+ ],
+ "rss": [
+  {
+   "name": "Letra P",
+   "url": "https://www.letrap.com.ar/rss/home.xml"
+  },
+  {
+   "name": "Página/12",
+   "url": "https://www.pagina12.com.ar/rss/portada"
+  },
+  {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "name": "Clarín",
+   "url": "https://www.clarin.com/rss/politica/"
+  },
+  {
+   "name": "Perfil",
+   "url": "https://www.perfil.com/feed/politica"
+  },
+  {
+   "name": "La Política Online",
+   "url": "https://www.lapoliticaonline.com/rss/"
+  },
+  {
+   "name": "El Destape",
+   "url": "https://www.eldestapeweb.com/rss/"
+  },
+  {
+   "name": "Ámbito",
+   "url": "https://www.ambito.com/rss/pages/economia.xml"
+  }
+ ],
+ "google_news": {
+  "queries": [
+   "\"Santiago Passaglia\"",
+   "\"hermanos Passaglia\"",
+   "\"Passaglia\" Hechos",
+   "\"Passaglia\" Milei",
+   "\"Passaglia\" San Nicolás",
+   "\"Passaglia\" 2027",
+   "\"Passaglia\" Kicillof"
+  ],
+  "sites": [
+   "ambito.com",
+   "clarin.com",
+   "cronista.com",
+   "diarioelnorte.com.ar",
+   "eldestapeweb.com",
+   "infobae.com",
+   "infocielo.com",
+   "lanacion.com.ar",
+   "lapoliticaonline.com",
+   "latecla.info",
+   "letrap.com.ar",
+   "opinandosannicolas.ar",
+   "pagina12.com.ar",
+   "perfil.com",
+   "tn.com.ar"
+  ],
+  "site_terms": [
+   "Passaglia"
+  ]
+ },
+ "youtube": {
+  "region": "AR",
+  "language": "es",
+  "videos_per_query": 6,
+  "comments_per_video": 100,
+  "queries": [
+   "Santiago Passaglia",
+   "hermanos Passaglia",
+   "Passaglia presidente 2027",
+   "Santiago Passaglia entrevista",
+   "Passaglia San Nicolás intendente"
+  ],
+  "contexto": [
+   "passaglia",
+   "san nicolás",
+   "san nicolas",
+   "hechos",
+   "milei",
+   "kicillof"
+  ],
+  "excluir": []
+ },
+ "trends": {
+  "terminos": [
+   "Santiago Passaglia",
+   "Manuel Passaglia",
+   "Axel Kicillof"
+  ],
+  "geos": {
+   "AR-B": "Provincia de Buenos Aires",
+   "AR": "Argentina"
+  },
+  "geo_local": "AR-B"
+ },
+ "wiki_provincia": [
+  "Provincia de Buenos Aires"
+ ],
+ "stop_extra": [
+  "passaglia",
+  "manuel",
+  "santiago",
+  "hermanos",
+  "nicolás",
+  "nicolas",
+  "san"
+ ],
+ "textos_comentarios": "extracto",
+ "titulo_elecciones": "Titulares sobre la elección de 2027",
+ "comparte_con": [
+  "mpassaglia"
+ ]
+}

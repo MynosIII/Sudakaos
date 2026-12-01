@@ -93,13 +93,21 @@ jobs:
             dirigentes/strada/.store
           key: dirigentes3-store-${{ github.run_id }}
           restore-keys: dirigentes3-store-
+      - name: Restore store (tableros 2026-11-30)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            dirigentes/mpassaglia/.store
+            dirigentes/spassaglia/.store
+          key: dirigentes4-store-${{ github.run_id }}
+          restore-keys: dirigentes4-store-
       - name: Collect and analyze
         env:
           SOLO: ${{ inputs.tablero }}
           EVENTO: ${{ github.event_name }}
           ANTES: ${{ github.event.before }}
         run: |
-          TODOS="pagano casielles braillard clark raverta otermin rehl ramos avila akirchner zicarelli presto danann letcher strada"
+          TODOS="pagano casielles braillard clark raverta otermin rehl ramos avila akirchner zicarelli presto danann letcher strada mpassaglia spassaglia"
           LISTA="$TODOS"
           # A mano con un tablero, o un push que cambia configs sin tocar el código de recolección: correr solo esos (cuida el cupo de YouTube)
           if [ -n "$SOLO" ]; then
@@ -155,6 +163,14 @@ jobs:
             dirigentes/letcher/.store
             dirigentes/strada/.store
           key: dirigentes3-store-${{ github.run_id }}
+      - name: Save store (tableros 2026-11-30)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            dirigentes/mpassaglia/.store
+            dirigentes/spassaglia/.store
+          key: dirigentes4-store-${{ github.run_id }}
       - name: Commit aggregates
         run: |
           git config user.name 'github-actions[bot]'

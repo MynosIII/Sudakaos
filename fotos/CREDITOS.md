@@ -80,6 +80,7 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 | Luiz Inácio Lula | `c6a6dd38` | Palácio do Planalto from Brasilia, Brasil | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(estreita).jpg |
 | Malena Galmarini | `e7f47f1f` | TitiNicola | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Malena_Malgarini_nosotras_movemos_el_mundo_2022_tti_nicola_(cropped).jpg |
 | Manuel Adorni | `a24edb88` | Gobierno argentino | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Manuel_Adorni_-_Retrato_Oficial_2024_(cropped).png |
+| Manuel Passaglia | `14292416` | Ricardo D Primo | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Intendente_Manuel_Passaglia_(cropped).jpg |
 | Marcela Pagano | `1c07392c` | Cámara de Diputados de la Nación Argentina. | Public domain | https://commons.wikimedia.org/wiki/File:Marcela_Pagano_HCDN.png |
 | Marcelo Delgado | `a2aee3be` | Camiyabril | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Chelo_Delgado.jpg |
 | Marco Rubio | `5bd5d220` | U.S. Department of State | Public domain | https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio,_January_2025.jpg |
@@ -120,6 +121,7 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 | Rossana Chahla | `129fe88f` | HCDN | Public domain | https://commons.wikimedia.org/wiki/File:Rossana_Chahla.png |
 | Roxana Reyes | `b4c655a0` | HCDN | Public domain | https://commons.wikimedia.org/wiki/File:Roxana_Reyes_2021.png |
 | Sandra Pettovello | `9693dddc` | Gobierno argentino | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Sandra_Pettovello_-_Retrato_Oficial_2024.png |
+| Santiago Passaglia | `0fb51862` | Instagram @santiago.passaglia | perfil público | https://www.instagram.com/santiago.passaglia/ |
 | Sergio Massa | `9cb4bbc9` | Ministerio de Cultura de la Nación | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Sergio_Massa_-_Presentaci%C3%B3n_nueva_l%C3%ADnea_de_financiamiento_para_la_producci%C3%B3n_de_contenidos_audiovisuales_(cropped2).jpg |
 | Soledad Martínez | `88216907` | Mediosedicion | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Foto_perfil_sole.jpg |
 | Stella Lugo | `c17508ad` | Oficina Regional de Informacion - Gobernacion del Estado Falcon | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Stella_Lugo_de_montilla.jpg |

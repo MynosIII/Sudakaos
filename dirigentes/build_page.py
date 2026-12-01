@@ -53,7 +53,9 @@ if cfg.get("pais", {}).get("nombre"):
     s = sub1(r'<span id="d-pais">[^<]*</span>', f'<span id="d-pais">{html.escape(cfg["pais"]["nombre"])}</span>', s)
 
 # Ningún otro dirigente del módulo puede quedar nombrado en la página
-otros = [p for p in sorted(x.name for x in ROOT.iterdir() if (x / "config.json").exists()) if p != slug]
+# "comparte_con": tableros que se nombran entre sí a propósito (p. ej. hermanos con candidatura conjunta)
+otros = [p for p in sorted(x.name for x in ROOT.iterdir() if (x / "config.json").exists())
+         if p != slug and p not in cfg.get("comparte_con", [])]
 for o in otros:
     oc = json.loads((ROOT / o / "config.json").read_text(encoding="utf8"))
     on = (oc.get("perfil") or {}).get("nombre") or oc["nombre"]
