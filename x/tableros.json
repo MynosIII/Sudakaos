@@ -14,5 +14,13 @@
   "max_posts_por_corrida": 896,
   "tramos_dias": 7,
   "_nota": "Demo Trump: muestra de 128 posts por día en los últimos 7 días (896 posts ≈ USD 4,48). Matías 2026-11-20: tope USD 5 por corrida."
+ },
+ "mpassaglia": {
+  "query": "(\"Manuel Passaglia\" OR \"Manu Passaglia\" OR \"diputado Passaglia\" OR \"hermanos Passaglia\") -is:retweet",
+  "max_posts": 100
+ },
+ "spassaglia": {
+  "query": "(\"Santiago Passaglia\" OR \"Santi Passaglia\" OR \"intendente Passaglia\" OR \"hermanos Passaglia\") -is:retweet",
+  "max_posts": 100
  }
 }
