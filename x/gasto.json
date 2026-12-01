@@ -1,6 +1,6 @@
 {
- "total_posts": 1005,
- "total_usd": 5.025,
+ "total_posts": 1033,
+ "total_usd": 5.165,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -19,6 +19,12 @@
    "usd": 4.48,
    "since_id": "2123919033972167052",
    "ultima": "2026-11-20T23:19:56Z"
+  },
+  "mpassaglia": {
+   "posts": 28,
+   "usd": 0.14,
+   "since_id": "2127501387437346882",
+   "ultima": "2026-12-01T00:13:00Z"
   }
  },
  "corridas": [
@@ -39,6 +45,12 @@
    "tablero": "trump",
    "posts": 896,
    "usd": 4.48
+  },
+  {
+   "fecha": "2026-12-01T00:13:00Z",
+   "tablero": "mpassaglia",
+   "posts": 28,
+   "usd": 0.14
   }
  ]
 }
