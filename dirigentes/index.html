@@ -376,7 +376,7 @@ $$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.cla
   if(b.dataset.f!=null){pfI=+b.dataset.f;drawn.delete('perfil')}
   $$('.tab').forEach(t=>t.classList.toggle('on',t.id==='t-'+b.dataset.t));drawTab(b.dataset.t);setTimeout(()=>window.dispatchEvent(new Event('resize')),60)});
 
-fetch(BASE+'data/monitor.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;init();loadInforme()}).catch(e=>{$('#warn').innerHTML='<div class="warnbox">No se pudieron cargar los datos.</div>';console.error(e)});
+fetch(BASE+'data/monitor.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;init();loadInforme();loadVideos()}).catch(e=>{$('#warn').innerHTML='<div class="warnbox">No se pudieron cargar los datos.</div>';console.error(e)});
 
 function init(){
   F=D.figuras;FA=F.find(p=>p.name===D.focos[0]);RIV=(D.duelo.rivales||[]).map(n=>F.find(p=>p.name===n)).filter(Boolean);FO=FA;
@@ -395,6 +395,8 @@ function init(){
 }
 // ---------------------------------------------------------------- informe de situación (data/informe.json, opcional)
 let INF=null;
+let VG=null;
+function loadVideos(){fetch(BASE+'data/videos.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&(j.videos||[]).length){VG=j;PROMPT=''}}).catch(()=>{})}
 function loadInforme(){fetch(BASE+'data/informe.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;INF=j;$('#tab-inf').hidden=false;
   if(new URLSearchParams(location.search).has('informe')||location.hash==='#informe')$('#tab-inf').click()}).catch(()=>{})}
 const md=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,(m,t,u)=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
@@ -414,7 +416,8 @@ function informeSit(){const j=INF;if(!j)return;let gi=0;const G=[];
     <div class="rs-sum">${(j.resumen||[]).map(p=>`<p style="margin:6px 0">${md(p)}</p>`).join('')}</div>
     ${(j.secciones||[]).map(s=>`<h3>${md(s.titulo)}</h3>${s.bloques.map(blk).join('')}`).join('')}
     ${(j.fuentes||[]).length?`<div class="rs-t">Fuentes</div><ol class="inf-src">${j.fuentes.map(f=>`<li>${md(f)}</li>`).join('')}</ol>`:''}
-    ${j.metodo?`<div class="rs-f">${md(j.metodo)}</div>`:''}</div>`;
+    <div class="rs-f">${j.metodo?md(j.metodo):''} <span class="rs-x" id="inf-x" aria-hidden="true">·</span></div></div>`;
+  $('#inf-x').onclick=()=>{if(!PROMPT)PROMPT=videoPrompt(informe());showPrompt()};
   G.forEach(([id,b])=>{if(b.t==='barras'){const it=[...b.items].reverse();
       Plotly.newPlot(id,[{type:'bar',orientation:'h',y:it.map(x=>x[0]),x:it.map(x=>x[1]),marker:{color:it.map((x,i)=>i>=it.length-(b.destacar||1)?C.foco:'#5b6270')},text:it.map(x=>fmt(x[1])),textposition:'outside',cliponaxis:false,hovertemplate:'%{y}: %{x}<extra></extra>'}],
         base({margin:{l:Math.min(300,Math.max(...it.map(x=>x[0].length))*6.6+10),r:50,t:4,b:10},xaxis:{visible:false},yaxis:{automargin:true}}),CFG)}
@@ -527,7 +530,7 @@ function diagnostico(){const A=FA,la=last(A.name),dA=CD(A.name),VS=D.duelo.versu
   // agenda vacante: temas con demanda de la gente donde el dirigente casi no aparece
   const vac=(V.temas||[]).map(t=>{const fo=((t.figuras||[]).find(f=>f[0]===A.name)||[0,0])[1],dem=Math.round((t.comentarios||0)*((t.intenciones||{}).quiere||0)/100);
     return {tema:t.tema,n:t.n,dem,pres:t.n?fo/t.n:0,dueno:(t.figuras||[])[0]}}).filter(t=>t.tema!==D.tema_elecciones&&t.n>=5&&t.pres<.25&&(t.dem>=2||t.n>=15)).sort((x,y)=>y.dem-x.dem||y.n-x.n).slice(0,3);
-  const crit=(A.frases_critica||[]).slice(0,5),apoy=(A.frases_apoya||[]).slice(0,5);
+  const okF=f=>!/https?|www\.|\.com/i.test(f[0]),crit=(A.frases_critica||[]).filter(okF).slice(0,5),apoy=(A.frases_apoya||[]).filter(okF).slice(0,5);
   const MT=((D.medios_tono||{})[A.name]||[]).filter(m=>m.n>=3);
   const mNeg=MT.filter(m=>m.neg>=20).sort((x,y)=>y.neg-x.neg).slice(0,3),mPos=MT.filter(m=>m.pos>=15).sort((x,y)=>y.pos-x.pos).slice(0,3);
   const comp=RIV.map(r=>{const d=CD(r.name);return {r,n:r.n,delta:r.delta,bal:r.balance,tr:d.trends_local,neg:(r.tone||{}).NEG,juntos:((VS[r.name]||{}).ambos||{}).n||0}}).sort((x,y)=>y.n-x.n);
@@ -578,7 +581,7 @@ function informe(){const X=diagnostico(),A=X.A,la=X.la,P=X.P,top=X.acts,today=ne
     <footer class="rs-f">Fuentes: notas de Google News y medios del distrito y nacionales, comentarios públicos de YouTube, Google Trends y Wikipedia. Ventana de ${D.conversacion_dias} días. Tono estimado con modelos automáticos; los comentarios no son una muestra representativa del electorado. <span class="rs-x" id="rs-x" aria-hidden="true">·</span></footer>
   </article>`;
   return {X,html}}
-function videoPrompt(r){const X=r.X,A=X.A,la=X.la,P=X.P,name=A.name;
+function videoPrompt(r){if(VG)return videoPromptPlus(r);const X=r.X,A=X.A,la=X.la,P=X.P,name=A.name;
   const words=(A.cloud||[]).filter(w=>w.neg<35).slice(0,10).map(w=>w.w),avoid=(A.cloud||[]).filter(w=>w.neg>=50).slice(0,8).map(w=>w.w);
   const t=A.tone||{},n0=(A.narrativas||[])[0];
   return `Actuá como director creativo y guionista de campaña política en ${PA.nombre}. Con los datos de abajo, escribí 3 guiones de video corto para ${name}.
@@ -617,7 +620,55 @@ REGLAS
 - No muestres ni imites a otros dirigentes, ni generes la cara o la voz de personas reales con IA. Si se usa IA en imágenes, indicá que va rotulado como tal.
 - Respetá la ley electoral (veda y período de campaña) y no prometas lo que el cargo no permite.
 - Español rioplatense, frases cortas, sin jerga técnica.`.replace(/\n{3,}/g,'\n\n')}
-function showPrompt(){if(!PROMPT)return;let m=$('#rs-modal');
+// prompt ampliado: si el tablero trae data/videos.json (guiones escritos a mano), entrega 10 videos guionados
+function videoPromptPlus(r){const X=r.X,A=X.A,P=X.P,name=A.name,t=A.tone||{},n0=(A.narrativas||[])[0],V=VG.videos;
+  const words=(A.cloud||[]).filter(w=>w.neg<35).slice(0,12).map(w=>w.w),avoid=(A.cloud||[]).filter(w=>w.neg>=50).slice(0,8).map(w=>w.w);
+  const g=(v,i)=>`VIDEO ${i+1}. ${v.titulo}
+Objetivo: ${v.objetivo}.
+Por qué (dato): ${v.dato}
+Formato: ${v.formato}
+Gancho: ${v.gancho}
+Guion:
+${v.guion.map(([tm,voz,txt])=>`  ${tm} | ${voz} | En pantalla: ${txt}`).join('\n')}
+Cierre: ${v.cierre}
+Posteo: ${v.posteo}
+Métrica: ${v.metrica}`;
+  return `Actuá como director creativo, guionista y editor de video corto de campaña política en Argentina. Vas a producir 10 videos verticales para ${name}, listos para grabar y publicar en TikTok, Instagram Reels y YouTube Shorts.
+
+QUIÉN ES
+${P.cargo||A.cargo}. ${P.resumen||''}
+Objetivo: ${(P.objetivo||'crecer en conocimiento y valoración').replace(/\.+$/,'')}.
+Contexto: ${D.eleccion_nota||''}
+
+DATOS DEL MONITOR AL ${(D.updated_at||'').slice(0,10)} (no inventes otros)
+- Conversación: ${fmt(A.n)} menciones en ${D.conversacion_dias} días${A.delta!=null?`, ${sgn(A.delta)}% en la última semana`:''}.
+- Tono en medios: ${t.NEG!=null?`${t.NEG}% negativo, ${t.POS}% positivo`:'s/d'}.${A.balance!=null?` Balance apoyo − crítica en comentarios: ${sgn(A.balance)}.`:''}
+- Narrativa principal: ${n0?`«${n0.n}» (${n0.pct}%)`:'s/d'}.
+- Temas que le convienen: ${X.propios.map(x=>x.tema).join(', ')||'s/d'}. Agenda vacante: ${X.vac.map(x=>x.tema).join(', ')||'s/d'}.
+- Lo que le critican: ${X.crit.slice(0,3).map(c=>'«'+c[0]+'»').join(', ')||'s/d'}. Lo que le bancan: ${X.apoy.slice(0,3).map(c=>'«'+c[0]+'»').join(', ')||'s/d'}.
+- Competencia: ${X.comp.slice(0,4).map(c=>`${c.r.name} (${fmt(c.n)} menciones)`).join(', ')}.
+- Acciones recomendadas por el tablero: ${X.acts.slice(0,3).map(a=>a.titulo).join('; ')}.
+
+QUÉ FUNCIONA EN SUS REDES
+${(VG.aprendizajes||[]).map(a=>'- '+a).join('\n')}
+
+LOS 10 GUIONES BASE
+${V.map(g).join('\n\n')}
+
+QUÉ TENÉS QUE ENTREGAR
+1. Los 10 videos con guion final segundo a segundo: voz o diálogo, texto en pantalla, plano y movimiento de cámara, sonido o música sugerida (tendencia o librería libre) y duración total.
+2. Para cada uno: 3 opciones de gancho para los primeros 3 segundos, el texto del posteo con hasta 3 hashtags, la portada (frase de 4 palabras como máximo) y la métrica con la que se evalúa.
+3. Un calendario de publicación de 10 días hábiles: qué video va cada día, en qué cuenta (personal o la de los hermanos) y a qué hora.
+4. Lista de lo que hay que confirmar antes de grabar: todos los [DATO A CONFIRMAR] y [ELEGIR DE LOS COMENTARIOS], con dónde conseguir cada dato.
+
+REGLAS
+- Mantené el tono que ya le funciona: humor, escenas cotidianas y la propuesta adentro de la escena. Nada de discurso a cámara de más de 10 segundos seguidos.
+- Vertical 9:16, entre 20 y 45 segundos, subtítulos quemados (se mira sin sonido).
+- Usá solo los datos de arriba. Lo que falte va marcado [DATO A CONFIRMAR]; no lo completes con cifras inventadas.
+${words.length?`- Palabras que conviene usar: ${words.join(', ')}.\n`:''}${avoid.length?`- Palabras a evitar (aparecen en contextos negativos): ${avoid.join(', ')}.\n`:''}- No muestres ni imites a otros dirigentes, no generes con IA la cara o la voz de personas reales y rotulá cualquier imagen hecha con IA.
+- Respetá la ley electoral (veda, período de campaña, uso de recursos públicos en piezas partidarias) y no prometas lo que el cargo no permite.
+- Español rioplatense, frases cortas, sin jerga técnica.`}
+function showPrompt(){if(!PROMPT&&D)PROMPT=videoPrompt(informe());if(!PROMPT)return;let m=$('#rs-modal');
   if(!m){m=document.createElement('div');m.id='rs-modal';m.innerHTML=`<div class="rs-mb"><div class="rs-mh"><b>Prompt para videos</b><span id="rs-mok"></span><button id="rs-mc" aria-label="Cerrar">×</button></div><textarea id="rs-mt" readonly></textarea><div class="rs-mf"><button class="chip on" id="rs-mcp">Copiar</button></div></div>`;document.body.appendChild(m);
     m.addEventListener('click',e=>{if(e.target===m||e.target.id==='rs-mc')m.remove()});$('#rs-mcp').onclick=copyP}
   $('#rs-mt').value=PROMPT;copyP()}
