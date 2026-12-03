@@ -1,60 +1,60 @@
 {
- "updated_at": "2026-12-03T11:26:19Z",
+ "updated_at": "2026-12-03T15:11:28Z",
  "status": {
   "google_news": {
    "ok": true,
-   "items": 9986,
-   "new": 1886,
-   "at": "2026-12-03T11:18:42Z"
+   "items": 9801,
+   "new": 751,
+   "at": "2026-12-03T15:04:43Z"
   },
   "youtube": {
-   "ok": true,
-   "items": 496,
-   "new": 72,
-   "at": "2026-12-03T11:18:42Z"
+   "ok": false,
+   "error": "YouTube sin cupo o con error 429: se reintenta en la próxima corrida",
+   "at": "2026-12-03T15:04:43Z",
+   "ultimo_ok": "2026-12-03T11:18:42Z"
   },
   "meta_ads": {
    "ok": false,
    "error": "Meta Ad Library 400: <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <title>4xx Client Error</title>\n  <meta charset=\"utf-8\">\n  <meta http-equiv=\"cache-control\" content=\"no-cache\">\n  <meta http-equiv=\"cache",
-   "at": "2026-12-03T11:18:42Z",
+   "at": "2026-12-03T15:04:43Z",
    "ultimo_ok": null
   }
  },
  "totales": {
-  "textos": 27098,
+  "textos": 27794,
   "por_plataforma": {
-   "Medios": 25226,
-   "YouTube": 1872
+   "Medios": 25927,
+   "YouTube": 1867
   },
   "por_tipo": {
-   "nota": 25226,
-   "comentario": 1736,
-   "video": 136
+   "nota": 25927,
+   "comentario": 1732,
+   "video": 135
   },
   "desde": "2026-08-05",
   "hasta": "2026-12-03",
   "metodo_nlp": {
-   "modelo": 27098
+   "modelo": 27794
   }
  },
  "ejes": {
   "fed": {
-   "n": 1522,
+   "n": 1573,
    "tono": {
-    "n": 1522,
-    "pos": 5.3,
-    "neu": 82.1,
-    "neg": 12.7,
+    "n": 1573,
+    "pos": 5.2,
+    "neu": 82.3,
+    "neg": 12.5,
     "agresivo": 0.3,
-    "neto": -7.4
+    "neto": -7.3
    },
    "encuadre": {
-    "a": 278,
+    "a": 291,
     "b": 0,
     "b_pct": 0.0
    },
    "plataformas": {
-    "Medios": 1493,
+    "Medios": 1544,
     "YouTube": 29
    },
    "semanas": {
@@ -66,13 +66,37 @@
     "2026-10-12": 6,
     "2026-10-19": 1,
     "2026-10-26": 156,
-    "2026-11-02": 247,
-    "2026-11-09": 160,
-    "2026-11-16": 341,
-    "2026-11-23": 403,
-    "2026-11-30": 196
+    "2026-11-02": 251,
+    "2026-11-09": 168,
+    "2026-11-16": 346,
+    "2026-11-23": 404,
+    "2026-11-30": 229
    },
    "titulares": [
+    {
+     "t": "El ajuste de fondos nacionales pone bajo tensión a las provincias - Noticias Urbanas",
+     "medio": "Noticias Urbanas",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lpdmxpR0VmZkE4Z3h5MmJpazJhWVp6S3hTSDJfajlHaDlaRUp0MHZ0OG9BUy1Ta2NuRTY5aDhhc2pQVE96MFdQekF3bnNxckdrOEVaTDdGMC05SWJjcjZwV1lCeTJEU3BZZXpFV2VPajc3TlNkcjN5WXJoUWZ4MmNDaVpseFY4RzdBMno3TXllS0VnSU1DcWEyd2prQ2Jpb0E?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "El gobernador Zdero se reunió con los padres de Denisse - HDP Noticias",
+     "medio": "HDP Noticias",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSVpkQzBFU3FPLWRjaUluQ2dZOUR2dF9YMVh3TkE0NzVobkk0VzJlV2FqSmRFbGJNbExwRDlabGdiZkFSUjd1TUJ1TEtXU2h0VnNqYzhlVTVkWjZyUXNfRmlvOUNyXy1URWVXUW1wNG0yamdibExHTzRBUUhaOFJlNWRXajVlb2NyQkE?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "La madre de Denisse pidió compromiso y justicia al gobernador: \"Todos somos padres\" - Diario Norte",
+     "medio": "Diario Norte",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeXlPTHZFYW5DUzl3cnFWb2pMWXUzaDhFenJOY3NQWlNyNDRVcFFMOURqT3R0TE11U2ZySUN3UW1kWDJuckhaaDIzUTlmNFY5ZndhUjRES3lNSkY0a0Z5QnhWUXNTM3BoNS1PbDF6MmdUcHNUMFdwdEtGTGpLeVpDX1pJWUQzb280MENzV2JtSWhtZ0pNbzRvMENWc0RKUVJmaWtDUDZRMDNMSDNzcTJ4MmluYVJkdw?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Milei dijo que la minería va a darle autonomía a las provincias - TeleSol Diario",
+     "medio": "TeleSol Diario",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmRRLUZBT2NTdE1oUlJhcVZUblcwS01VWFlnSVBldm5scHBQY1JSNWJjbWtnUXltbzJTdUZWLURtWEVmZzluVjM2aHVaU3NKTnBlakVXdWloWXFtd2xsWE5oWHJzdXVvTWVxY2VMVllVQmRKa3JoeGR2QmNQNTFuOVQ2Yko2VjhzYTh1dDZLVzlWRzMzLUpCOEVnMmgtZC1HQzlubzA2VUljQQ?oc=5",
+     "f": "2026-12-03"
+    },
     {
      "t": "Milei destacó a los gobernadores y anticipó una expansión de la minería en Argentina - Noticias \"d\"",
      "medio": "Noticias \"d\"",
@@ -84,51 +108,27 @@
      "medio": "RadioNacional.com.ar",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZTJGa01UQXVRdzJCY3dTU1FEMXZkWEo3cUVLOTVlZ1VuUjZSM0lvZDkzVXhpaVJPQWkyZGpZSWcyc0JVUGl5VENycFBLMHZoX0lxT1ZfZGYwaDQ2dklZcVpGMVZWSmVuYlhYTmVyRXJKUGVMLVdLM0lXSmh3YTVPWkV6MkVyOWhMTzdlb2lwYk0yQXZQQlN6US1WNVJONUwxRVc3VmV1UWwyV0JFcmhmb3F6cENXM0d4ckdaRzhwY09rUzR6Y0V3cWpYMmhLUDIzMmNXb3A3Qmp3T2tRQ0tZS1NuLW9GQzVQbEh5N2V6SEtmZw?oc=5",
      "f": "2026-12-03"
-    },
-    {
-     "t": "La Cámara Federal cerró la denuncia de Pagano contra Lemoine por insultos en redes y le impuso el pago de las costas del juicio - Clarin.com",
-     "medio": "Clarin.com",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3lWU0Fra1VzeFVXWlZKWnpKakV5YWlTV3hYQTN2d2cwN0xHMFNwdHEwMnNUOVVaOHpaU3RrVUhyM3lTcTdSZUNyUFZaVEJFd191QjRYdlQ3NDgwT05JZnI2a1dPWlk4a0E1eC04c091d3lYUFQxdnBYSzhKYTEwSWFuazdGVmVVRWxZdDB0cEptNWdlUHJPeXlCUGdfZjd6dll2em0wQVdpT3JfTFJCbF9zWTdST094OTM2WFljaHZwWUwxRFZ2VndtZk5kMFJQ?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "La Cámara Federal cerró la denuncia de Pagano contra Lemoine por insultos en redes y le impuso el pago de las costas del juicio - qpasó",
-     "medio": "qpasó",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQU0xrczFvRFRDeUkyYkhtVk1kTXBBSlBKblZRRTQ1NEpqNV92czdOc0VvczdxakhyUDZsSEpOaEhIZ29xVGVsSHR4cVNHUE9nMldydWk5QldRYWJCTzN4a29NaVJ3aWxYUElfZkFJM0Q3X0pCVWVQRlhsYTdLU0N2cllMSkVNVkRhWG1MQWM1bmpQdG03eXBCMi1tVFBJaXc3VklOekdnQjI3bWN4X0lJRVZ4TnlIdnR5RW5hSVplcTVoUlRvX0JLZHc4UDFwMXB5Vm95cGhkbjBBUUZMWmc?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Luis Caputo se reunió con nueve gobernadores en la 2ª Ronda de Negocios RIGI - Tendencia de Noticias",
-     "medio": "Tendencia de Noticias",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYW9VajRDVVlGX1c1OU1KYkk5YXpvUERjWXFORnNTOUtVNDlkeHl4bnk2dXN6ZFRmeEw1bHZIVkxwR3NqaHRXYmtrenJNVDd2SGEzZjhyb1VPM3c2V3c3M2pqQ0V2ZTg1aE43UWsxSDQzLTgtdl8zM0Y0TnpseklSeE8wNHZfNFNtMHlKZWVkc0stSmw5a05ZaTdGWHgwb2dHUFhrSWZpTUhiY3ctdzR3blBoOFBjRGZSbmNv?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Milei reconoció a los gobernadores por las inversiones en las provincias y proyectó una expansión minera en el país - Infobae",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUJhajlrOFBYa0x1YnY0NUtYbkVHQXdGTVBzYVNURlFaTkZlS0dvN0lJaVE1RV9weWlncDdtRlNQRklQUkhCc3QyYmw2aFM0RU1nNHRkbWlkSFczV2hrR2VkR2pVRnNqLXQ4T1RHalhkUi11NGg0SV9Kc2p6LXlyOURsWUdyUEFReGVHcTNSaXFrUTR5N2swVHFMV25kQVdXMWtITkpsQzBRTzY1MFc1M1cyVHRqVmsxeTUyWFhhYkNLNzNKQUl6MnlpRTNFaHROZUszTjRReTd5eWFPT2VzWjdJTXpHNVpNRHNOR0ZzNkFnd9IBjAJBVV95cUxOZTJmMUwtLXAzcWE0aWlIWlBJTmVKdXg4YzlfZTZlT1g3dkFJbVpiVlZEbHY5OFV0c0tGQmhxbDQ1dzBFczhpc0RXa3E4TjVHZktJRHdjcFFEM0xwQzQyTmtybHlUUm9fM3Y2VGg0c2g3SUtQNzJNV3VYZ2tUV0w1R2lpbUgwTXhSQXRUdDhVTGxNMF9EMkRha09ZQnJYZUdBT1dsa3FDTFppQlZfQnFBSjJKbWlHenVGNVJQd0EzQmpMekRQVW9abXVzd1BsSlNzdEJ2OFc3N0hYNUJzNWFNV3pIYjRJTUxsOVZOWjhpTks4dTdyeDBUZE1VSTJBNXduWmUzZUdkU3dQZWJo?oc=5",
-     "f": "2026-12-03"
     }
    ],
    "share": 12.5
   },
   "dem": {
-   "n": 891,
+   "n": 902,
    "tono": {
-    "n": 891,
+    "n": 902,
     "pos": 3.3,
-    "neu": 80.1,
-    "neg": 16.6,
+    "neu": 79.8,
+    "neg": 16.9,
     "agresivo": 1.2,
-    "neto": -13.3
+    "neto": -13.6
    },
    "encuadre": {
-    "a": 171,
-    "b": 81,
-    "b_pct": 32.1
+    "a": 173,
+    "b": 82,
+    "b_pct": 32.2
    },
    "plataformas": {
-    "Medios": 846,
+    "Medios": 857,
     "YouTube": 45
    },
    "semanas": {
@@ -143,13 +143,37 @@
     "2026-10-12": 10,
     "2026-10-19": 13,
     "2026-10-26": 84,
-    "2026-11-02": 90,
+    "2026-11-02": 91,
     "2026-11-09": 78,
     "2026-11-16": 222,
-    "2026-11-23": 246,
-    "2026-11-30": 125
+    "2026-11-23": 249,
+    "2026-11-30": 132
    },
    "titulares": [
+    {
+     "t": "Sandra Pettovello firmó el Decreto 1432/2026 y se pagará por última vez en 2026 el bono a jubilados de Anses - MinutoUno",
+     "medio": "MinutoUno",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnFvN2Q1VnZMMTdLRUlBUFBnanBRYldhNVkycDdGem1ISUJZQTZrS2ZBelFacHI3b05lcEZnQUg3X0RkZWNGLUQyVnFOOUFvRGFZSGJvZVNpcFFLdlkyaFowQnFVd0t0bW5ZY0x5ZURMVjByY2VVMmtaWU1manNrRkJFZG45U09VeE9DZWhEWGQzSDJjRGxxVEdUOFRDOHRFZ3c4Z21IRGZWTmYwMW93MWZsd3RiRGFtY2h4S3NyVmw2OTNfa1RoSjBGbHhNaWM0ek1TczNB0gHWAUFVX3lxTE42cW83ZDVWdkwxN0tFSUFQUGdqcFFiV2E1WTJwN0Z6bUhJQllBNmtLZkF6UVpwcjdvTmVwRmdBSDdfRGRlY0YtRDJWcU45QW9EYVlIYm9lU2lwUUt2WTJoWjBCcVV3S3RtblljTHllRExWMHJjZVUya1pZTWZqc2tGQkVkbjlTT1V4T0NlaERYZDNIMmNEbHFUR1Q4VEM4dEVndzhnbUhEZlZOZjAxb3cxZmx3dGJEYW1jaHhLc3JWbDY5M19rVGhKMEZseE1pYzR6TVNzM0E?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Opinión | Pichetto pone en palabras demandas que la casta avala, pero calla - Radio Mitre",
+     "medio": "Radio Mitre",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY19RVUpoRnJYbl9QQnY2UTJwVmcyVzZhY3c2QkZkN25XRFBfZ1gxbjRVT3hZSnJZUXZwdk8xVy1QWWRudzN5aFRQa1ZHV2V3MjRidzdzYVRuc0oyZzZSb1g0clJUY2RQb3E5YlZiMnFHbkZXbWFSWEtoUS1kVElZaEYyM3BMZGlSejJSVE5rY1dXU25YZDhCSjJ5TVJUanYzcUEya21PTGZCLXJaSXZZZVc1MEx4djI4a3BvV3BxOWFUbUpHTTdHSjlsekQ2Tk9fRmQ3OVlxT24?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Archivo maldito: cuando Sandra Pettovello sí confiaba en la medición de la pobreza de la UCA - Tribuna de Periodistas",
+     "medio": "Tribuna de Periodistas",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamozaG5MbWlMU1VUVHhqTkc2S281NzNFYmVTcWhITXRNX0xmWWJoQ290amcyME53enBNY0NGZHFKV3FmZjRiSVhyd1ZvQTBtNC1vMU9PUFlRSkkwN3hPZXlkNkZYLXJfVUg2N191YXBpaEp2US1IX2NxRWdMU2EwVjZQV1ZXTTNaNE95YnYzUzVTTVY2LTEzRTJPaFk5VG1UWjRFUmE4OTloLThwajl4dHlfQjN0dGRRYWFVbHo4VEtNUQ?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "La estrategia de Vidal para su reelección: veto a las PASO, obras, dinero y tiempo - La Tecla Patagonia",
+     "medio": "La Tecla Patagonia",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2YweC1pMFlvalBsUGxiN0FyUDEzLUotX21ka0RIWDhOOEdYaWtlN0lzSEJWSFFqdFBLS09WXzlIbFNmZzRBRHdRLW1SZ3pfU3NrX2FtYndiRjFwYmxMdHZVNVJabEt3aUFSSjlEV0RFN0Zhd1VmNnNDN1V0YVVpM0tZVUhXVFZjbl9rR1V1amZrNnktQWxrN1pSdnJpbXk2UHZuRkpmNUV2MzVaR0NkeDRqUTVLWUU2aHNQWndNdU8tNUE?oc=5",
+     "f": "2026-12-03"
+    },
     {
      "t": "Reelección de Jaldo: para Procuración, la demanda opositora no es competencia de la Corte Suprema - El Tucumano",
      "medio": "El Tucumano",
@@ -157,55 +181,31 @@
      "f": "2026-12-03"
     },
     {
-     "t": "Congreso revisa presupuesto de Defensa y sus requerimientos para 2027 - Congreso Nacional de Honduras",
-     "medio": "Congreso Nacional de Honduras",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYVFSajlPSkp3NTVVaENpb1gwcXBHRWJoZ0RtUlBfXzFza3MtMmdnV2JmbXFFNVlTTjNKZ3JZclZYNHpReVV2ODROY1NNSTMwc2JLOWpCb3RhcE9SQ0NQc0lZTUs3Ym4yRlVLR1pZZjI3Y0E?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Video: La juventud de La Libertad Avanza creó un video del \"Capitán América\" Javier Milei golpeando periodistas - Gente de Salta",
-     "medio": "Gente de Salta",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSV8tZW1kQ2RuUmw1VG14UEFteDVRZWxUamEwb184LUtRZk5PRGw4SDdDR09teEVTSm1aS2lIdk1QNjMxb1R5MW5kem44aWQzRUxuS1VuMkpmLW9qNEp3a05JMVc3cUtjUUNyWENyd0hfT1pxU3VMajR1Z0doM2NPWHItcVhwYmg3WW1nSUtlcVlVcUZGamNnWE9ZV09hQmxMYmkydUt1MVFrb2dRQ3MwUmZmTjhrTFpFdjlHbzRnZm9sSFdjNUs0dmZqeEZ3cF9sSVJr0gHYAUFVX3lxTE5UNFh4dlFHUWhDZENiUjZWdnlqbmhSb1hGVEFxSEV2RFU5Rjd6Qm9RWWRHRFZLNV9UNTFycU9nalhwY0FSVFpTUll5OFRkVmVET0NES3phNjd2d183NXRGWFFpX0JuOVhVNEQyQWRkVmduT2tJUS12dGFGSGgzSGdVOWt1aWlKeEtLS1dSeXFQWTVfVUtZajA2N0JVaGJiTEZabERQUktvNVJuV0pHbGxlVmJOSUlDajE4ZDBSUkUyeUUxaVR0el9yblllR0FSYzYxdVplZHZoZA?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Trump instó al Congreso estadounidense a aprobar un presupuesto de defensa de 1,5 billones de dólares. - شبكة تواصل الإخبارية",
-     "medio": "شبكة تواصل الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkbWdwMDJ3REN3TjM0UG1od21vQjJVZlJtc1BUTk41NmtLVDVUT0JhSVgtOVpZTVZadzNvRHRuTUhwV01JSFBGcnB2eUttVzdIbk1V?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "El polémico video que muestra a Javier Milei golpeando a periodistas - Agencia Noticias Argentinas",
-     "medio": "Agencia Noticias Argentinas",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaF9qR3V3aW9nbEowQTIzdkN0MzhqZWVfcnhIRUh3TVhyaG5nQWEtRFlwdkdaaVZiVjZ3ZG9mS3lEQlhTQ184ME5FWlJpZTJ0UktoTkliWnF2d0RkQ1JLWTNYbXpDRHB1VThsNVE2TFBxZVQyYTdIQ0lKZ0Z1YVE5ODJHMDM0ek9qeHlfZzNLcnllU3Q0dmlkLWxVZUdBczNJVUltN1pmZFlQWjFuV2FXMlVua0tVNmF1bkRfWkRCbWxIZ2hOSlhWWEZXZ09QdHBRYS15M0F30gHkAUFVX3lxTE1oMWhFYWhsa000QU9ueXJwSW5FWjdMNDVqQ2t5THpXRlVpc05FdVY0em9wTFgzRmNOMnFzRmg2OERVUjVYbHJQVmNXdy1PaExVUDlseFVSalJhTVhpZzBZQ3ZYOWNQeUFWNDN0ZWlFQ0lweWtMeWdLd21vOExvdElYVFJvU3NDcWxRdkJmV2JfNHpiN2UtM1pzQWxpdzd1SEVURUJCUGxySGZ6Qnh6TEctNG1RYkQ3OHJsQXBta3R6TVhtc2YwQ2FhWHdKTnJrXzRVbEkyYS1aSFE4a3BOeVJvQ0Z5LQ?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "¡Hay Equipo! 2026: las 5 empresas que compiten en la “Liga Instituciones Educativas” - InfoNegocios",
-     "medio": "InfoNegocios",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdlJnTnA4SUwwRjdGakxYcVhiYW0tNERVVUFoTDlVUG9NeEkwSFJ3Y25ZNzdMMlBNSlpMdHQwaFpFazVha243OWFSbHhXTzlFb3JURmhuVFdRMDdhWUlOODZSTEpxd01HZzN4WHFBUU1FWUlYVm13LUc1eEo5YmxKOV8wS3VTcHNCS1JDUDhZSFdYQ1FzNTZQT2x2VG52ZnVVeWN2MlByUEozTUx2R3hvUk83aktieVnSAbwBQVVfeXFMTlpIUTNRR3V1VnpYMUU3akJmejE1NV9RRzkxc0J5VWRSSVdWUnlkaGR6akpYWUc4YmJ2b0pIWkZLT0k2aFludHVEUXBDeWVPQ2R0V2duM09QMmQ5M0tPZWUzS2sydkpBNlBDd21jaXNwVTl1VlczTVV2aVU0aGw4bUR5UXEzYTAyOEtWdE0yYms1MGtuT2NjQ2JGQnphdVBWLTNaTW9iVnVFMjZzb0lxSEVMWEJOOWhKUHBZUTY?oc=5",
+     "t": "Reelección de Jaldo: para Procuración, la demanda opositora no es competencia de la Corte Suprema - el tucumano | Noticias y actualidad de Tucumán",
+     "medio": "el tucumano | Noticias y actualidad de Tucumán",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZS1yYUVuRmhHMnZyVFB0Vi10amo1VmQyRFJ1QjR6c3R4WVlSVUQ4M2hxZ25URGt4UUVxV1o0UXYxTUZPUnFUUXhZd0RoVTVKZ0xOV0dQRFpsNDB4NFpLMGZMSDY4cG1QcGl5OG82V3hpdHVGQkZEaXFfbjNLTjR1RnBBX19WZkRBcmxCSl9JeU5VVTVScC1fRkdiQVYxY0tnVXc0N2d2ZXdheHRlUVNjbmlFcEZMT19NTjVIQVZSOFFEUElXbzNuX3p6clZObjZTSkdQamd2bkNzbHlxZ1J0dlZR0gHnAUFVX3lxTE1kNVJtaVpidHZkMWFOUGplMHprdnh0TGZUMTAyd1pzem9YbnV3M2VfQ1oyVGdkeS1rRWU5alNSbXpweWhsNkdpenNyaFcxVVdXT0szbWt1X1A0T2VYSXFLWFhqNktDUDMwOXpXYkQzZDNEVzRQMWxRc0Y3MzF1Wjd5NmdKbTJRRnZYcW9QLW5EeHEyNlV4amYwS3AtZE80TTFidjBZc2YtUGVGSGp2SU5IZ29MRFExOWpTX1F5N2hKTjhfU3liS0JqUXM2Z0J3RTF1VzhGRHR2Y0RXMG4zc2FJakp0SU5Ucw?oc=5",
      "f": "2026-12-03"
     }
    ],
-   "share": 7.3
+   "share": 7.2
   },
   "int": {
-   "n": 1339,
+   "n": 1355,
    "tono": {
-    "n": 1339,
+    "n": 1355,
     "pos": 5.2,
-    "neu": 81.1,
-    "neg": 13.7,
+    "neu": 81.3,
+    "neg": 13.5,
     "agresivo": 1.6,
-    "neto": -8.5
+    "neto": -8.3
    },
    "encuadre": {
     "a": 23,
-    "b": 289,
-    "b_pct": 92.6
+    "b": 290,
+    "b_pct": 92.7
    },
    "plataformas": {
-    "Medios": 1248,
+    "Medios": 1264,
     "YouTube": 91
    },
    "semanas": {
@@ -222,69 +222,69 @@
     "2026-10-12": 7,
     "2026-10-19": 4,
     "2026-10-26": 214,
-    "2026-11-02": 132,
+    "2026-11-02": 134,
     "2026-11-09": 138,
-    "2026-11-16": 354,
+    "2026-11-16": 357,
     "2026-11-23": 264,
-    "2026-11-30": 172
+    "2026-11-30": 183
    },
    "titulares": [
     {
-     "t": "Milei asumirá la presidencia del Mercosur en Uruguay - Opinando San Nicolás",
-     "medio": "Opinando San Nicolás",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTA3NkpqUWpsXzNRM3dIYUduRXkwdDM5cUUzaTIyYUpuTURQUDhzWl9KTVk3dmtOWFZMSVk4VjZqNFIzQnhTZUxGYlplTUp3aU1FWlNLQWdsMVVLTHpMMmdtYXYxMlp6ZUZ2OWNUN1prTC1qQ0p0MzFyaU4yNWI4TndjelVHRFNqVWJ4aTFhNXZNVmxHTXo0?oc=5",
+     "t": "El duro enfrentamiento entre Lula y Milei, y el acuerdo de Argentina con EEUU marcan la cumbre del Mercosur de este viernes - El Periódico",
+     "medio": "El Periódico",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaEdDT01RTU9IVU5QV3c4Ty1lOXQ4anFNLWpKNU5Zc0t0ZHFWX1BhckZSb0tiemtEZWpiU1ZfUDRzX3FscTRqcVd4UlhaZFRDaktTOUFRdnJJU2dvU2ZkMllwU0hqR0ZpX01xV0h5eVQtRzBYWjVxRGlUSkE1TlNGVF9kdm9TZ18wS3dKejE2eXJyVWV4NmdpWU9wbkE4aWIwdjRjMC1XYnRra0g3cFhLU3RsOEdtZ2xTcDgtbS1jZmpDMmtCYWdTWmw4VS0tWUpEbnRqWGNhTdIB1wFBVV95cUxQMzNEZWFNWEg4WnBvZGladFNJRU91ZGhpSGQ3SlVBZFQzSXNMYVFWQ2NNOHFzdkZjeUdrT0hMMFlBeHNqd0tacnpTc1BGN0xZUEZzQnRqX1JuUGlqZW1abUJWQWItdDZsT0RSa3BkeFpidUxUWnU3eHlwV2VmZ1pDVWdzNGkwM0xXYUpNXzJ3YWcwdTdMQnVKLXNEVDZUdW1ua2Z4TkZORFhLUDl6S2ktcFV5MTdjLXF6cHEtVF9RaldRcWd0WEVDN1AtSFpwQUM0QzYyb3g5WQ?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Arranca la cumbre del Mercosur con la \"flexibilización\" arriba de la mesa - Caras y Caretas",
-     "medio": "Caras y Caretas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYWk0WnQyMmQwYWNqLXNzODRxbWJFbVFjSktwalVoQnROVFlJejNuLXhmTjJJV0dXQUFPZmJPMl9xZVNaekkzZEpqSFVqdnNabl9SZkl3VzR2ZFV6NXRvbXFRTk90dXRoa0ZTZnVENEVDUTFmVWlhSWtrRG9rcGlyQ25DYzlwOThxTjF6cERXSXlkX2R4NXNaNnRsYUZtc1NRYS04RDRnUHJFS05xaWRVRzA2WF_SAboBQVVfeXFMT0hZR0VsaXlRWm5HdUxYaGN1T0Rhd3Y1RGVULXJ1VTZQRzhTc2ktakJBN1hYOFdJcnIyOXNqMFp3R2s3cFlNLVBJWERjbnl6aTZCS3NMSzRNZHZZa05YdXZrZU5LNW15V3drMDhRbzBaV0FEZktjWGwzYndBdEhBa2NPWkFvU3l5QVBPdVlxUDZCOXlMcXlhUUx5ZkFiOVVSTGpwN2p5bi1JajNoazBITUxGc2dnNlk3UlVn?oc=5",
+     "t": "Mercosur-EFTA: Argentina aprobó el acuerdo y avanza la integración con Europa - La Capital",
+     "medio": "La Capital",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmRkcVV1S1MxSGxzckMyWkE2b3hsWTZXdm45bUJSYXg5bDZ0R2kyeUF5RWkyLWZOd3JaN2YwSEhPRUVYM245Y0g2UzBERm1QNmNvYllzeHZWN1BfbzV0bzlQdFFJc2YxMXFBN2x0VVpiSTl1RzdnWkVlSTdFQ2c2T2lpWkcyWG1QX2NUX1REQmR2aTYzdEcyN0l6Q2pYTmxvVF9ucnBiN2pLdXpMZWxFdTJFSm43enk4VDZtZGppakQ0cVVxQTFHRDBZeFdNTVA2VWxHN0Vn0gHbAUFVX3lxTFBfel9DUHhoRmplUWJ3QVRxQnluaGU0Zkk4M2dYVjMzb2M3cUpZQlVOOGlRQjFMTW9fVjdMcTlVTnF6Z2hzUncwa0xQT0tvekRqaDBKaW1raFNGYWlBaVpmdko3SnRKZEdKM29LU0RNZndudWtQWEczY1FZb0FmblZkNVBQNlhKa1V4cFB1VUY0Z3k3MFJsaWQyZ1hMZW9lSjJQTGdEUHlSV3BnUVFkRHE5bGdSV3ZWNFpYTVhIZWhnZEJpVVBJT3k3VXltSlZob3N3Q2Z4VllJOE8wcw?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Ganaderos españoles cuestionan garantías sanitarias del acuerdo comercial entre la Unión Europea y Mercosur - Ganaderia.com",
-     "medio": "Ganaderia.com",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS05zREZ2em9zRUNlNzQ3czZXWWpfbVplLUR4WFo3allrdjZHOTVqQkVJQlhyNnpPOUpnYzNLSUgya1pQTUFfZjk2aU5ueFpiQkc4dVozS3B5MXJPdkJEb1Zwc2pHV1pFaTMxZFdMRF9kNTBQN0JIREJFYXNoV1RzUVVVLUJwaU02a2dGeUtNbTBSc1R6N1lOdDF3THp6VVBrU0Z5VFRhdTdPbDFsX2h0emVRUmZ2SlVPMk9TNmozTlU1SXVlN0RnZE5xbUk0eHpJUWt3bnJ6QW0yZw?oc=5",
+     "t": "El acuerdo UE-Mercosur impulsa el comercio: las exportaciones europeas suben un 9% - The Officer",
+     "medio": "The Officer",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTgzNzRrUVU3eFd3UjY0ZFR2TWc5X2lMN3k5YmFhQl9nZmpfUW5ZUFd4R2hGaXdrMlJvblVmcGJZTU9lMVNQbmQ5ZElyZTRDOFQ4THhyRXVfT1o2SnoxZXJMYjJKcnJMMjV4M2ZULUZ6a0hRVlJPbjVLNnZaNG1oLXFFU0VxdGFBVTVaMzJEcVM3SjJobUh6ZG1YQU1FS2pRVFlQT3R3?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El Mercosur debate su apertura comercial y Milei volverá a cruzarse con Lula - Mendoza Post",
-     "medio": "Mendoza Post",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzZQMHhnNzd4NHJ1ZjREQV9WSVZLRGl1Z2phMFBwUWo2QzRHNEt5MjhjY19RY0FMaEQzeVpCc282X2JoYXdhTlVYaVV4TlUtVWNKeGZpOHM3elFXRFY2Ym54S1JuTmxfaWh4cVJBNXBlNm5DcjFuRWw1UjI3VC16dHZLNVRHWWJKSEJqNDdsd1RzWHVHaHRkMDNYVzBVUEVoNGFVYlFPWGdZcDFZaGJ2bmZEYV9tZ9IBtgFBVV95cUxOYzZQMHhnNzd4NHJ1ZjREQV9WSVZLRGl1Z2phMFBwUWo2QzRHNEt5MjhjY19RY0FMaEQzeVpCc282X2JoYXdhTlVYaVV4TlUtVWNKeGZpOHM3elFXRFY2Ym54S1JuTmxfaWh4cVJBNXBlNm5DcjFuRWw1UjI3VC16dHZLNVRHWWJKSEJqNDdsd1RzWHVHaHRkMDNYVzBVUEVoNGFVYlFPWGdZcDFZaGJ2bmZEYV9tZw?oc=5",
+     "t": "Mercosur debate flexibilización comercial y Milei se reúne con Lula en Montevideo - El Zonda",
+     "medio": "El Zonda",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3RIbmlSX09WdVItV0RfdlNuVGVYd2RFUEdyUU8xMll6VWlHRGRVX2JqaWxLUmJJNFB6b0FKREhBTDMxUXJoTHJLSWxSOGF3MDVSQXphcUk0MDJmV0pqb0dRRWVqX2d1b1dQUDRRdjFNUnZYOThSUGhPenVjNVNYeDA2TjZ2VjBMbVlMM0pqSVRMOWYtUVpzNFU0a3JHWGJUNnlxMjIzVjdjTkVzalc0WTIzRndYNlo2MU5DN0ZYZjVwTGZqdEE?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Cumbre del Mercosur : posible flexibilización comercial y reencuentro entre Milei y Lula - LV12",
-     "medio": "LV12",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0htRDl4cldQODFqQ1JGbThfNkgwaTBGQkdBeVZ2Q0hhNW9ZbnBBYlpNV1B1b2kxZGxzcGx1bGExMUZneXR5anRSZVgxajFObWhPaHNKb0JnVnk2RFhWdGZOR1VIMnc1YmJvWUNfcVNVbzNkdlRiLW1aczlhTkF3ZUx0SG5UUGpuUHZoZFF3Ui0wWUZrc0luYS1pWW8yMkFCUXotWmZBQk5VZnFDd1Rjc3dEQXNLemwtc2V5LTZB?oc=5",
+     "t": "UE-Mercosur: crecen las importaciones de carne y azúcar y el agro europeo reclama medidas - Agritotal",
+     "medio": "Agritotal",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRnNjTkN2QjNMdWd2WmpFRXBWUWp2Z1ItRXZsaHVUQTE0X3VlSnZHR3pzRXM3TXFmUzhqalh6V056REtiaktVYTNZZ2VXUExTSXdKanZIcUFSNG5ZcmlrMUpCWHI1UG1HdVZ6cjZHa0lIelkyN09LVkpDR3Iwdl9oYkI4MDFBaGVkaXpGNkFLLTdKczVsQnVQTWM0eWFsQ29uVHZYRTR1NUFQckN4WU41UWF6WXIyMm52SHhZM0RZelpmdXF1RHhJQUZOd9IBwgFBVV95cUxNNGtWSTdyMkgxWFlvZjBBbjdVSFVHY2k3bk1nRlJBRWFZMjhYWVowSkY4SE5PcFlVMGZsYUlRSmN2ZEZQTXRqVGNzeFV0UC1oTGo0V0EyR19POGlmaUs0ZVl2WExhTUFHX2UwM3VLdlRTZzE1a1BjS0hhT3ZxOHZzWVdyeE1fc0pTa21BV0tiTDRDUFViRi1CdE9XWF9CWk1ORXJuYWpkUXpEUHVsN3A4bUx5N1NHcDhkS0d6QXFJYXo3Zw?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El Mercosur está al rojo vivo por tensión comercial entre Argentina y Brasil - iProfesional",
-     "medio": "iProfesional",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUnh2R0JEUjVrMklhaURiWXpjYmM4QjFFb2phOW5yVmx5R3hIREtJci1kVHJOUURkbmd5RWRZOFh1NERFbVZwOWphdUlrWVdhZTdDWkFQSzFQME9ZSXhJcVBFLUJ4cjhCM3YzbEpQM05iSE9TMzBaOFlHcDQ2Wi1fS29ta0RpYXhqYUg0NHpQN2NFVGUzOC14WjB2SGZvRkR6TTZtN3FuUi02MjB1X21OazMxWFBvX0JTbXfSAb8BQVVfeXFMTW4zTlRxemNsbzRTWG1VZFFZcmE4OXVaQXZlMmtJa0JTLWJzMDZ6ZE5JZzFONmRnckFPcmRpYWZJZk5jLXlJYU1Yb204TlNZNmo5Q24yZmZyRzV1OXltV1lxUUw1VmZyTk1aMDVBM21YaHBWUE5PMXo0SFdhWkp2U3RZa2dVODBkMUxjeGV1dE1FbmtwRG1CUTZXZ0dqQmtGdkJDV2owSDlIM1J0VFVJbG5ydklDYVQ2bFc5eXVpN1k?oc=5",
+     "t": "Montevideo es sede de la 69.ª Cumbre del Mercosur - Aduana News",
+     "medio": "Aduana News",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MQ3lNQXNCUV9ENHdJbTFVYzFFclZoXzVDRkJ6Qm1kVEZJSFhBR0VOZjNaODJqWWlvNEl5aWtob3BlOW5zMUgwSVc4blVXbFE4elJ6QkdqTUhPR18xdW54MTJxTTlpOU8wSkU0Z05vVWo1WXZGZG9RbzFoWmhnQQ?oc=5",
      "f": "2026-12-03"
     }
    ],
-   "share": 11.0
+   "share": 10.8
   },
   "mil": {
-   "n": 963,
+   "n": 977,
    "tono": {
-    "n": 963,
-    "pos": 6.5,
-    "neu": 82.2,
-    "neg": 11.2,
-    "agresivo": 4.6,
-    "neto": -4.7
+    "n": 977,
+    "pos": 6.4,
+    "neu": 82.1,
+    "neg": 11.5,
+    "agresivo": 4.5,
+    "neto": -5.1
    },
    "encuadre": {
-    "a": 461,
+    "a": 465,
     "b": 17,
-    "b_pct": 3.6
+    "b_pct": 3.5
    },
    "plataformas": {
-    "Medios": 828,
+    "Medios": 842,
     "YouTube": 135
    },
    "semanas": {
@@ -303,66 +303,66 @@
     "2026-11-02": 121,
     "2026-11-09": 138,
     "2026-11-16": 201,
-    "2026-11-23": 292,
-    "2026-11-30": 87
+    "2026-11-23": 293,
+    "2026-11-30": 100
    },
    "titulares": [
     {
-     "t": "“Por el honor y la dignidad de las Fuerzas Armadas”: a 36 años del último levantamiento carapintada - 617 News",
-     "medio": "617 News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXFUWVFvSm0zdjVkNDZrc3lqc2FsU0lGU0RlR2FweFB5anowamdlT29wMEppZ1dONTNENEU1aklPT21wcndOSUk5c1JzUXhqbTFCQVN3a1FKQTVQUFFkVHQza1BaeDRFOTExeWZxRWM3VHU1WlExYWRsWVpkWHlpZmNlX1NqOU91R0hJWG8tZWF1YjRxTjhUY29sMUNqOXd4N3k2bVZlRzdXcGZBUzFxS1NNejE?oc=5",
+     "t": "'Sigo sin recibir respuesta': madre denuncia que lleva tres años esperando ayuda para su hijo que se habría enfermado prestando el servicio militar - El Tiempo",
+     "medio": "El Tiempo",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQjVSSFBfaDdQN3Fnd3M5bUg5TzFJelY1alBjOUtzV2NzWnNCWGZFd1lHaERPVzA0WUl2aC1SOVRVaGpLRjNxM1UzeldfdHVzWmxmRExTY3A0LWpmT1VMOVZkQmRhRktFQVdHRWlZYW83Vk53Wkg3WHd6OWdtX2p5R1BHQVhTRE1nRE8wY2xZTlBXeEFuaTFKNXpUT0JvY3k5eWRCUktxWm95TXdVYzgyemVkamtPaHpmNWdkczE1bzVLMFRFN1VpWUY5bGxDcHZhTDNHdy12RFFwX0gzUGxiZEZjT3lacHh1eWJpS0FtajEzOEZzODRQbk96LVI2MlpPN05UZXphU2dGYld0czkxamprek3SAZoCQVVfeXFMT3dNZ1VGN05UdEJxVklXZmw2YjB4UkIxNXBudTFWdTdzVEhTR1B5bmVCeDNybVVwN2pfQzhNV3NoeWFMMXNqWDB3RVgzUFRHMTh0NHh1ZUREQ1E5SVNGTER2Q0o1LVJRNHIzNUpfUW9RamJuYkVkTVk4S2pLcnRzQXBpTExvTDZIVkJLUTBjRDBIbHdTYUhvaXZmcWcwV2pUUVVVTUd2VUw4bklZdUhnbGVyUjZLbGI5OFQ5VkhIR3pVUnB1dnppQ2x5SURnZ2tSb1pCS0JJVm8tLTVfY3Vad0tYTkd4LWgtcVJxWFJSeVFpVTVraXk1T3J0WDJtTDhxOFczdy1EcUt3UGRkWmJibU04cFJmeV96N0NB?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Italia destina la parte del león de su presupuesto de defensa al sector aeroespacial - Fly News",
-     "medio": "Fly News",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeEFaSkJNbENVN2F2TEF0YVJBQ1BhRHEtMmY3emVQUF9xQ0hBMXM0UnZsNFRzME1MY0RsUUVUeC1pdmIxNEdYMENXVGd1TXh3cnBmcXRRemU1MkF1RzdFS0lydGZCUlliMkVCdW4zWTdiNlBMTkVnamRSMC1nUGJPdjZMcmdCaUhITGg5LWJmNDN6NzFxX3J5N19Ua2tCaEFoSFJDQWNkaG1YQ2hlcnJOamc3MlpwRmdCNm53TGM0TlA?oc=5",
+     "t": "Eisenkot podría anunciar en las próximas horas que logró formar gobierno si los rabinos aprueban el acuerdo sobre el servicio militar - Itón Gadol",
+     "medio": "Itón Gadol",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLVhFX2Rib0NtR0huS09KTWk1Mlh2aWM2MXljUUg3SG9yRmNyQVVaRWhQa0JOVXFGa3JZZGVqZnpjOExmRjNrYlZ3cm1YUG5Kd3M2T3plZG9hUkJZMms5TUVpUWlSSnBBR1p2cjAtQVFraXRQV0UyWmlyNVlWVWFJSWtBd2tLdEJ1NW8wT1U5SFdZc2ROSEN3SzlhMkF0MkJid09vQVdNS3FkYzdDbG9jZmxCNXU2MkVhTXpWYzk2WU5NTzM1RTVlenloN3pGOHppWk9sWm9tSmNIdXV0VkQzSE83UzVNZnNaUHVSSkttb2xqRWlK?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "CN revisa presupuesto de Defensa para el 2027 - Diario La Tribuna",
-     "medio": "Diario La Tribuna",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVI1ZUR0clBna2wxSWxZSjNpQ2pmVk9UYkR1RXctRzFleWdMNHJpTDZHVTV5Q01pWEhnbGg0cXlFZXJWb3FMRHpwb3hCNkR3dkF2MldmOXpEZjFRTVl5V2tpSnowNElscUc3bks0REJONkFJS0hOQmh1OGVkNGJYZnQ1VWFSQlZhSnc?oc=5",
+     "t": "Corea del Sur aprueba un presupuesto récord de 50.000 millones de euros en defensa para 2027 - Infobae",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYTU5VlRIQ2dYakJlRFFWMmNjNHZqdGMyc3Q5U3c0Zmlsb1NKVktNdmdkay02ZFJLQlBaVDJQTW5kcWJDU2RMRlI3ZlNmRnlvTXMybmtBMlB4X2lodzFIT0k0MWw1TUVRU2RaWnRZOFVvaGtNRWRVMk9tUmlVRDVZWER1MVBuT2dlblMxUjZsR04zbnZ3V3lwVmNReXFIbENCa2FJV2lmRmVKa0huTHRXZ21uTmFYdXliYk90TFFKUGExbU9aQkZqbkNQYTFhVC05c3N1QTFnT2tlWThw0gH3AUFVX3lxTFBaeGVtWVI5cUdoZlhRWHp2ZUNYS3hObk9scTNqRXJPUTJ6aG93UDJVVUNXeXlyMDRVMXBKaVpYTkQ2R0JObjVxNTljODF5Y19KaW56NklEX2NrSThPVHlXRTV3WUktY1RUVHNDMjFra3VvZDQwZGNQUmxOSl9Wd0J3cjYwOGlQUmxWQXM1TkxVR0x3Mnh6VXlTaVdkYmFVWUJHMDM3bmZ0Mnd1VzFMUm53ZkpMXzRRNnp3cjhseHhqWmV5Ym16Yy1IT2ZhaHpHLUlJMGpTTFFPN3dqaHpTWWhXT1dyM0RwTlltZDVzalNXNnlOV2ExTUk?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El presupuesto de Defensa para 2027 aumentará un 7,3 por ciento superando por 1ª vez los 70 billones de wones - Agencia de Noticias Yonhap",
-     "medio": "Agencia de Noticias Yonhap",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43QS1ZQkN6SGZ3X1RMb290YmhHbGZ2b3FOZjdGRWZhNFdKTUVWdC11YVpkdE9RRURpVUVzbmttTkdrbW9EY3hVN3F1UzZlb25lVVoyb2w4SkRIdw?oc=5",
+     "t": "¿Por qué México no tiene cazas ni tanques? Las razones de su modelo de defensa - Envanter Medya",
+     "medio": "Envanter Medya",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5XeGRwOVpFc2MxSVRORDJOTzh1ZFlEYkNFNlZHQ0ZFbnFLZUszYmNERHFXMnByQ2cwMlFfYkZEVlN5WFdwTUp3WjZlQ1U0bnQxbEVZS3VMd1QtRzJfUFBfS0M0SGp3SDhuZHI0QVZZMy1ham1XajdTd09XZHo4UQ?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Congreso revisa presupuesto de Defensa y sus requerimientos para 2027 - Congreso Nacional de Honduras",
-     "medio": "Congreso Nacional de Honduras",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoYVFSajlPSkp3NTVVaENpb1gwcXBHRWJoZ0RtUlBfXzFza3MtMmdnV2JmbXFFNVlTTjNKZ3JZclZYNHpReVV2ODROY1NNSTMwc2JLOWpCb3RhcE9SQ0NQc0lZTUs3Ym4yRlVLR1pZZjI3Y0E?oc=5",
+     "t": "Corea del Sur fija para 2027 un gasto militar histórico de 50.000 millones de euros - Demócrata",
+     "medio": "Demócrata",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRFhRa1ZvZFZRV3JrSFl4M2JMVVppcTFudFRGdGdFMWFvaHVsVHBwT242eVZkVG43OUlQT1Y2X3lVM2g3dUtmSU4zTWlsdERWM296bWt4R1ZTUUZPbHgwM2pnS1NLbHRNZlVaUndlQmFfQjRSLUFFT0UtYzJ5b245Ni1ELTJSWTR0NnlNeVJmV2NfQXd6WU1MT0dGcFV4M0RYbXlxb1RZYVRLYVJsRTkzOFJkRmxzZV9Rd2RJVmhCOEjSAcYBQVVfeXFMT0RyWkJpZ01yM2U5cFZaVkhZVFlmOHJPcm5QNjVvSmhpV0dPei1wNDBaNVhqeWd0Z2ExQ09nWFpzVkJ5VzYwTFR2MmRUTTJjc0lqUzU4T1ZYcUFETW91ckVUal85aU1GcUt0OVlGejdPNXZjWFRzYzBHV2o4a1pNQ2hWaXhZcXlIWHNBUjNXdnEyakFWQTRoUVNDLXlSQTVZXzQ5N096d05lVHg1RER0M1N2MU8yOWZ6UnZPemczWmtrNm5SRkd3?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Diputado: Secretaría de Defensa y Seguridad deben justificar el aumento que solicitan, eliminando maras y pandillas - Radio America",
-     "medio": "Radio America",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWmpuMEpFNGRJQnVCN05EeXpUVzBheDRlU0RmeFA4MXJNUk93MlpKSDhiR2FwVGxVZzZicHNHenBYR3piVS1QOW5LekFWSHJSY1Q4NGh1YlJ0YmE1LWswampsRG1zaHNoZ0tHVk16NmRiZDkzcUZudEdPUGxGRThNVV9UOGtkM2FmQWJITmxPVGdPdllVWTNXRmlVdUUyRlQyMjhPYWtoS1I3cDhpSlJJMGI1R3V4S2lleUw4bl9nT0ZvYzdjVlBRdEo3cGFFbE02S0taX3lCX1lVVHo3c2NOSTB2cHFjS3hjUWVmWnB3?oc=5",
+     "t": "Edgar Bruno preguntó cuánto cuesta volar los F-16 | Eccos - eccos multimedios -",
+     "medio": "eccos multimedios -",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80YVAybll6alVraFRBbW9PVjc5c2tqQ3pVZ2l0aEVRaXQwU0UyY2ZOSGE2ZnBhRzVodVRvYjE5SlVXd2VpTVhiX0JSNHVPVE85VloteG52bGxQTXhRd0lOT1RDeml5QU9yd0E?oc=5",
      "f": "2026-12-03"
     }
    ],
-   "share": 7.9
+   "share": 7.8
   },
   "lib": {
-   "n": 896,
+   "n": 917,
    "tono": {
-    "n": 896,
-    "pos": 5.8,
-    "neu": 77.7,
+    "n": 917,
+    "pos": 5.7,
+    "neu": 77.9,
     "neg": 16.5,
-    "agresivo": 1.7,
-    "neto": -10.7
+    "agresivo": 1.6,
+    "neto": -10.8
    },
    "encuadre": {
-    "a": 153,
-    "b": 18,
-    "b_pct": 10.5
+    "a": 159,
+    "b": 19,
+    "b_pct": 10.7
    },
    "plataformas": {
-    "Medios": 850,
+    "Medios": 871,
     "YouTube": 46
    },
    "semanas": {
@@ -378,12 +378,30 @@
     "2026-10-19": 6,
     "2026-10-26": 75,
     "2026-11-02": 141,
-    "2026-11-09": 154,
-    "2026-11-16": 162,
-    "2026-11-23": 245,
-    "2026-11-30": 81
+    "2026-11-09": 156,
+    "2026-11-16": 168,
+    "2026-11-23": 244,
+    "2026-11-30": 95
    },
    "titulares": [
+    {
+     "t": "Investigan a diez conductores en Jerez por delitos contra la seguridad vial en una semana - Andalucía Información",
+     "medio": "Andalucía Información",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRXdXeldITHRIQ0dNMVFkMWZNeHlHdkVEVGpjaEM1VWU4REpJN01YNUZLN3dkcExFSFdpREc5cjhWQm41dUE0Y1Rtd2doNUVCYkh1akdLdTBlTnBPX3ZyNkx6SDNLZ0l4RGNXRkJxVDR3R0dNTXB1ZnNxZ25nZm1MSzNJeC05SGVyOUh4b1lSZmpmTmlOZEpQT05RSlFjV0NZNEVWUVRodUltTWswQVZ4aFdrbzVVNWxlR3YzQ2g5VWFON1ZiMFhmMlU5eUx1V2fSAdQBQVVfeXFMT0cyeGtJT180bHp2MGpkUnhhUV9JdWc3dGh2anA4eGdCQldCVTFWazMwN0RCcjNQc2NaTmxMQnVJdUVuUUZHbEpDbnYtZG10bFRkc1hqOWZHdHBxTDY5dUxMMmVXNGNTTlRQOVE1WVFPOGNMMlNYa0ZhUTNBTUt4ZmVldjNHZktzYmh3WkdkWEp6VEZpU1l0MEV2MkF1bHlGOFdzbUhCLWhONmNXR0VIbC1aUXpoQllRUGI1VUNqNVZyVEJaTDdYcmRMUEU3OWJuZ2ZQTnc?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Diez detenidos y 347 personas identificadas en un operativo de seguridad ciudadana en Elche - Cadena SER",
+     "medio": "Cadena SER",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS3RnTlZMcHZJanhlQ0lrM3pOU01WUTViUDhtZXdMRVJ1VU5QYTgzMXpkZ2l3YnR1ck1SUWhBMEROMEg1RS1uWWRuTWhDQ0JSakpLbEw1eE90dEJEVE94SXZsVGdMbkhYZHN6SkVleTFuZmZCOHNHek9oSExfSnh4SE4xc2JSdXdzSFQ0TUNGYjBVdHNlc09vZjdlZXFrQjlGNlBnRWNRTlNpZWtWWHNreU5aRFBjV1ZPb0dEWk4tR2pfdm81cDFOMUlQUkFPUnJZYUFocnBMbFpHUVhKSXRiUVJUM3lTaWxLWHhPS2pKTdIBgwJBVV95cUxOSEF1em9jSUtRVGExQkJaX3N6X2xNVlgwU09FSFFvZ19HanZ4M3dJTjRhajBtQ1hXb2dRMTN4Ukg4XzdtVzJyLWFvVy13UXFqdkRIdS1ZUnMwaUJyd3M3VG8xMTZLU0NiNk1OMFVKd2tTX1hFa0VTcUUxbkI5TUtISV8xbk9YR01FYmNycTlmZldPM2c0c1hkU2JGYVZGdDFSRk1yMWxMR2dHbHR2X3pUd1pxYXAzOW1LQXhleUFDYWFFd0wtb1prb2gtYzdJQS1oRjVJREF6ZG5OeTBPM0ZmRnJJYUsyWC1oYktJcWs4YUs1NXdqbXVJYjRhMDN6V1FQZmhj?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Trump: No aprobar el presupuesto de defensa de 1,5 billones de dólares podría poner a Estados Unidos en una difícil situación de seguridad. - Vietnam.vn",
+     "medio": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTV84Ny1YM1hFVlVQSTVVd09ERGdTVF9xTTZyUDQ1ZWw0QWNJWWt0TDR5OE42ZGZBRkpXTHZybzBSbnhGa2ozR1pTcWVpOWo1am9RRUhHSy1kN2hibVBSVUhXYTVLMDRfZDZIWDJEV3psdTRlSVlEMUVaOFh5NmxwTndSMEs2UVVKTU4wWjlKa2pfMWJhVGxCU1huRHU5Z2tsYXR4OE5HNDhNTjEySGN6UWpDUjF4SEtSbW55TmFkdVpoREhwclZMRw?oc=5",
+     "f": "2026-12-03"
+    },
     {
      "t": "“Por el honor y la dignidad de las Fuerzas Armadas”: a 36 años del último levantamiento carapintada - 617 News",
      "medio": "617 News",
@@ -401,45 +419,27 @@
      "medio": "Radio America",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWmpuMEpFNGRJQnVCN05EeXpUVzBheDRlU0RmeFA4MXJNUk93MlpKSDhiR2FwVGxVZzZicHNHenBYR3piVS1QOW5LekFWSHJSY1Q4NGh1YlJ0YmE1LWswampsRG1zaHNoZ0tHVk16NmRiZDkzcUZudEdPUGxGRThNVV9UOGtkM2FmQWJITmxPVGdPdllVWTNXRmlVdUUyRlQyMjhPYWtoS1I3cDhpSlJJMGI1R3V4S2lleUw4bl9nT0ZvYzdjVlBRdEo3cGFFbE02S0taX3lCX1lVVHo3c2NOSTB2cHFjS3hjUWVmWnB3?oc=5",
      "f": "2026-12-03"
-    },
-    {
-     "t": "La Policía los sorprendió cuando se llevaban una bicicleta en una moto robada - El Chubut",
-     "medio": "El Chubut",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcjdUeUxmNUpJRHQ3VTM3VkZqRXZ4bGkzWFhmSndJNDc3TkNPdEl0R0Jrd1lFT21FVC1YNUFUWlNBMDZNV3VNeU1sb1dCMnAzX0FrdkI5Z1VEQzFtYTF5dnBvQndTUUkxMnFuQm1yLUM3czV4czJFQ195U3JyWkRpbW5pX3BxYV95OHVSaXI5aHFoRV91Q280dEk1eTAzRmlraGRHd1NBc202cUxaalFiSUNFSGotNXVwQS11WnhPdGFwVzFKNTVJQ0pDOVVHa1FRMHc?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Diputado: Las Secretarías de Defensa y Seguridad deben justificar el aumento presupuestario que solicitan, eliminando maras y pandillas - Radio America",
-     "medio": "Radio America",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdHFxdjY2QjJwUURrSTk2N1hTTHp2ODZCcjdaZ0ZxS0NVYUxPTDZjNi13Z2xvVHJnYXJvUHowSmVvQ1lhOGE2V0ViSHdVT09oQmpyOFNtbW1fN1U1QzNYb1hzbl9SajA3dkNoUzhBVnBSdkhqMXEyNTdHZnVoeVh0eGhVVHVEN1VZZDA1c2d3Q1R6WkFwSnVJcGY0eGZISGJCeGtsZWpONzhveHZoaUdHV2lTLXFYT2VYRlc3RFVocEdWQU9mWFZwRHBoSDVsTFJXUkVtZjZ3OU5ia2FoY2RCOTVwazBSOXNhSHpBOExUY2p4V09T?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Guardia Nacional asumirá el control de la seguridad en Puebla en marzo de 2028; saldrán Sedena y Marina - Periodismo Hoy",
-     "medio": "Periodismo Hoy",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR1BXUlhIdWVDclVjMHQtR01kUjVtWlo4LVVuSlZBa2VmMDVvVGpoT2xiWDIxX1c3VEVfX2ZCbUNzRV9hODBqYUxReDZkaE9SUkhOMGlhcURlZWVSbGFMVHdHZVYwSXJ2cDJtMzRTVzJKaDlHWE4yYXNLMGRwLW1URnEwcngtVi1aM21UY19tMnF4RXhJU0ZER2h2T0ZDSWhucktBSHlJSkpTOFU?oc=5",
-     "f": "2026-12-03"
     }
    ],
    "share": 7.3
   },
   "col": {
-   "n": 434,
+   "n": 438,
    "tono": {
-    "n": 434,
+    "n": 438,
     "pos": 7.1,
-    "neu": 75.8,
-    "neg": 17.1,
+    "neu": 76.0,
+    "neg": 16.9,
     "agresivo": 0.5,
-    "neto": -10.0
+    "neto": -9.8
    },
    "encuadre": {
-    "a": 59,
-    "b": 185,
-    "b_pct": 75.8
+    "a": 60,
+    "b": 186,
+    "b_pct": 75.6
    },
    "plataformas": {
-    "Medios": 412,
+    "Medios": 416,
     "YouTube": 22
    },
    "semanas": {
@@ -453,12 +453,18 @@
     "2026-10-19": 4,
     "2026-10-26": 44,
     "2026-11-02": 36,
-    "2026-11-09": 59,
-    "2026-11-16": 173,
+    "2026-11-09": 60,
+    "2026-11-16": 174,
     "2026-11-23": 70,
-    "2026-11-30": 40
+    "2026-11-30": 42
    },
    "titulares": [
+    {
+     "t": "Los sindicatos piden al nuevo Gobierno preservar el diálogo social y mantener la reforma laboral y de las pensiones - El Español",
+     "medio": "El Español",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMGZBOWJ5NENNaXRaa3BwYVJwNFd0N1N0Z09VWWVZaFhGMFJjMDNvSWlhYjZyZWpTQUlCS293YXJsbXhZOHpic3plb3ltRVVlU2xncEZGM0xiUkx1V1JpVEpza1d2Z1VxVVZzM1BNNTlJdF9WVjR1NXJ6NHMxd3M3eU1hNEZoSkFWY3VIN19xZzlHaFAyZFRJb1JpSDEteUg2MW1OT0lvekNubnBMa2hHaXFEVE9Pa0dDZTBxQUw2Ml9NbmJSZ0ZTRERkdnBIVFdBekVCSUdpMHZpcXI2T3VxZFdQbFZjdjZlN3pTNGZqRkpJNjdKQ1d6LUI2cmxuejdBRHdYTHFPZVRkNFJOVE9oZDdn0gGXAkFVX3lxTE9kb0N5bkdXSm54a3JCMEwxZHJVVDhUaDZRNFJHMzFtZi1PNE5BeDBMQlljNXd2MjNCU0tldktTeGJqYmJGc3BuZGMwazlLZ1hLUGF1VWRtcmpoR2FxOE5fTk1IOEdKOVZNeTM0QTNFMTNDQWkwVzhrR041NVBmZlowVm4tRUZvblMxU3RrX29vQmJFZUZXRm9ZVEFGV2dhWFNfRlVvN0QwbXJYblJXd2F1ZlZGa0prUmRxMXpEb0VUN3FLS0FfSzNseEZvc1NDN3I5LS13ajNpVTBVRTRqcC1yQlByb1dRVC1zTXQ2eWNma2dtTk9nWU9oZk9uNl9wdTcwbkp2REhOcFNfOHdnTlBVX1FWU1NVMA?oc=5",
+     "f": "2026-12-03"
+    },
     {
      "t": "Emprende+: Córdoba reunió a más de 7.000 emprendedores para potenciar sus proyectos - La Radio 102.9",
      "medio": "La Radio 102.9",
@@ -488,33 +494,27 @@
      "medio": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc2Q4NC1jT0hEVHd2UFAwY0QzT25fRjk1Wi1IbzQ2cDB0LU10NVFUREY0b192X1czWFdMdDJsR01UUmRFRnRfSzAwUjZHS3QtelVaWmw0ZXZENldMczZfWU9nT01ZYWtZM05YeXBYRXdpdHc5cWctU2JsaV84LXFBVVl0eVp6QkZTX0x2b2NDYzYyZDJNWVduRXhfOGpyNWR3TzZ6d2lBQ0NiempMWWtia2FvZGhEUHpqLXowMndUVnFqX19ubWFYTTVqX1B6VGcwNXowZ0Q4MV9OUjTSAfYBQVVfeXFMUFlZRmJxamswVHREamdyTnRZVjB2RXFEUGdNN1hiYUppc1J2N1RYeVAzem9IWG9aVTJXbXpJcmNvNXIzbl9vZ2J1ZjVvRFlwSjg3SHRrTHhyQkQ4UE5yZ1BMWFN4VUs1cVZaSGE4dUhFRlZlcG51RXNYTTkyU1ByeFVhSnVRVzBkVkJhSnBKWEtITWhuY0MtX0ZuZ0FTMXFXTXhPNmVxeGE0OF83UGVmV3NzWHgwWjVzLXlSS0Q3LUNlVkRVNV9WN21jM09oaUZUUFZ2S25TamlSUkVwWi05dDhnOUF6dnhFNTlSTHRXaFo1SDFab3Zn?oc=5",
      "f": "2026-12-02"
-    },
-    {
-     "t": "Incendio al lado de la escuela Sarmiento: habían usurpado un pasillo y se engancharon de la luz - Info del Estero",
-     "medio": "Info del Estero",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNekNlUU82MXZVTUxhMGZ3T3ZmWHNSdk55STVhM3J3RGd0U09RZU5zQTNCUnNuSldHM2FoZzdMck1CZVFYZmtGdGNMYXZ3QUktcVhFMWpIcWJjRkRPQUhxN0xFemp0bndZck5KZnluNHVjZG1RdURmcXdFLVpyUS1USUxlWlNMV2lDVU0zbmFjMGFWMTZNTHNId2YtdHhDWDhFaEhqUUtjOXc1YUp4ZkM0eU5oZkhvWUIzMnRiZHpBNjhhWUE?oc=5",
-     "f": "2026-12-02"
     }
    ],
-   "share": 3.6
+   "share": 3.5
   },
   "rel": {
-   "n": 1573,
+   "n": 1601,
    "tono": {
-    "n": 1573,
-    "pos": 14.1,
+    "n": 1601,
+    "pos": 14.0,
     "neu": 75.3,
-    "neg": 10.6,
+    "neg": 10.7,
     "agresivo": 0.5,
-    "neto": 3.5
+    "neto": 3.3
    },
    "encuadre": {
     "a": 4,
-    "b": 336,
+    "b": 339,
     "b_pct": 98.8
    },
    "plataformas": {
-    "Medios": 1462,
+    "Medios": 1490,
     "YouTube": 111
    },
    "semanas": {
@@ -529,14 +529,20 @@
     "2026-10-05": 1,
     "2026-10-12": 4,
     "2026-10-19": 3,
-    "2026-10-26": 132,
-    "2026-11-02": 438,
-    "2026-11-09": 534,
-    "2026-11-16": 168,
-    "2026-11-23": 207,
-    "2026-11-30": 48
+    "2026-10-26": 131,
+    "2026-11-02": 440,
+    "2026-11-09": 546,
+    "2026-11-16": 175,
+    "2026-11-23": 210,
+    "2026-11-30": 53
    },
    "titulares": [
+    {
+     "t": "Habló el papá de Denisse tras reunirse con Zdero: \"Es algo que no debería haber pasado\" - Diario Norte",
+     "medio": "Diario Norte",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYWxhU0pyOGROUEUtS1lSeGZXekpNNXEwb1EyNzN0alR3MHFodUdlWUtzZWsxQmtaMGo4SW1nVjlkYXdkbHhKNzJZWW1NeVE1SG5yajBMcjJoT2tXNUQ3S1B1UXlTOUVZQzYxMFpRVjRSUVVDbFhRMXRreEZOTzFJYlllQ0J4bFM1Qi1aSTZuM3JCcUUyRHZoVTl6QVVJcThjemc5WDk5Vm5lc3RFR0Nyd1psRzA2aEhtRTVn?oc=5",
+     "f": "2026-12-03"
+    },
     {
      "t": "Milei prepara una reunión con la Iglesia y busca recomponer el vínculo tras la visita del Papa - RedBoing",
      "medio": "RedBoing",
@@ -566,37 +572,30 @@
      "medio": "Tu Diario Huánuco",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZVZBWlVBVzE0RWptS3JtdWZzeGVRUFlNYmo2R085N0pYSkg1cjRRdUJ3aUVWT1hMQjlfZkFPbGpHTzliNi05bE9FelMyU2FTdy0zRVZDblJSNy0yTFpPQVNBTnJtZEFkNElWRVM0MDZuNmwyVlBHV0V0SjhhREtrNkE0WHBGLXM?oc=5",
      "f": "2026-12-03"
-    },
-    {
-     "t": "Minnesota Unos padres demandan por la prohibición religiosa de las desgravaciones fiscales para la educación primaria y secundaria - Fox News",
-     "medio": "Fox News",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2xaVWNlNFZZTkNsVm0temZGMEtpQzZhWkE5NGRYV1Y2anVnMFROcTdBTGl4dW5aNEhDQklMaE03aHZfWUxpbzBoX3Zfb096SkVaN0ZKR19oWl9GcTdROF94ajFRQUZDWndTUkxnbFV5UnJNdVJLaXVYd1VQLUlrREYyTUNqM2tSak04VVhQSWNJM1l3dVdpcF95T05TYXhuTVpxd1VQMkhnOTlyZVZjY0FPT3p4dnE1YzB2Z3lVWm41MWc?oc=5",
-     "f": "2026-12-03"
     }
    ],
-   "share": 12.9
+   "share": 12.8
   },
   "pro": {
-   "n": 1295,
+   "n": 1332,
    "tono": {
-    "n": 1295,
+    "n": 1332,
     "pos": 9.0,
-    "neu": 75.7,
-    "neg": 15.3,
+    "neu": 75.5,
+    "neg": 15.5,
     "agresivo": 0.5,
-    "neto": -6.3
+    "neto": -6.5
    },
    "encuadre": {
-    "a": 274,
-    "b": 307,
+    "a": 283,
+    "b": 317,
     "b_pct": 52.8
    },
    "plataformas": {
-    "Medios": 1215,
-    "YouTube": 80
+    "Medios": 1253,
+    "YouTube": 79
    },
    "semanas": {
-    "2026-08-03": 1,
     "2026-08-10": 2,
     "2026-08-17": 21,
     "2026-08-24": 7,
@@ -609,69 +608,69 @@
     "2026-10-12": 4,
     "2026-10-19": 4,
     "2026-10-26": 107,
-    "2026-11-02": 307,
-    "2026-11-09": 156,
-    "2026-11-16": 272,
-    "2026-11-23": 318,
-    "2026-11-30": 81
+    "2026-11-02": 309,
+    "2026-11-09": 163,
+    "2026-11-16": 276,
+    "2026-11-23": 321,
+    "2026-11-30": 103
    },
    "titulares": [
     {
-     "t": "Milei prepara una reunión con la Iglesia y busca recomponer el vínculo tras la visita del Papa - RedBoing",
-     "medio": "RedBoing",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZT1pvTGNMZVE4UEhpUjJvR3JUeXBmUXRISWNHUVRVRnpOMWNYVS1vaWUtQ00wZGxhV1YzcTRBVE1zaGhXdF9naGwzUVRpakxnV2FJR2JRUTBjQ2ZPOTQwSmJINTVNakhXdzA5LTZEdnU2QQ?oc=5",
+     "t": "Lousteau cuestionó el modelo económico de Milei: “Llevó a las familias y a las pymes al déficit” - Radio del Plata",
+     "medio": "Radio del Plata",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXlyVjZtZmFFdVBac3h0MkxJcEtfNWNRbjJfSHFlRU1VOUxXZ3VTdV9hbEVGZTJ1V1h1UnJ4SjFIYVFQRk1admJHak1QT2d3RTBBclBBNU15OUlhTURDWmZIdmxManVGeUp0NTdNams3ekFKOUVhUzg3dGNOUjBieGlYdEI1dlJVNDJyVUxOQU5PcDhEWU52NDVrU0dYYVRySGRleDhvNU5UUmF1OHZkNFBoMUt2c002?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El Gobierno prepara un encuentro con la Iglesia para sostener el acercamiento tras la visita del papa León XIV - Radio Mitre",
+     "t": "Familias de Elena ya disfrutan de su nuevo polideportivo - Prensa Cba",
+     "medio": "Prensa Cba",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa3VrTE1jWWlGMjNWRUdkYXcxcFIyMmNhRUhySEdDam52VHd0NGdpZlM4WFdoT05maGV1TFIxQmRvNWFGcDNQTGZkdElfQjdBUF9OWUlabVBYYTdXWkJJdTI4bVpWUkNIMmFiMl9xSVpJWFRFRG1CWWxoaVppang5bnFCTUhJVlYyNVcw?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Claudio Vidal, tras el proyecto de transformar las estancias de Lázaro Báez: “Todo lo asqueroso en corrupción que vimos en nuestro país nació en Santa Cruz” - Radio Mitre",
      "medio": "Radio Mitre",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMmx2WktNTzZTNERxeFFZWElZaHRTYUt4T1A3MHlqNmVNd180Y0gzMFpDOFY0SDMyMVA0SXRqdnRzUG8tamw0U2hPRFJ3VHNnV3pSZi1jUEM3YkpCNVJOM1FOa0lOOUdsTUxKZzlHUzBCNXhxRUtLanpLcmFNWUd5V1Z5cjQ0dUFHa1hDd1QtSzJtcWJsMEV4RFd6b3lhQjNDUmV2SmFfakQwZERlNXNJakEwSDI5T1FaRG5ZMEJYMThfTm5Fd1VYVzdVVnRKZGYxV1h4T20zeDBZV09ZWEVsM2pCVzN4NHZfZGc?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPZk1lX3BJQkJIenFMLUhia3oyYVk4S2YyWmoyZHo1VG9DVVkxa0RzMjJYZk9SOXR3UFFvaS04WFJGbk04ZmRZTlpab1dzb2ZDQjFRVzJrc1A0cHF6bkFuSGo5ZHpMZWE3ZlB3RThITTNrU1R6OUVqMDAwUHlTS2dvYzF3SmxSX2FpZGUycDR3YklNX1l0U1dEeUI0SkM2Z3hRVE1RampzWTdLdjlmT3NfQkNOU2t4ZU1QOUNYcFMyazlsRkJKMzNmTE1McWh3SzVQSGZVMzFHcVdYMzFxVjB6U2N6b3BRVHp0dVBDNHZpVl8ycXZKRE1vRmJyZnZUdXFGTTRzSkRrM0prWFNGYW4zTFg2ZV9lUjlPLVNaZ05KOA?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El Gobierno prepara una reunión con la Iglesia para fidelizar el acercamiento tras la visita de León XIV - Infobae",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObXN2MjUtcEx5TjV3U29lQzVQNHpHMDJENmJQMnFUaGRESFk4MW1JYUNqakJDbGo4VXNuZmJpLUZIdG41alI5NHpRRmF5ZlVKdEJ4ejlTb2oyYVRuZUI4bUNwUDRMMnh0S0JyN0ZFOUVUekQ1bHRsU29nYUpLTnAxSFJBSUxYMGFkYmdvLUduSFNQd2FoTWlsU3VDcTl5NDIwWlVOQVFhdGctUmxKUHRKUFNfVE1zS21zd3BfX1hDMmdBb21KemxWa09zWEQtc1pWUDR0ZGRXUGtCT0d2V19vZlc4c9IB_gFBVV95cUxQVlYyZzk2VktmMnpPZHM3M3RuY2F5amtkWWh2T09oM01JMDg3QjdMUXA3dWdiNzFpLTFUN05sVkpNWUthSE9EQ3lfVi1fSENUTGVuYUVveXBrWTZxNmxqdFdoa0dZdU5Ic2M1bk1aanNmLWdMNnRaUmFsdUpieDRST2xWdV9nYmRzYUJFanJ1Vl9tMk0zYkFKRWRxM3Ixd3V2WmdWekNOd2RIcG1RQ3NRNUNYbS02NDZkTU9qUXBQbldUYy1VYk10enpXdzRpcEd4RXA4c0E2ZWZhTkl0cm1kMWo3U3c4STBJUXA2dkJjWFZQdlVOUFBVTlVRR0Q4UQ?oc=5",
+     "t": "\"Que estén presos la preceptora, el psicopedagogo y la directora\": el pedido de la familia de Denisse tras reunirse con Zdero - Alerta Urbana",
+     "medio": "Alerta Urbana",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbS1zN2stWnYxM2xUWEpneHJsRU9seklxMmVMcnJGbkFMcHR5bzBNQzl1bHJVWDJwbWF4bXZsX1ZsRjJYZ2VOWWVIdVAwN3laZldGNUg1YjBja3VXVzRuY0t0QjlTaU03UnBlZ2U3clc4T2d0VGdSaXlEQlkzakZhbWZ5STVDOTluWGJCek9MWXZrNnVnamdKNGRwTld3bk81VDhDdE53LU1KbUtnaDBqVWJKWnpIc2Z6eFZrTnNDS1hwR3BfeEVtcEJuYnpINDhYSkpKWkZ4NWhTVkJFODd0a0lzMDFXRzdBb2RXNml1cF9CQQ?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Ferraresi respaldó a Kicillof y pidió una unidad que permita ganar, pero también transformar - Agencia El Vigía",
-     "medio": "Agencia El Vigía",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkVOOVZUZWx0d1VRUklnb3hsVEY1ZVZQUnJGU2V3QmNpYl82cXUzY19kc0cwbmhiM2o0cjZPQXNnNUlXY3lsVFJBWHcyMGkwZGxPVTdOX0FwamdyQVZ6V2JVYWRSbjNYcjE3d01ra2dEdUNtSlFIVWxQZS0xVjJJNFV5U1ZUdzZBVE9kNEFBNUVIRUdEMWwybHdWeTFmd2FDaldweXJzODE2RW5aWXZ3QVZhUk5ia2trUFQ1dmdEaW9hX2k0QnI1MndVNm8?oc=5",
-     "f": "2026-12-02"
+     "t": "Arjol: \"Ante la oscuridad de Rovira, planteamos un nuevo rumbo de transparencia en Misiones\" - Canal Doce Misiones",
+     "medio": "Canal Doce Misiones",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNDUzVlUtY3h2MW5YcF9keTI2X055NFlTUmtmdnNnSTRuREhIV2Z6Zy1MTnNySThwSngxWXZmaFVFMlB5Sm9KbTNZeWhBRkZwTUROOEw2RVd1Rkt2eEV4Vk5UbzRKeEN1TTFHdGVRXzB2WXNieXRrZDhwdXlMUjJJSldqZXh1UzB0b0I0M2pPVWk3Z1FtRTk0Smk2S3VUNVFlUl96a21XY3RNTVJLMEJXQw?oc=5",
+     "f": "2026-12-03"
     },
     {
-     "t": "Convirtieron en ley el Régimen Legal de Ética y Transparencia de la Función Pública: \"Hoy es un día histórico\", afirmó Frigerio - Elentrerios",
-     "medio": "Elentrerios",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Bd25NVk9xNmdmTk1BU3ctRWR3VlE4Q0Z6aXhNNzVId1N5Rk9uMHNKV01aTl93YkRYVHNCZHdqWk1uSlZ2aVY4eUtqbi1ZN2lpQ1d2NFByN1hKbUhkeXB1VEs1MGt5VVpMREUwZDZYNlBHTHJYODZXN3FR?oc=5",
-     "f": "2026-12-02"
-    },
-    {
-     "t": "Quién era Bianca, la chica de 15 años que murió en un accidente de tránsito volviendo de una fiesta - MinutoUno",
-     "medio": "MinutoUno",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPejBFNGdNMXoxTFpfb1lONDFob3MyaUNIUE9jdjJPNWpmdmtPa2QxRWpZTnYwVUJfaEM0X2ZmWFFOSHNVM3lGQW1FVHFTeGdzSzFfU0gtTmpwNk5pNUNRV1haWC1hVDNHUS1mRS1nSDJfWll0UEhfN0g5V3dXX1h5VjR0MjB6Xzl2MTdweXR4aUppM2hZaUpoU2Vmc3F0bEVRdWZvVlRxMDQ5V18wczNtYVJqTkZOWVpRRk41Nldxdm1pOTFndGc0Xy1B0gHKAUFVX3lxTE96MEU0Z00xejFMWl9vWU40MWhvczJpQ0hQT2N2Mk81amZ2a09rZDFFallOdjBVQl9oQzRfZmZYUU5Ic1UzeUZBbUVUcVN4Z3NLMV9TSC1OanA2Tmk1Q1FXWFpYLWFUM0dRLWZFLWdIMl9aWXRQSF83SDlXd1dfWHlWNHQyMHpfOXYxN3B5dHhpSmkzaFlpSmhTZWZzcXRsRVF1Zm9WVHEwNDlXXzBzM21hUmpORk5ZWlFGTjU2V3F2bWk5MWd0ZzRfLUE?oc=5",
-     "f": "2026-12-02"
+     "t": "Neuquén aprobó el nuevo Código Procesal de Familia: cuándo comenzará a implementarse - Diario Río Negro",
+     "medio": "Diario Río Negro",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUhUWWZXRWhDNEo0SzBJZmtVdzQ1VFgyZ2NNMk1XYU5VeUJxdDNzQXpNaS1GUzZBSjRpaVRvYnozUDRPc1NJcHlBaEF2SlJEV0VpV0lrdFBFWk9uWklsaXlERDNNb1VkbGtOblpWb2xHbnNsRDNuMXo5RWlrMzY4dDdtdWhTTjdMMklUeFZJTWo5R1pMZUhhMnI2V0ZWaHJCckpTSk1WX1V4UmdTMlQ5NzVZdVlxQmxMMzhEQ3ZmM1hkS01zUkk0Y9IB0AFBVV95cUxQMUV2NDlNOVVFSFpSWDBiTlhaTWVscHZBcFpPNW5pa1ZON0xiZDFYRy1aODJaRzJLeGswamd5azdWaU9JT1NtUzhHeGh2cHFmN09RanUxVGlCajRJTF9GUHM3V05oa21yNk92eHh3VFJsMm4zeHV5RkNjSThaaXBVenlYLW1TU3lQeTlLWk5kcmxFZmVTekJCUkVrbE5kUFowdlVMMFdvdjN2c3Z2ejhsb19PMGZvZExveWdUY1hZVzgxNU9oMzBiNnV2Q2tJd0FG?oc=5",
+     "f": "2026-12-03"
     }
    ],
    "share": 10.6
   },
   "mig": {
-   "n": 336,
+   "n": 340,
    "tono": {
-    "n": 336,
-    "pos": 3.6,
+    "n": 340,
+    "pos": 3.8,
     "neu": 73.5,
-    "neg": 22.9,
-    "agresivo": 12.2,
-    "neto": -19.3
+    "neg": 22.6,
+    "agresivo": 12.4,
+    "neto": -18.8
    },
    "encuadre": {
     "a": 120,
-    "b": 36,
-    "b_pct": 23.1
+    "b": 38,
+    "b_pct": 24.1
    },
    "plataformas": {
-    "Medios": 276,
+    "Medios": 280,
     "YouTube": 60
    },
    "semanas": {
@@ -684,11 +683,11 @@
     "2026-10-12": 1,
     "2026-10-19": 1,
     "2026-10-26": 29,
-    "2026-11-02": 30,
-    "2026-11-09": 36,
+    "2026-11-02": 31,
+    "2026-11-09": 37,
     "2026-11-16": 111,
-    "2026-11-23": 48,
-    "2026-11-30": 25
+    "2026-11-23": 49,
+    "2026-11-30": 26
    },
    "titulares": [
     {
@@ -728,25 +727,25 @@
      "f": "2026-12-02"
     }
    ],
-   "share": 2.8
+   "share": 2.7
   },
   "pla": {
-   "n": 863,
+   "n": 885,
    "tono": {
-    "n": 863,
+    "n": 885,
     "pos": 0.7,
-    "neu": 69.9,
-    "neg": 29.4,
+    "neu": 69.7,
+    "neg": 29.6,
     "agresivo": 0.5,
-    "neto": -28.7
+    "neto": -28.9
    },
    "encuadre": {
-    "a": 306,
-    "b": 273,
+    "a": 310,
+    "b": 277,
     "b_pct": 47.2
    },
    "plataformas": {
-    "Medios": 807,
+    "Medios": 829,
     "YouTube": 56
    },
    "semanas": {
@@ -762,68 +761,68 @@
     "2026-10-19": 5,
     "2026-10-26": 92,
     "2026-11-02": 95,
-    "2026-11-09": 130,
-    "2026-11-16": 193,
-    "2026-11-23": 209,
-    "2026-11-30": 107
+    "2026-11-09": 132,
+    "2026-11-16": 194,
+    "2026-11-23": 211,
+    "2026-11-30": 124
    },
    "titulares": [
     {
-     "t": "La Justicia suspendió la privatización de AySA y suma un nuevo obstáculo al programa de ventas del Gobierno - DeGremiales.com",
-     "medio": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRkxxa3EyME5aTUNHanVNVzRtdEhHdHpXMnFIOXZHbXpidGMyODZGRzlreEJhRUVWRHBZY0dfQk1qaHFRZFFOZW1aVGVnVVh5cXpadWNPY2dNNGpvZzhQVFVZc3B6aFhxZjRsaFFvcERIaDFOUzhyNVJvazBLSzM3eFJjamRYTjI4UzlBZXFONzFoV0NHcVp3VkhLTDQ1U3dsdHprY3hfT1BUOHh6M3BSYW01bjhWd1F3aDFHYmxPZnFvSjRyU0VoWFlPNE9EU3pZVjBCREsyYw?oc=5",
+     "t": "Lousteau cuestionó el modelo económico de Milei: “Llevó a las familias y a las pymes al déficit” - Radio del Plata",
+     "medio": "Radio del Plata",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXlyVjZtZmFFdVBac3h0MkxJcEtfNWNRbjJfSHFlRU1VOUxXZ3VTdV9hbEVGZTJ1V1h1UnJ4SjFIYVFQRk1admJHak1QT2d3RTBBclBBNU15OUlhTURDWmZIdmxManVGeUp0NTdNams3ekFKOUVhUzg3dGNOUjBieGlYdEI1dlJVNDJyVUxOQU5PcDhEWU52NDVrU0dYYVRySGRleDhvNU5UUmF1OHZkNFBoMUt2c002?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Lucero auguró que por el déficit mundial de cobre, Argentina se verá beneficiada - Panorama Minero",
-     "medio": "Panorama Minero",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSG5abWp4alhveVA5RmVXRlB2U09Rc1p5QW00eUlFMUpDLWFBWVpEWnpLQm8yX01ZWVFMZzNsd2g5Z18wZm40OTFpTGRMY2paSXNPYy1sYTBCRnBwaWxVZjBSMHZDSFllU0owRmpfbWExbm1mbTJ2NEU5NlhnUW10Nk90X1pCV3JXX19XSEEzaWUtRldVeFpfUW1fa21qY3pXdUFCUkZLalpGVmYwSkhTYnc3VkNqckd4RDdF?oc=5",
+     "t": "Sandra Pettovello firmó el Decreto 1432/2026 y se pagará por última vez en 2026 el bono a jubilados de Anses - MinutoUno",
+     "medio": "MinutoUno",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONnFvN2Q1VnZMMTdLRUlBUFBnanBRYldhNVkycDdGem1ISUJZQTZrS2ZBelFacHI3b05lcEZnQUg3X0RkZWNGLUQyVnFOOUFvRGFZSGJvZVNpcFFLdlkyaFowQnFVd0t0bW5ZY0x5ZURMVjByY2VVMmtaWU1manNrRkJFZG45U09VeE9DZWhEWGQzSDJjRGxxVEdUOFRDOHRFZ3c4Z21IRGZWTmYwMW93MWZsd3RiRGFtY2h4S3NyVmw2OTNfa1RoSjBGbHhNaWM0ek1TczNB0gHWAUFVX3lxTE42cW83ZDVWdkwxN0tFSUFQUGdqcFFiV2E1WTJwN0Z6bUhJQllBNmtLZkF6UVpwcjdvTmVwRmdBSDdfRGRlY0YtRDJWcU45QW9EYVlIYm9lU2lwUUt2WTJoWjBCcVV3S3RtblljTHllRExWMHJjZVUya1pZTWZqc2tGQkVkbjlTT1V4T0NlaERYZDNIMmNEbHFUR1Q4VEM4dEVndzhnbUhEZlZOZjAxb3cxZmx3dGJEYW1jaHhLc3JWbDY5M19rVGhKMEZseE1pYzR6TVNzM0E?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "«El AJUSTE fue solo en el SECTOR PÚBLICO» | GUILLERMO FRANCOS CON MANGUEL - Flipr.news",
-     "medio": "Flipr.news",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZTlHSFE4T1ZvM2JnRW1xR2xJOTI2bUNlWG5zNENNLVItYzA5Yk0tTlRMVnk2WG5nMW8yYmdDbEJrRFhlVndlU0ZpRHhUcnhhT0ZqUDRFV0RHUHFyZFljVXFIRGNhWWFjRG9IX1RDLUFzVDlQaFJPWXprcFZVM1NHTkpneEt2UUNhalU1a1ExRGxKQ21TWU5JakZ3ZUpiTlBJa1l4TG5ieDJSVk54T29zSDcxLUd6ekoxb2UwZg?oc=5",
+     "t": "El ajuste de fondos nacionales pone bajo tensión a las provincias - Noticias Urbanas",
+     "medio": "Noticias Urbanas",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lpdmxpR0VmZkE4Z3h5MmJpazJhWVp6S3hTSDJfajlHaDlaRUp0MHZ0OG9BUy1Ta2NuRTY5aDhhc2pQVE96MFdQekF3bnNxckdrOEVaTDdGMC05SWJjcjZwV1lCeTJEU3BZZXpFV2VPajc3TlNkcjN5WXJoUWZ4MmNDaVpseFY4RzdBMno3TXllS0VnSU1DcWEyd2prQ2Jpb0E?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Sindicatos marchan en Barahona contra modificación del Código Labora - Ciudadoriental.com",
-     "medio": "Ciudadoriental.com",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTk2RlZDOGEzbnNUcFRWcWVZY1FNRUc3eWZhWm1fdkRMNGdRb2laU3RLbXpfV0dia0Z0Z3F3WnRueTZ3aGJmcHQwOVBxeXdOUDFDTnNLSVBnVmxyV3JxVUFjR3ppeHhlSWJRVEJQUmZRb19FVjIzbGdyaFBwZHNJeTB1V3dHLVE?oc=5",
+     "t": "Denuncian sueldos exorbitantes en YPF, la empresa privatizada que CFK y Kicillof recuperaron - Diario Junio",
+     "medio": "Diario Junio",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRTNwQnZUNVNuUE9LaUtZbGEwVWl3bjhiWm5rVEpJODlRN2poVDNNVjQ4YV8zTENwMDJIcHlnMkNlemdHOGFkZ1ZGV3Via2pGSUtqLTZYNmF1ckVieWxIeFU3LXo2TnlhTkk3Mm11WU92aWFoZklRZ05pak1velN4STJXQXVIZnJzbHd2eUVPRUhTMVZPSTA4dXgzeEljVmp3U2tnOGNjbm0wcDVydUdGLUhkRmVnUTAzZVQ4SkpnUm1KU3FjSktNenln?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Camioneros acordó continuidad laboral para 200 trabajadores de Aguas y Gaseosas y el pago de las indemnizaciones - DeGremiales.com",
-     "medio": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMHhpTW5DTVhBYnhyNG1fVEItLTlPNHRNclc0S0FYdmRNeTJWWEpUNWczdW1WbUd6YlpjNzQ0a0RLakkzN2lCX3J4R2RqQllweV9ac1pqc051SWM1aE52TVpoLW9scnFseC1PRE5mWDh2bmVZWlpiVUozWXgyaVlBenQ0WVBsWlpSMjQya0JOQy1ZcUFvdFhZdWVCaGtyRnlIVWRTanIyaEZONDNLcDkyeU5oaHZmTlJFOXhSNlNORFNSdW5zbXlXUlU0OWplZHdMZElyYzA1eDUzWkdvX2c?oc=5",
+     "t": "Bergerot: Ayuso es la motosierra del Estado social - masmadrid.org",
+     "medio": "masmadrid.org",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUThsTEtwem4tc2ZFT2ZlVTRjeVJZdXVmOE1vRTM1OE9HZTVCbkhhMGVydXRsaTVTN2FScHA3b3VweDgwX0EzNlZjcWZCTEpfbUxPVDB4LVNkT0hDUW1SRHBVNndibTFBMUZUTmh6SVlnVDBrX3MzVWg5eHNBV2ZsTUJfeEpSb0k?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Las CTA se retiraron del Consejo del Salario y exigieron un mínimo de casi $1 millón: también reclamaron volver al programa Volver al Trabajo - DeGremiales.com",
-     "medio": "DeGremiales.com",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT0F1LUlMQWxsUUxFZ3hVM1FhMGVuUE9WUXRTdVA0RG93WlBpVE90eTU5eWZIQ1lrVUgxZVBiV3lkbDIxV054Ml96X0RRZXVLa2sxMU9BN0hKaElOcEh6SnpwaFFBblNTWWEzLTdoQUhoVXd5MWtXdFl5ektQaVV1bXNvNFdrZmR4M08xbFNzM1RBVkhpVW5ETngxSEhwbEsyN2pFLUp1NnRtZjI2X0gzek9LRnNDbmpHWGhSS0o5bXVaUFVqNEg2ZWJ5bmtwcnpGaG51QkdqdEsta2k4ZHpDZFRHSVMtNEpsWXBNVTgzT0NORGY4Q2VVU3dIanZvNnhRaVE?oc=5",
+     "t": "Los sindicatos piden al nuevo Gobierno preservar el diálogo social y mantener la reforma laboral y de las pensiones - El Español",
+     "medio": "El Español",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPMGZBOWJ5NENNaXRaa3BwYVJwNFd0N1N0Z09VWWVZaFhGMFJjMDNvSWlhYjZyZWpTQUlCS293YXJsbXhZOHpic3plb3ltRVVlU2xncEZGM0xiUkx1V1JpVEpza1d2Z1VxVVZzM1BNNTlJdF9WVjR1NXJ6NHMxd3M3eU1hNEZoSkFWY3VIN19xZzlHaFAyZFRJb1JpSDEteUg2MW1OT0lvekNubnBMa2hHaXFEVE9Pa0dDZTBxQUw2Ml9NbmJSZ0ZTRERkdnBIVFdBekVCSUdpMHZpcXI2T3VxZFdQbFZjdjZlN3pTNGZqRkpJNjdKQ1d6LUI2cmxuejdBRHdYTHFPZVRkNFJOVE9oZDdn0gGXAkFVX3lxTE9kb0N5bkdXSm54a3JCMEwxZHJVVDhUaDZRNFJHMzFtZi1PNE5BeDBMQlljNXd2MjNCU0tldktTeGJqYmJGc3BuZGMwazlLZ1hLUGF1VWRtcmpoR2FxOE5fTk1IOEdKOVZNeTM0QTNFMTNDQWkwVzhrR041NVBmZlowVm4tRUZvblMxU3RrX29vQmJFZUZXRm9ZVEFGV2dhWFNfRlVvN0QwbXJYblJXd2F1ZlZGa0prUmRxMXpEb0VUN3FLS0FfSzNseEZvc1NDN3I5LS13ajNpVTBVRTRqcC1yQlByb1dRVC1zTXQ2eWNma2dtTk9nWU9oZk9uNl9wdTcwbkp2REhOcFNfOHdnTlBVX1FWU1NVMA?oc=5",
      "f": "2026-12-03"
     }
    ],
    "share": 7.1
   },
   "glo": {
-   "n": 1223,
+   "n": 1284,
    "tono": {
-    "n": 1223,
+    "n": 1284,
     "pos": 4.6,
     "neu": 85.6,
     "neg": 9.8,
-    "agresivo": 0.7,
+    "agresivo": 0.6,
     "neto": -5.2
    },
    "encuadre": {
-    "a": 126,
-    "b": 583,
+    "a": 133,
+    "b": 615,
     "b_pct": 82.2
    },
    "plataformas": {
-    "Medios": 1193,
+    "Medios": 1254,
     "YouTube": 30
    },
    "semanas": {
@@ -836,72 +835,72 @@
     "2026-10-19": 9,
     "2026-10-26": 161,
     "2026-11-02": 117,
-    "2026-11-09": 93,
-    "2026-11-16": 338,
-    "2026-11-23": 291,
-    "2026-11-30": 196
+    "2026-11-09": 102,
+    "2026-11-16": 345,
+    "2026-11-23": 294,
+    "2026-11-30": 238
    },
    "titulares": [
     {
-     "t": "Dólar hoy: cotización del blue, MEP y CCL en tiempo real - Diario El Norte - San Nicolás",
-     "medio": "Diario El Norte - San Nicolás",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVNrc1hSeF9ocEJaeEMyR0V4aHNoZjhnR0tfQ0lBaUJzajlwa1k5cHpTZTBZT28zeV85cVhkelN1aFBSUjlkWVBZUDRLQnVGbHdmd0VyS3l2MGxzMUJ6MGdrX0FvUDZxc2N4dEQ1OTJfSzJTUHhZNjhDa2lHN2FWYjV1c3hQU3VjOHBIcTJObw?oc=5",
+     "t": "Lousteau cuestionó el modelo económico de Milei: “Llevó a las familias y a las pymes al déficit” - Radio del Plata",
+     "medio": "Radio del Plata",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWXlyVjZtZmFFdVBac3h0MkxJcEtfNWNRbjJfSHFlRU1VOUxXZ3VTdV9hbEVGZTJ1V1h1UnJ4SjFIYVFQRk1admJHak1QT2d3RTBBclBBNU15OUlhTURDWmZIdmxManVGeUp0NTdNams3ekFKOUVhUzg3dGNOUjBieGlYdEI1dlJVNDJyVUxOQU5PcDhEWU52NDVrU0dYYVRySGRleDhvNU5UUmF1OHZkNFBoMUt2c002?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Sin haber adherido al régimen se buscan inversiones RIGI - El Diario del Fin del Mundo",
-     "medio": "El Diario del Fin del Mundo",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFI1NkN1YXh0aEd1RDFid20wbGxfNWplaDd0TDM3ZHVvcWFWTUtNVWpPcnJYQXpORVFRRHVyZjBndFFFZ2hNLWJDb292OHFtMDFjU1YwbUlLdUxMTEpxYVl3UUxrS2VZazBDUDBSNUlSMU51dW5sRWtOajluWFk5QjBIS1Y1eFdVNC1WeG9pa3hxMTNtYnlYRHBjcXI5XzBRd3ROOW83Z2NLTnZ2RzQ1S2lvMl91bWNNM1AzZW1B?oc=5",
+     "t": "YPF consiguió un préstamo récord de US$ 1.700 millones de 12 bancos internacionales, con las exportaciones de petróleo como respaldo - Perfil",
+     "medio": "Perfil",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS09VZ0pLY3BRQjZKeWdQdjlzNS1BWGNiN2hBZGdfZHBxUnE1OVprcURuVVF1YXVkU0pfeVlaYmNLa3BSLWtWRlNZNF9tNlBNcnZZaFJxaXRnRS1iRVRJcXdWcXlSenk2M1pwRF96Y2g0SHVMZVBfVVdPOXlKOXlOVUhqLUUwb3FsUEdsZUQ1ODN4b3dBT243dzBCcTV3MHhVLXNsVnFWX0JCZk1BSVgzQ2R5ckJVVVpaM05PY1dFa3Z0eXJvUnc?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "El Mercosur debate su apertura comercial y Milei volverá a cruzarse con Lula - Mendoza Post",
-     "medio": "Mendoza Post",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzZQMHhnNzd4NHJ1ZjREQV9WSVZLRGl1Z2phMFBwUWo2QzRHNEt5MjhjY19RY0FMaEQzeVpCc282X2JoYXdhTlVYaVV4TlUtVWNKeGZpOHM3elFXRFY2Ym54S1JuTmxfaWh4cVJBNXBlNm5DcjFuRWw1UjI3VC16dHZLNVRHWWJKSEJqNDdsd1RzWHVHaHRkMDNYVzBVUEVoNGFVYlFPWGdZcDFZaGJ2bmZEYV9tZ9IBtgFBVV95cUxOYzZQMHhnNzd4NHJ1ZjREQV9WSVZLRGl1Z2phMFBwUWo2QzRHNEt5MjhjY19RY0FMaEQzeVpCc282X2JoYXdhTlVYaVV4TlUtVWNKeGZpOHM3elFXRFY2Ym54S1JuTmxfaWh4cVJBNXBlNm5DcjFuRWw1UjI3VC16dHZLNVRHWWJKSEJqNDdsd1RzWHVHaHRkMDNYVzBVUEVoNGFVYlFPWGdZcDFZaGJ2bmZEYV9tZw?oc=5",
+     "t": "Jalil analizó el escenario económico, el impacto del RIGI y pidió freno a nombramientos en los municipios - El Esquiu",
+     "medio": "El Esquiu",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaHhEbF80ZlYwaEJGeURhSm5MdVNrUUVqcmlOWG9JRDJNMDV3SDN3NjZQTTh1YjVqR002cWs5SlZoY181NXpIalRld0s3dGlBTUNQVVNiVTRpcTdyZDl1cDMwV29FOG43YjQ3bF9rYkE1Szc0LVR3TnpqR2FxRWRULW0tUnEwLThuQU1HU2lRUkxPN2tiUDFzS2VaQmNON3VmMlZkRkZEelhaYzZCa2UtX1pR?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Vaca Muerta: el Gobierno busca que las inversiones del RIGI impulsen a los proveedores nacionales y reactiven la industria - Diario Neuquino",
-     "medio": "Diario Neuquino",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOODJLV1BiQjdiQ3kwNHlhNThoQU1wdVg0M0lETENJZHl3MkR3eEtWOVRqR2FYMWVTbThnX2laYnpQblJ6RmtSb2NwU0dLUGo0NERWNlY4R0hwRFlpYVd4OEhhXzZmT2JmN3pFWEJjM2J1NTdUX0EwdWtXblhaUG9RVklBLXdoR0pEWGRtb3Z3d2RyMExaQnQ4SEQ3UFF6Rlh1SXRVMHlPUVQxaEU2blY0WkxRYURaLVlScmkyTHVqdFdyUjFSRm5yQTVXSjFFSDl2eHNnem5CdVRKRXBRcW5XOUtUbUZNTEU?oc=5",
+     "t": "Moreno celebrará la Misa Criolla y la apertura del Pesebre - Semanario Actualidad",
+     "medio": "Semanario Actualidad",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTJ2WTZNZTFkV05WeXJtMGgweDZPTHJBMV9BUjdpNVhyZ0xoM2JoZEJSdS1nYkFmQ3ZTZG1jdUVjX01sdG45Smo5am14YzBydlpXUWxkYk1NVkl1c2VtRG8xUG9MVUVuQTY0OFdNTFRRY2tZcmYyaGQxSk5lbnZhaDJpWURzY2hFVUNhSV9lQTlVQ3hPWkFRY0RB?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Tierra del Fuego participó de una ronda de negocios del RIGI en la búsqueda de nuevas inversiones - Critica Sur",
-     "medio": "Critica Sur",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME9LMGFWU0JKeU9Mb183XzVRa1lvT2hqS3ZJZHNQNGJyZ0xfandqdk5tcE1aOFVTTWxTbDFqdk5xelFndVNUUDBEZW1sS2hiZ0J6Rk5DTEtIYXh1MExBOEpvMzFfSmc3akpzcUJKNVBEcEIzaGtMdElHSEdPb3JjLTJYVldyS2htVWVBdkJQRnJBTy1oWm41d1F2Q1NGektvSGFWSFkyOWlrUTIwWFNZaG9oUndYZnhQMTdfRTg3djlibXN5b1ZOSjVrTkgtY3RN?oc=5",
+     "t": "El acuerdo UE-Mercosur impulsa el comercio: las exportaciones europeas suben un 9% - The Officer",
+     "medio": "The Officer",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTgzNzRrUVU3eFd3UjY0ZFR2TWc5X2lMN3k5YmFhQl9nZmpfUW5ZUFd4R2hGaXdrMlJvblVmcGJZTU9lMVNQbmQ5ZElyZTRDOFQ4THhyRXVfT1o2SnoxZXJMYjJKcnJMMjV4M2ZULUZ6a0hRVlJPbjVLNnZaNG1oLXFFU0VxdGFBVTVaMzJEcVM3SjJobUh6ZG1YQU1FS2pRVFlQT3R3?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "La UE busca convertirse en el principal socio comercial del Mercosur tras el aumento del 27% de las exportaciones sudamericanas - Infobae",
-     "medio": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOVzdUbzVPcTctd21uYkdncjREdXVtOU91YkF3a3RHdm9KbHJtV0twTWhPbFQ5aUtHeVdUU2ctOVVFbjlGN3UzT0xLS2x1Yy1hTXdvNzRKc2dQZ2t2dHFORFQ1TzNXcXVGZGtMWXhnVnFxVHlsWHo5TURGckNoTkFrdzR1YkRqU1U1bjlzMmxaVlp6WmNEZHBGdFV6b3BLWkRRUkdONVM0R2ozSlE1dzFyVGt4azBnV3dHTEtQX19QR2JWaHBxYmZzOG4xLTR3X3VmeFBKbEZwTHpMTjVyQ0QwaXBuZnE4d19fZlVJZzRFaWpibmdtaUNGbWVtRnJpd1MzWFJSNWc2Y9IBogJBVV95cUxQa3hVeUp5WGRwVHlqR3RoOTR6Nnk2OGltUDNLSDhFZnNqc2dqMl9mWThURVlaZ0xyektPamM3TnJWQk9pdHZXSGpjbnRncHpka3VQUlhvQ2p3N3hXY1dKM3dPT1BENEJaYUlJdGQ5WVVDX0EwN19JZkRzSWwyMEZYek5uRkhJUnVESnVUM2VxS2ZvVDJ4R1NXMHlGWmJvdmdobFF3ZE0tb1B6Mnc0RnJvZ1FKSFJfeDR6QzY0WXRaMkl6R3E4ZHVxTFBEMjhkV3RSVGtLS2xCVFB4dXJxRjhfaGNzOVV2UHY5ZlFQeTByajhkQS12czFpeEJLYm1IVVJwLUFVVWltbVFITmFxNXl3TDBFam9xeGZYMFNhd0tPUXcwUQ?oc=5",
+     "t": "Neuquén Impulsa: Figueroa presentó un programa de créditos para pymes - ADNSUR",
+     "medio": "ADNSUR",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONVFOXzFBV1VtQV9vVDV3NktlYkhyLWxXRE1WY3NSRHVWQ0U1X1J6UGFMYUVUaFVac3VRcVdKYkRyX0F5d01BekVCb1hfTlZ4c2dBcG0ycms0cmhMYWhMdmxlMk43dWl2NTA0ckJ5U1g3QWdBSHZSWE95V3djdkVYMC1yV19SaGRtT0RVa0dZSTNNQWpBZk50ZEJfazd6a18xT2NwUndfQnRlQWdVTndiOVBDQVlDaDBfdkh3WVVwbmhEVG94S2hBTEhn?oc=5",
      "f": "2026-12-03"
     }
    ],
-   "share": 10.0
+   "share": 10.2
   },
   "tec": {
-   "n": 877,
+   "n": 931,
    "tono": {
-    "n": 877,
-    "pos": 7.5,
-    "neu": 80.0,
-    "neg": 12.4,
+    "n": 931,
+    "pos": 7.6,
+    "neu": 80.6,
+    "neg": 11.8,
     "agresivo": 1.1,
-    "neto": -4.9
+    "neto": -4.2
    },
    "encuadre": {
-    "a": 355,
+    "a": 382,
     "b": 83,
-    "b_pct": 18.9
+    "b_pct": 17.8
    },
    "plataformas": {
-    "Medios": 832,
-    "YouTube": 45
+    "Medios": 887,
+    "YouTube": 44
    },
    "semanas": {
-    "2026-08-03": 4,
+    "2026-08-03": 3,
     "2026-08-10": 11,
     "2026-08-17": 1,
     "2026-09-07": 1,
@@ -911,109 +910,109 @@
     "2026-10-12": 8,
     "2026-10-19": 11,
     "2026-10-26": 111,
-    "2026-11-02": 96,
-    "2026-11-09": 99,
-    "2026-11-16": 174,
-    "2026-11-23": 255,
-    "2026-11-30": 99
+    "2026-11-02": 98,
+    "2026-11-09": 108,
+    "2026-11-16": 180,
+    "2026-11-23": 258,
+    "2026-11-30": 134
    },
    "titulares": [
     {
-     "t": "Milei destacó a los gobernadores y anticipó una expansión de la minería en Argentina - Noticias \"d\"",
-     "medio": "Noticias \"d\"",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEEtclNXUEJ2NElJOXVQVnc5SFRSalNsSVB5MEJEMmt6b3BBOVdTYkhlN2NRMDFVRUlDTmlGOV9yN25NOXk0OXpxeUpzVWZPWUk2THo0cGM3S1djWlRMMm9vQmpKVE5fNmUyRVBKS2NpNmxVZTNZRlJ0ODdUMndFaWZZUzVFaEE1V2RBeUxBWWd1Mnh1c3o1UElXM3RVTkJtU0hHN21yWXNGbC1YRjN6LXBXeENEZ0xXRTBoM0d5aGlLVkFR?oc=5",
+     "t": "Torres define su fórmula, Menna, Sastre y Petrolito aparecen entre las alternativas para la vicegobernación - La Posta Comodorense",
+     "medio": "La Posta Comodorense",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3NwSnZkWl84NEFkdDdYU3p2ZU1BeDFoWmF1N2d2MmMzRENVckVnVlVKQ3hSRTFNZHRtcS1NdXlPSzZvQVc3SnNKbkZpNWplOGV6MXdqX1JEcDlrRlNHZjdNcS1vbW1iLXk1cFFvTFdYWXdjaV82c2M0MVM1SldrUDBsaF8tTjRHOFlQek9MUUJVaTR0NWdydkxuMHRBWkNsNURGNG5FTnVlZDJWOFpQYnUtMFBHa2xBZjBqMHQzMWNySS0yZ0o1RmFjYTFWQng0MjFtMHJEQmtFYjV2bnVpQ2c2alBiZw?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Vaca Muerta: el Gobierno busca que las inversiones del RIGI impulsen a los proveedores nacionales y reactiven la industria - Diario Neuquino",
+     "t": "Vaca Muerta suma respaldo financiero internacional: YPF cerró un crédito récord por US$ 1.700 millones - MejorInformado.com",
+     "medio": "MejorInformado.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMnNUakdXNmg0dWJFRDgxZW9INFMtd2diOE1vRXNlQ1RlMk14cnphR3dfeU5weUFFVzRrdWU3TlJXYVg2bWt3VzlxWWpwSU1kQ3NDa2FrQ2V4LVQ4TTdlUmhTc0duYzBacjA2OEhOQlhRYWs4QzFUcmc3Rk9CQnZLUEdjeno2UncteFRtYlc1UTI5NWlTWEVUODdzR0Z5Vl9fNk5jS1dFaGt1X0JrMHN2NF95MmFaTTRYOWpta2UxZDBtZWVaRU96WkZ1cG9pTVQzeElVdHNQTklGZlnSAdsBQVVfeXFMTzJzVGpHVzZoNHViRUQ4MWVvSDRTLXdnYjhNb0VzZUNUZTJNeHJ6YUd3X3lOcHlBRVc0a3VlN05SV2FYNm1rd1c5cVlqcElNZENzQ2tha0NleC1UOE03ZVJoU3NHbmMwWnIwNjhITkJYUWFrOEMxVHJnN0ZPQkJ2S1BHY3p6NlJ3LXhUbWJXNVEyOTVpU1hFVDg3c0dGeVZfXzZOY0tXRWhrdV9CazBzdjRfeTJhWk00WDlqbWtlMWQwbWVlWkVPelpGdXBvaU1UM3hJVXRzUE5JRmZZ?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "YPF consiguió un préstamo récord de US$ 1.700 millones de 12 bancos internacionales, con las exportaciones de petróleo como respaldo - Perfil",
+     "medio": "Perfil",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS09VZ0pLY3BRQjZKeWdQdjlzNS1BWGNiN2hBZGdfZHBxUnE1OVprcURuVVF1YXVkU0pfeVlaYmNLa3BSLWtWRlNZNF9tNlBNcnZZaFJxaXRnRS1iRVRJcXdWcXlSenk2M1pwRF96Y2g0SHVMZVBfVVdPOXlKOXlOVUhqLUUwb3FsUEdsZUQ1ODN4b3dBT243dzBCcTV3MHhVLXNsVnFWX0JCZk1BSVgzQ2R5ckJVVVpaM05PY1dFa3Z0eXJvUnc?oc=5",
+     "f": "2026-12-03"
+    },
+    {
+     "t": "Vaca Muerta: la actividad creció un 50,5% interanual en noviembre y quedó a 17 fracturas del récord histórico - Diario Neuquino",
      "medio": "Diario Neuquino",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOODJLV1BiQjdiQ3kwNHlhNThoQU1wdVg0M0lETENJZHl3MkR3eEtWOVRqR2FYMWVTbThnX2laYnpQblJ6RmtSb2NwU0dLUGo0NERWNlY4R0hwRFlpYVd4OEhhXzZmT2JmN3pFWEJjM2J1NTdUX0EwdWtXblhaUG9RVklBLXdoR0pEWGRtb3Z3d2RyMExaQnQ4SEQ3UFF6Rlh1SXRVMHlPUVQxaEU2blY0WkxRYURaLVlScmkyTHVqdFdyUjFSRm5yQTVXSjFFSDl2eHNnem5CdVRKRXBRcW5XOUtUbUZNTEU?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOURqTm1hTnktRC1uNmVfbm1FbzF1REFGMHh2blhMaGRVS1kxR0czVGhuR1V5MUFFOFJTVFMtLVpsMGtiakE1OHpxclQyYlJqTF92R1R4QUQ1a1BuaDRMMXZVbU5tN3dwSjFBakdvMG9WUjRfRWpwTTN5Y1dmb1J1UU9LR2lpSzl5WnJkVEVTamFVUWJ4WlV0c3JEZndSSU5lcHhoNG52M1ByaXhrRGpxOUowaWRWc0pWQ2hjTTNYY0h1cFBySzFhb3NRbHZHNWJRcnRZ?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Minería: Milei destacó el potencial del sector y defendió el RIGI para atraer inversiones - HolaSalta Noticias",
-     "medio": "HolaSalta Noticias",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG9idEZNRU9IMjhDTW9NZTdMUjNOZ2NObUFpRGY3Zm81VmdKMmQ4S0E0MDZUTDNkNUJwMkhDWjFfYUNvYVNxSGJ6dEZqbDE3V2pWVEpSMlR1cW43SE84OEZlN0FmVHVOTUVBcFlqNFZYX3pHZXFNQ2FWTS1kdnB4NU9rWktsaVhYVko1Q1Q1MzYzS2pWYmI1VngzQWdvaXZNZXgxZTJZNEhUQkE4SWFTeG9yaGowQWc?oc=5",
+     "t": "YPF obtiene préstamo récord de USD 1.700 millones para Vaca Muerta y expansión - Rosario Finanzas",
+     "medio": "Rosario Finanzas",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVRrNk5JY2VJajBQNkkyUFVHRE9sWXIwaGl0S01hdHFyQTd3RkYyanZSNWlUXy1SZzVXX2F5Z2w1LS1wLW9hWVlCUDR3ZGd2NlFxcDhjX1lvVlFKLUM3TDBQd2JzLTlGUUYtaXlxYU9UaTVhajJreDVkcjZITGkyT3k2Z3hLaVRQSzBaU0FzaDMzM0NMTnRoMFRKaFZMVWdTcWZ3NzVpSjNqRDcwb0s2QzlpbjQ?oc=5",
      "f": "2026-12-03"
     },
     {
-     "t": "Weretilneck recorrió con vecinos la obra de agua que beneficiará a 75.000 barilochenses - Gobierno de Río Negro",
-     "medio": "Gobierno de Río Negro",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORG1CLVhHUFJ0bVM1ckV4bmJOd1ljc1NuRWhPNEI3ZWJlaXdKMlJtenBMWDBXOVUwczVmdkQ2WDNOWEJOdXZqdV9kT1ZRQll2ckRSNmZhak93TzFWX3EzWDNOMDBoOG9qSnlpRlV2Y2lKVGs1bEZxa2NDNHdiOExoY0xXakRJSk11U2lxQXpXR3hlMkNmeVdISE00Zy1ob3pHb1l1clZjcFpJdkJtUE9CeHdnQ2I3SXpjdXJEdzQ3cVphcjRRV0RSa1lCRW4xMGMxOEhpT1lB?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Lucero auguró que por el déficit mundial de cobre, Argentina se verá beneficiada - Panorama Minero",
-     "medio": "Panorama Minero",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSG5abWp4alhveVA5RmVXRlB2U09Rc1p5QW00eUlFMUpDLWFBWVpEWnpLQm8yX01ZWVFMZzNsd2g5Z18wZm40OTFpTGRMY2paSXNPYy1sYTBCRnBwaWxVZjBSMHZDSFllU0owRmpfbWExbm1mbTJ2NEU5NlhnUW10Nk90X1pCV3JXX19XSEEzaWUtRldVeFpfUW1fa21qY3pXdUFCUkZLalpGVmYwSkhTYnc3VkNqckd4RDdF?oc=5",
-     "f": "2026-12-03"
-    },
-    {
-     "t": "Litio, cobre y proveedores: los beneficios compartidos de la alianza minera entre la Unión Europea y la Argentina - Panorama Minero",
-     "medio": "Panorama Minero",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbENQODFtdWlyS19XcUYyYzcya1Flb21nMUItZTItZ0xaOFJHMFNuVDRKM09mcFVyTXl6YmVSV0l3TzVkNFdwMzU4YkpqdUFiMDZSV2R0dlVQb3BtZW1pQmM1YmF6ODRIdXBleFJHZTR5UFBpTmIzQjRKdGxuS0d1U1lFM2N5cjFsRHRuTlFQZU5uVVczT0ZQaU4wWUQyMEMxTk5qQUN4V0hVdEd3WldGbnZQN3N2NDZlSUJ1dThqTDZxYmlVamVHZm96amc1SnFKbjVaREplTnoxQVBTZDFmcmtDYnhUQQ?oc=5",
+     "t": "Comodoro Rivadavia. Explosión en PECOM: el millonario negocio petrolero que Torres blinda en Chubut - laizquierdadiario.cl",
+     "medio": "laizquierdadiario.cl",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkVoTVg0MVJKeHh3X2x2aWVIVzR4T3B5WEF5OXM2cV9LZ0lmRDZqVlhNT2FXQ0JqSUFEM2VRSDFETmliTlkyZWpaVkJEWlNxZ1FPQmJrY19Qa1NrT2FhUHAxSGw4Tk9jeVVpV3dUUC1abDJBaTRxZzg3MDJ6WFBRaGZiaFZ3clV5UWVfbHZHSmkwWmhONm9Kb2ZvbUVHaFVEMlBtbGFGQjJiektITFRPeg?oc=5",
      "f": "2026-12-03"
     }
    ],
-   "share": 7.2
+   "share": 7.4
   }
  },
  "figuras": {
   "Javier Milei": {
-   "n": 2671,
-   "sov": 19.0,
+   "n": 2718,
+   "sov": 19.1,
    "tono": {
-    "n": 2671,
-    "pos": 2.8,
+    "n": 2718,
+    "pos": 2.9,
     "neu": 79.4,
-    "neg": 17.8,
+    "neg": 17.7,
     "agresivo": 0.1,
-    "neto": -15.0
+    "neto": -14.8
    },
-   "ult7": 624,
-   "prev7": 610,
+   "ult7": 645,
+   "prev7": 603,
    "plataformas": {
-    "Medios": 2564,
+    "Medios": 2611,
     "YouTube": 107
    },
    "ejes": {
-    "fed": 128,
-    "dem": 127,
-    "int": 110,
+    "fed": 133,
+    "dem": 128,
+    "int": 115,
     "mil": 22,
     "lib": 21,
     "col": 21,
-    "rel": 167,
-    "pro": 64,
+    "rel": 170,
+    "pro": 66,
     "mig": 15,
-    "pla": 139,
-    "glo": 129,
-    "tec": 41
+    "pla": 141,
+    "glo": 137,
+    "tec": 49
    },
    "ig": {
     "usuario": "javiermilei",
-    "followers": 6446569,
+    "followers": 6445856,
     "posts_30d": 60,
-    "er": 0.748,
-    "inter_med": 48239,
+    "er": 0.699,
+    "inter_med": 45062,
     "mejor_formato": "Reel"
    }
   },
   "Karina Milei": {
-   "n": 376,
+   "n": 382,
    "sov": 2.7,
    "tono": {
-    "n": 376,
-    "pos": 4.8,
-    "neu": 90.4,
-    "neg": 4.8,
+    "n": 382,
+    "pos": 4.7,
+    "neu": 90.6,
+    "neg": 4.7,
     "agresivo": 0.3,
     "neto": 0.0
    },
-   "ult7": 143,
+   "ult7": 147,
    "prev7": 63,
    "plataformas": {
-    "Medios": 373,
+    "Medios": 379,
     "YouTube": 3
    },
    "ejes": {
@@ -1032,29 +1031,29 @@
    }
   },
   "Victoria Villarruel": {
-   "n": 297,
+   "n": 300,
    "sov": 2.1,
    "tono": {
-    "n": 297,
+    "n": 300,
     "pos": 2.0,
-    "neu": 75.8,
-    "neg": 22.2,
+    "neu": 76.0,
+    "neg": 22.0,
     "agresivo": 0.0,
-    "neto": -20.2
+    "neto": -20.0
    },
    "ult7": 33,
-   "prev7": 89,
+   "prev7": 91,
    "plataformas": {
-    "Medios": 297
+    "Medios": 300
    },
    "ejes": {
     "fed": 10,
-    "dem": 4,
+    "dem": 5,
     "int": 3,
     "mil": 2,
     "lib": 3,
     "col": 0,
-    "rel": 84,
+    "rel": 85,
     "pro": 5,
     "mig": 0,
     "pla": 15,
@@ -1063,32 +1062,32 @@
    },
    "ig": {
     "usuario": "victoria.villarruel",
-    "followers": 1301062,
+    "followers": 1300884,
     "posts_30d": 6,
-    "er": 0.444,
-    "inter_med": 5783,
+    "er": 0.448,
+    "inter_med": 5823,
     "mejor_formato": "Carrusel"
    }
   },
   "Patricia Bullrich": {
-   "n": 668,
+   "n": 681,
    "sov": 4.8,
    "tono": {
-    "n": 668,
+    "n": 681,
     "pos": 1.6,
-    "neu": 88.5,
-    "neg": 9.9,
+    "neu": 88.7,
+    "neg": 9.7,
     "agresivo": 0.0,
-    "neto": -8.3
+    "neto": -8.1
    },
-   "ult7": 203,
-   "prev7": 168,
+   "ult7": 210,
+   "prev7": 166,
    "plataformas": {
-    "Medios": 667,
+    "Medios": 680,
     "YouTube": 1
    },
    "ejes": {
-    "fed": 13,
+    "fed": 14,
     "dem": 22,
     "int": 9,
     "mil": 7,
@@ -1103,31 +1102,31 @@
    },
    "ig": {
     "usuario": "patobullrich",
-    "followers": 1114571,
-    "posts_30d": 26,
-    "er": 0.54,
-    "inter_med": 6015,
+    "followers": 1114910,
+    "posts_30d": 27,
+    "er": 0.565,
+    "inter_med": 6304,
     "mejor_formato": "Foto"
    }
   },
   "Luis Caputo": {
-   "n": 329,
+   "n": 332,
    "sov": 2.3,
    "tono": {
-    "n": 329,
+    "n": 332,
     "pos": 1.5,
-    "neu": 72.3,
-    "neg": 26.1,
+    "neu": 72.6,
+    "neg": 25.9,
     "agresivo": 0.0,
-    "neto": -24.6
+    "neto": -24.4
    },
-   "ult7": 71,
+   "ult7": 72,
    "prev7": 138,
    "plataformas": {
-    "Medios": 329
+    "Medios": 332
    },
    "ejes": {
-    "fed": 19,
+    "fed": 20,
     "dem": 8,
     "int": 4,
     "mil": 0,
@@ -1137,30 +1136,30 @@
     "pro": 1,
     "mig": 0,
     "pla": 23,
-    "glo": 66,
+    "glo": 67,
     "tec": 3
    }
   },
   "Manuel Adorni": {
-   "n": 248,
+   "n": 251,
    "sov": 1.8,
    "tono": {
-    "n": 248,
+    "n": 251,
     "pos": 0.4,
-    "neu": 79.0,
-    "neg": 20.6,
+    "neu": 79.3,
+    "neg": 20.3,
     "agresivo": 0.0,
-    "neto": -20.2
+    "neto": -19.9
    },
    "ult7": 108,
-   "prev7": 15,
+   "prev7": 18,
    "plataformas": {
-    "Medios": 246,
+    "Medios": 249,
     "YouTube": 2
    },
    "ejes": {
     "fed": 4,
-    "dem": 3,
+    "dem": 4,
     "int": 0,
     "mil": 2,
     "lib": 5,
@@ -1174,20 +1173,20 @@
    }
   },
   "Federico Sturzenegger": {
-   "n": 174,
+   "n": 177,
    "sov": 1.2,
    "tono": {
-    "n": 174,
-    "pos": 8.0,
-    "neu": 66.7,
-    "neg": 25.3,
+    "n": 177,
+    "pos": 7.9,
+    "neu": 67.2,
+    "neg": 24.9,
     "agresivo": 0.0,
-    "neto": -17.3
+    "neto": -17.0
    },
-   "ult7": 50,
+   "ult7": 53,
    "prev7": 29,
    "plataformas": {
-    "Medios": 174
+    "Medios": 177
    },
    "ejes": {
     "fed": 0,
@@ -1236,24 +1235,24 @@
    }
   },
   "Lilia Lemoine": {
-   "n": 168,
+   "n": 177,
    "sov": 1.2,
    "tono": {
-    "n": 168,
+    "n": 177,
     "pos": 0.6,
-    "neu": 74.4,
-    "neg": 25.0,
+    "neu": 75.1,
+    "neg": 24.3,
     "agresivo": 0.0,
-    "neto": -24.4
+    "neto": -23.7
    },
-   "ult7": 37,
-   "prev7": 37,
+   "ult7": 45,
+   "prev7": 38,
    "plataformas": {
-    "Medios": 168
+    "Medios": 177
    },
    "ejes": {
     "fed": 7,
-    "dem": 0,
+    "dem": 1,
     "int": 0,
     "mil": 3,
     "lib": 1,
@@ -1293,20 +1292,20 @@
    }
   },
   "Marcela Pagano": {
-   "n": 132,
+   "n": 135,
    "sov": 0.9,
    "tono": {
-    "n": 132,
-    "pos": 0.8,
+    "n": 135,
+    "pos": 0.7,
     "neu": 68.9,
-    "neg": 30.3,
+    "neg": 30.4,
     "agresivo": 0.0,
-    "neto": -29.5
+    "neto": -29.7
    },
-   "ult7": 16,
+   "ult7": 18,
    "prev7": 40,
    "plataformas": {
-    "Medios": 132
+    "Medios": 135
    },
    "ejes": {
     "fed": 4,
@@ -1324,20 +1323,20 @@
    }
   },
   "Diego Santilli": {
-   "n": 492,
+   "n": 497,
    "sov": 3.5,
    "tono": {
-    "n": 492,
+    "n": 497,
     "pos": 2.0,
     "neu": 90.7,
-    "neg": 7.3,
+    "neg": 7.2,
     "agresivo": 0.0,
-    "neto": -5.3
+    "neto": -5.2
    },
-   "ult7": 123,
-   "prev7": 287,
+   "ult7": 104,
+   "prev7": 303,
    "plataformas": {
-    "Medios": 491,
+    "Medios": 496,
     "YouTube": 1
    },
    "ejes": {
@@ -1356,28 +1355,28 @@
    },
    "ig": {
     "usuario": "diegosantilliok",
-    "followers": 231173,
+    "followers": 231170,
     "posts_30d": 0,
-    "er": 2.001,
-    "inter_med": 4625,
+    "er": 2.0,
+    "inter_med": 4624,
     "mejor_formato": "Carrusel"
    }
   },
   "Mauricio Macri": {
-   "n": 516,
+   "n": 524,
    "sov": 3.7,
    "tono": {
-    "n": 516,
-    "pos": 3.7,
-    "neu": 82.0,
-    "neg": 14.3,
+    "n": 524,
+    "pos": 3.6,
+    "neu": 81.9,
+    "neg": 14.5,
     "agresivo": 0.4,
-    "neto": -10.6
+    "neto": -10.9
    },
-   "ult7": 224,
-   "prev7": 67,
+   "ult7": 230,
+   "prev7": 69,
    "plataformas": {
-    "Medios": 513,
+    "Medios": 521,
     "YouTube": 3
    },
    "ejes": {
@@ -1396,28 +1395,28 @@
    },
    "ig": {
     "usuario": "mauriciomacri",
-    "followers": 1212494,
-    "posts_30d": 6,
-    "er": 0.92,
-    "inter_med": 11151,
+    "followers": 1212974,
+    "posts_30d": 7,
+    "er": 0.738,
+    "inter_med": 8946,
     "mejor_formato": "Foto"
    }
   },
   "Jorge Macri": {
-   "n": 342,
+   "n": 346,
    "sov": 2.4,
    "tono": {
-    "n": 342,
+    "n": 346,
     "pos": 5.8,
-    "neu": 75.1,
-    "neg": 19.0,
+    "neu": 74.9,
+    "neg": 19.4,
     "agresivo": 0.0,
-    "neto": -13.2
+    "neto": -13.6
    },
-   "ult7": 90,
-   "prev7": 84,
+   "ult7": 88,
+   "prev7": 85,
    "plataformas": {
-    "Medios": 341,
+    "Medios": 345,
     "YouTube": 1
    },
    "ejes": {
@@ -1436,28 +1435,28 @@
    },
    "ig": {
     "usuario": "jorgemacri",
-    "followers": 274121,
+    "followers": 274197,
     "posts_30d": 51,
-    "er": 1.971,
-    "inter_med": 5404,
+    "er": 1.718,
+    "inter_med": 4710,
     "mejor_formato": "Reel"
    }
   },
   "Horacio Rodríguez Larreta": {
-   "n": 201,
+   "n": 202,
    "sov": 1.4,
    "tono": {
-    "n": 201,
+    "n": 202,
     "pos": 2.0,
-    "neu": 83.6,
+    "neu": 83.7,
     "neg": 14.4,
     "agresivo": 0.0,
     "neto": -12.4
    },
-   "ult7": 72,
-   "prev7": 37,
+   "ult7": 73,
+   "prev7": 34,
    "plataformas": {
-    "Medios": 200,
+    "Medios": 201,
     "YouTube": 1
    },
    "ejes": {
@@ -1502,20 +1501,20 @@
    }
   },
   "Martín Lousteau": {
-   "n": 57,
+   "n": 58,
    "sov": 0.4,
    "tono": {
-    "n": 57,
-    "pos": 1.8,
-    "neu": 91.2,
-    "neg": 7.0,
+    "n": 58,
+    "pos": 1.7,
+    "neu": 89.7,
+    "neg": 8.6,
     "agresivo": 0.0,
-    "neto": -5.2
+    "neto": -6.9
    },
-   "ult7": 16,
+   "ult7": 17,
    "prev7": 26,
    "plataformas": {
-    "Medios": 57
+    "Medios": 58
    },
    "ejes": {
     "fed": 1,
@@ -1525,10 +1524,10 @@
     "lib": 0,
     "col": 0,
     "rel": 0,
-    "pro": 2,
+    "pro": 3,
     "mig": 0,
-    "pla": 1,
-    "glo": 0,
+    "pla": 2,
+    "glo": 1,
     "tec": 0
    }
   },
@@ -1617,15 +1616,15 @@
    }
   },
   "Emilio Monzó": {
-   "n": 14,
+   "n": 15,
    "sov": 0.1,
    "tono": {
-    "n": 14
+    "n": 15
    },
-   "ult7": 2,
+   "ult7": 3,
    "prev7": 7,
    "plataformas": {
-    "Medios": 14
+    "Medios": 15
    },
    "ejes": {
     "fed": 0,
@@ -1643,24 +1642,24 @@
    }
   },
   "Miguel Ángel Pichetto": {
-   "n": 115,
-   "sov": 0.8,
+   "n": 124,
+   "sov": 0.9,
    "tono": {
-    "n": 115,
+    "n": 124,
     "pos": 0.0,
-    "neu": 61.7,
-    "neg": 38.3,
+    "neu": 58.9,
+    "neg": 41.1,
     "agresivo": 0.0,
-    "neto": -38.3
+    "neto": -41.1
    },
-   "ult7": 88,
+   "ult7": 97,
    "prev7": 10,
    "plataformas": {
-    "Medios": 115
+    "Medios": 124
    },
    "ejes": {
     "fed": 1,
-    "dem": 5,
+    "dem": 6,
     "int": 1,
     "mil": 0,
     "lib": 0,
@@ -1757,24 +1756,24 @@
    }
   },
   "Martín Llaryora": {
-   "n": 349,
+   "n": 356,
    "sov": 2.5,
    "tono": {
-    "n": 349,
-    "pos": 9.2,
-    "neu": 84.2,
-    "neg": 6.6,
+    "n": 356,
+    "pos": 9.0,
+    "neu": 84.0,
+    "neg": 7.0,
     "agresivo": 0.0,
-    "neto": 2.6
+    "neto": 2.0
    },
-   "ult7": 133,
-   "prev7": 77,
+   "ult7": 130,
+   "prev7": 84,
    "plataformas": {
-    "Medios": 348,
+    "Medios": 355,
     "YouTube": 1
    },
    "ejes": {
-    "fed": 55,
+    "fed": 56,
     "dem": 12,
     "int": 0,
     "mil": 1,
@@ -1784,57 +1783,57 @@
     "pro": 2,
     "mig": 1,
     "pla": 9,
-    "glo": 12,
+    "glo": 14,
     "tec": 1
    }
   },
   "Maximiliano Pullaro": {
-   "n": 289,
+   "n": 299,
    "sov": 2.1,
    "tono": {
-    "n": 289,
-    "pos": 15.9,
-    "neu": 76.8,
-    "neg": 7.3,
+    "n": 299,
+    "pos": 16.4,
+    "neu": 76.6,
+    "neg": 7.0,
     "agresivo": 0.0,
-    "neto": 8.6
+    "neto": 9.4
    },
    "ult7": 122,
-   "prev7": 62,
+   "prev7": 65,
    "plataformas": {
-    "Medios": 288,
+    "Medios": 298,
     "YouTube": 1
    },
    "ejes": {
-    "fed": 50,
+    "fed": 51,
     "dem": 4,
     "int": 0,
     "mil": 2,
-    "lib": 24,
+    "lib": 25,
     "col": 0,
     "rel": 2,
     "pro": 4,
     "mig": 0,
     "pla": 1,
-    "glo": 10,
+    "glo": 13,
     "tec": 11
    }
   },
   "Ignacio Torres": {
-   "n": 63,
+   "n": 64,
    "sov": 0.4,
    "tono": {
-    "n": 63,
-    "pos": 3.2,
-    "neu": 90.5,
-    "neg": 6.3,
+    "n": 64,
+    "pos": 3.1,
+    "neu": 90.6,
+    "neg": 6.2,
     "agresivo": 0.0,
     "neto": -3.1
    },
    "ult7": 11,
-   "prev7": 19,
+   "prev7": 20,
    "plataformas": {
-    "Medios": 63
+    "Medios": 64
    },
    "ejes": {
     "fed": 3,
@@ -1852,10 +1851,10 @@
    }
   },
   "Alfredo Cornejo": {
-   "n": 266,
+   "n": 267,
    "sov": 1.9,
    "tono": {
-    "n": 266,
+    "n": 267,
     "pos": 7.5,
     "neu": 82.0,
     "neg": 10.5,
@@ -1863,9 +1862,9 @@
     "neto": -3.0
    },
    "ult7": 75,
-   "prev7": 57,
+   "prev7": 54,
    "plataformas": {
-    "Medios": 266
+    "Medios": 267
    },
    "ejes": {
     "fed": 16,
@@ -1909,64 +1908,64 @@
    }
   },
   "Cristina Kirchner": {
-   "n": 730,
+   "n": 737,
    "sov": 5.2,
    "tono": {
-    "n": 730,
-    "pos": 1.0,
+    "n": 737,
+    "pos": 0.9,
     "neu": 89.7,
-    "neg": 9.3,
+    "neg": 9.4,
     "agresivo": 0.1,
-    "neto": -8.3
+    "neto": -8.5
    },
-   "ult7": 223,
-   "prev7": 144,
+   "ult7": 228,
+   "prev7": 143,
    "plataformas": {
-    "Medios": 724,
+    "Medios": 731,
     "YouTube": 6
    },
    "ejes": {
     "fed": 31,
     "dem": 8,
     "int": 21,
-    "mil": 7,
+    "mil": 8,
     "lib": 6,
     "col": 1,
     "rel": 3,
     "pro": 22,
     "mig": 0,
-    "pla": 5,
+    "pla": 6,
     "glo": 2,
     "tec": 3
    },
    "ig": {
     "usuario": "cristinafkirchner",
-    "followers": 1728150,
+    "followers": 1728104,
     "posts_30d": 0,
     "er": 3.993,
-    "inter_med": 69011,
+    "inter_med": 69005,
     "mejor_formato": "Carrusel"
    }
   },
   "Axel Kicillof": {
-   "n": 735,
+   "n": 743,
    "sov": 5.2,
    "tono": {
-    "n": 735,
-    "pos": 4.1,
-    "neu": 84.9,
-    "neg": 11.0,
+    "n": 743,
+    "pos": 4.0,
+    "neu": 84.8,
+    "neg": 11.2,
     "agresivo": 0.0,
-    "neto": -6.9
+    "neto": -7.2
    },
-   "ult7": 184,
+   "ult7": 188,
    "prev7": 199,
    "plataformas": {
-    "Medios": 732,
+    "Medios": 740,
     "YouTube": 3
    },
    "ejes": {
-    "fed": 58,
+    "fed": 59,
     "dem": 40,
     "int": 9,
     "mil": 0,
@@ -1975,16 +1974,16 @@
     "rel": 32,
     "pro": 9,
     "mig": 1,
-    "pla": 10,
+    "pla": 11,
     "glo": 11,
     "tec": 4
    },
    "ig": {
     "usuario": "kicillofok",
-    "followers": 1204694,
-    "posts_30d": 23,
-    "er": 0.817,
-    "inter_med": 9839,
+    "followers": 1205089,
+    "posts_30d": 24,
+    "er": 0.855,
+    "inter_med": 10302,
     "mejor_formato": "Foto"
    }
   },
@@ -2020,10 +2019,10 @@
    }
   },
   "Sergio Massa": {
-   "n": 367,
+   "n": 368,
    "sov": 2.6,
    "tono": {
-    "n": 367,
+    "n": 368,
     "pos": 3.8,
     "neu": 89.4,
     "neg": 6.8,
@@ -2033,7 +2032,7 @@
    "ult7": 82,
    "prev7": 82,
    "plataformas": {
-    "Medios": 366,
+    "Medios": 367,
     "YouTube": 1
    },
    "ejes": {
@@ -2052,10 +2051,10 @@
    },
    "ig": {
     "usuario": "sergiomassaok",
-    "followers": 462217,
+    "followers": 462200,
     "posts_30d": 2,
-    "er": 2.269,
-    "inter_med": 10485,
+    "er": 2.268,
+    "inter_med": 10484,
     "mejor_formato": "Reel"
    }
   },
@@ -2091,28 +2090,28 @@
    },
    "ig": {
     "usuario": "leandrosantorook",
-    "followers": 661691,
+    "followers": 662012,
     "posts_30d": 12,
-    "er": 4.17,
-    "inter_med": 27590,
+    "er": 4.225,
+    "inter_med": 27967,
     "mejor_formato": "Reel"
    }
   },
   "Mayra Mendoza": {
-   "n": 183,
+   "n": 187,
    "sov": 1.3,
    "tono": {
-    "n": 183,
-    "pos": 11.5,
-    "neu": 80.9,
-    "neg": 7.7,
+    "n": 187,
+    "pos": 11.2,
+    "neu": 81.3,
+    "neg": 7.5,
     "agresivo": 0.0,
-    "neto": 3.8
+    "neto": 3.7
    },
-   "ult7": 41,
-   "prev7": 68,
+   "ult7": 42,
+   "prev7": 70,
    "plataformas": {
-    "Medios": 183
+    "Medios": 187
    },
    "ejes": {
     "fed": 9,
@@ -2122,9 +2121,9 @@
     "lib": 3,
     "col": 2,
     "rel": 3,
-    "pro": 19,
+    "pro": 20,
     "mig": 0,
-    "pla": 3,
+    "pla": 4,
     "glo": 1,
     "tec": 0
    }
@@ -2230,7 +2229,7 @@
     "neto": -13.3
    },
    "ult7": 4,
-   "prev7": 5,
+   "prev7": 6,
    "plataformas": {
     "Medios": 30
    },
@@ -2250,20 +2249,20 @@
    }
   },
   "Myriam Bregman": {
-   "n": 87,
+   "n": 88,
    "sov": 0.6,
    "tono": {
-    "n": 87,
-    "pos": 4.6,
-    "neu": 64.4,
-    "neg": 31.0,
+    "n": 88,
+    "pos": 4.5,
+    "neu": 64.8,
+    "neg": 30.7,
     "agresivo": 0.0,
-    "neto": -26.4
+    "neto": -26.2
    },
-   "ult7": 28,
+   "ult7": 29,
    "prev7": 10,
    "plataformas": {
-    "Medios": 80,
+    "Medios": 81,
     "YouTube": 7
    },
    "ejes": {
@@ -2282,21 +2281,20 @@
    }
   },
   "Nicolás del Caño": {
-   "n": 24,
+   "n": 22,
    "sov": 0.2,
    "tono": {
-    "n": 24,
+    "n": 22,
     "pos": 0.0,
-    "neu": 70.8,
-    "neg": 29.2,
+    "neu": 77.3,
+    "neg": 22.7,
     "agresivo": 0.0,
-    "neto": -29.2
+    "neto": -22.7
    },
    "ult7": 6,
    "prev7": 4,
    "plataformas": {
-    "Medios": 22,
-    "YouTube": 2
+    "Medios": 22
    },
    "ejes": {
     "fed": 0,
@@ -2306,7 +2304,7 @@
     "lib": 0,
     "col": 2,
     "rel": 0,
-    "pro": 1,
+    "pro": 0,
     "mig": 0,
     "pla": 4,
     "glo": 0,
@@ -2340,24 +2338,24 @@
    }
   },
   "Sandra Pettovello": {
-   "n": 109,
+   "n": 115,
    "sov": 0.8,
    "tono": {
-    "n": 109,
-    "pos": 5.5,
-    "neu": 88.1,
-    "neg": 6.4,
+    "n": 115,
+    "pos": 5.2,
+    "neu": 87.0,
+    "neg": 7.8,
     "agresivo": 0.0,
-    "neto": -0.9
+    "neto": -2.6
    },
-   "ult7": 11,
+   "ult7": 17,
    "prev7": 18,
    "plataformas": {
-    "Medios": 109
+    "Medios": 115
    },
    "ejes": {
     "fed": 0,
-    "dem": 17,
+    "dem": 19,
     "int": 0,
     "mil": 0,
     "lib": 1,
@@ -2365,26 +2363,26 @@
     "rel": 10,
     "pro": 6,
     "mig": 0,
-    "pla": 25,
+    "pla": 26,
     "glo": 0,
     "tec": 1
    }
   },
   "Martín Menem": {
-   "n": 235,
+   "n": 245,
    "sov": 1.7,
    "tono": {
-    "n": 235,
-    "pos": 0.9,
-    "neu": 83.8,
-    "neg": 15.3,
+    "n": 245,
+    "pos": 0.8,
+    "neu": 83.3,
+    "neg": 15.9,
     "agresivo": 0.0,
-    "neto": -14.4
+    "neto": -15.1
    },
-   "ult7": 128,
+   "ult7": 137,
    "prev7": 20,
    "plataformas": {
-    "Medios": 235
+    "Medios": 245
    },
    "ejes": {
     "fed": 7,
@@ -2630,8 +2628,8 @@
     "agresivo": 0.0,
     "neto": 7.9
    },
-   "ult7": 15,
-   "prev7": 13,
+   "ult7": 14,
+   "prev7": 14,
    "plataformas": {
     "Medios": 51
    },
@@ -2687,8 +2685,8 @@
     "agresivo": 0.0,
     "neto": 15.7
    },
-   "ult7": 11,
-   "prev7": 3,
+   "ult7": 10,
+   "prev7": 4,
    "plataformas": {
     "Medios": 51
    },
@@ -2708,20 +2706,20 @@
    }
   },
   "Gustavo Valdés": {
-   "n": 33,
+   "n": 34,
    "sov": 0.2,
    "tono": {
-    "n": 33,
-    "pos": 3.0,
-    "neu": 93.9,
-    "neg": 3.0,
+    "n": 34,
+    "pos": 2.9,
+    "neu": 94.1,
+    "neg": 2.9,
     "agresivo": 0.0,
     "neto": 0.0
    },
-   "ult7": 20,
-   "prev7": 2,
+   "ult7": 18,
+   "prev7": 5,
    "plataformas": {
-    "Medios": 33
+    "Medios": 34
    },
    "ejes": {
     "fed": 1,
@@ -2739,15 +2737,20 @@
    }
   },
   "Leandro Zdero": {
-   "n": 19,
+   "n": 20,
    "sov": 0.1,
    "tono": {
-    "n": 19
+    "n": 20,
+    "pos": 35.0,
+    "neu": 55.0,
+    "neg": 10.0,
+    "agresivo": 0.0,
+    "neto": 25.0
    },
-   "ult7": 4,
+   "ult7": 5,
    "prev7": 2,
    "plataformas": {
-    "Medios": 19
+    "Medios": 20
    },
    "ejes": {
     "fed": 2,
@@ -2791,20 +2794,20 @@
    }
   },
   "Rodrigo de Loredo": {
-   "n": 25,
+   "n": 26,
    "sov": 0.2,
    "tono": {
-    "n": 25,
+    "n": 26,
     "pos": 0.0,
-    "neu": 84.0,
-    "neg": 16.0,
+    "neu": 84.6,
+    "neg": 15.4,
     "agresivo": 0.0,
-    "neto": -16.0
+    "neto": -15.4
    },
-   "ult7": 3,
+   "ult7": 4,
    "prev7": 12,
    "plataformas": {
-    "Medios": 24,
+    "Medios": 25,
     "YouTube": 1
    },
    "ejes": {
@@ -2925,20 +2928,20 @@
    }
   },
   "Ricardo Quintela": {
-   "n": 78,
+   "n": 81,
    "sov": 0.6,
    "tono": {
-    "n": 78,
-    "pos": 16.7,
-    "neu": 71.8,
-    "neg": 11.5,
+    "n": 81,
+    "pos": 16.0,
+    "neu": 72.8,
+    "neg": 11.1,
     "agresivo": 0.0,
-    "neto": 5.2
+    "neto": 4.9
    },
-   "ult7": 9,
-   "prev7": 23,
+   "ult7": 11,
+   "prev7": 24,
    "plataformas": {
-    "Medios": 78
+    "Medios": 81
    },
    "ejes": {
     "fed": 18,
@@ -2951,7 +2954,7 @@
     "pro": 2,
     "mig": 0,
     "pla": 5,
-    "glo": 3,
+    "glo": 4,
     "tec": 0
    }
   },
@@ -2966,8 +2969,8 @@
     "agresivo": 0.0,
     "neto": 1.2
    },
-   "ult7": 29,
-   "prev7": 27,
+   "ult7": 28,
+   "prev7": 28,
    "plataformas": {
     "Medios": 83
    },
@@ -2987,20 +2990,20 @@
    }
   },
   "Sergio Uñac": {
-   "n": 46,
+   "n": 48,
    "sov": 0.3,
    "tono": {
-    "n": 46,
-    "pos": 6.5,
-    "neu": 87.0,
-    "neg": 6.5,
+    "n": 48,
+    "pos": 8.3,
+    "neu": 83.3,
+    "neg": 8.3,
     "agresivo": 0.0,
     "neto": 0.0
    },
-   "ult7": 12,
+   "ult7": 14,
    "prev7": 7,
    "plataformas": {
-    "Medios": 46
+    "Medios": 48
    },
    "ejes": {
     "fed": 9,
@@ -3019,7 +3022,7 @@
   },
   "Osvaldo Jaldo": {
    "n": 64,
-   "sov": 0.5,
+   "sov": 0.4,
    "tono": {
     "n": 64,
     "pos": 9.4,
@@ -3059,8 +3062,8 @@
     "agresivo": 0.0,
     "neto": 0.9
    },
-   "ult7": 35,
-   "prev7": 23,
+   "ult7": 33,
+   "prev7": 25,
    "plataformas": {
     "Medios": 108
    },
@@ -3080,23 +3083,23 @@
    }
   },
   "Gustavo Sáenz": {
-   "n": 92,
+   "n": 94,
    "sov": 0.7,
    "tono": {
-    "n": 92,
-    "pos": 6.5,
-    "neu": 87.0,
-    "neg": 6.5,
+    "n": 94,
+    "pos": 6.4,
+    "neu": 87.2,
+    "neg": 6.4,
     "agresivo": 0.0,
     "neto": 0.0
    },
    "ult7": 17,
    "prev7": 13,
    "plataformas": {
-    "Medios": 92
+    "Medios": 94
    },
    "ejes": {
-    "fed": 23,
+    "fed": 25,
     "dem": 2,
     "int": 2,
     "mil": 2,
@@ -3121,8 +3124,8 @@
     "agresivo": 0.0,
     "neto": 19.6
    },
-   "ult7": 29,
-   "prev7": 7,
+   "ult7": 28,
+   "prev7": 8,
    "plataformas": {
     "Medios": 51
    },
@@ -3142,20 +3145,20 @@
    }
   },
   "Alberto Weretilneck": {
-   "n": 43,
+   "n": 44,
    "sov": 0.3,
    "tono": {
-    "n": 43,
-    "pos": 14.0,
-    "neu": 76.7,
-    "neg": 9.3,
+    "n": 44,
+    "pos": 13.6,
+    "neu": 77.3,
+    "neg": 9.1,
     "agresivo": 0.0,
-    "neto": 4.7
+    "neto": 4.5
    },
-   "ult7": 16,
+   "ult7": 17,
    "prev7": 6,
    "plataformas": {
-    "Medios": 43
+    "Medios": 44
    },
    "ejes": {
     "fed": 5,
@@ -3184,7 +3187,7 @@
     "neto": 13.9
    },
    "ult7": 16,
-   "prev7": 17,
+   "prev7": 16,
    "plataformas": {
     "Medios": 123
    },
@@ -3204,20 +3207,20 @@
    }
   },
   "Claudio Vidal": {
-   "n": 141,
+   "n": 145,
    "sov": 1.0,
    "tono": {
-    "n": 141,
-    "pos": 20.6,
-    "neu": 66.7,
-    "neg": 12.8,
+    "n": 145,
+    "pos": 20.0,
+    "neu": 66.2,
+    "neg": 13.8,
     "agresivo": 0.0,
-    "neto": 7.8
+    "neto": 6.2
    },
-   "ult7": 30,
-   "prev7": 36,
+   "ult7": 32,
+   "prev7": 38,
    "plataformas": {
-    "Medios": 141
+    "Medios": 145
    },
    "ejes": {
     "fed": 15,
@@ -3227,7 +3230,7 @@
     "lib": 9,
     "col": 1,
     "rel": 6,
-    "pro": 6,
+    "pro": 7,
     "mig": 2,
     "pla": 2,
     "glo": 2,
@@ -3235,15 +3238,15 @@
    }
   },
   "Gustavo Melella": {
-   "n": 12,
+   "n": 14,
    "sov": 0.1,
    "tono": {
-    "n": 12
+    "n": 14
    },
-   "ult7": 2,
+   "ult7": 3,
    "prev7": 2,
    "plataformas": {
-    "Medios": 11,
+    "Medios": 13,
     "YouTube": 1
    },
    "ejes": {
@@ -3289,20 +3292,20 @@
    }
   },
   "Alberto Fernández": {
-   "n": 158,
-   "sov": 1.1,
+   "n": 173,
+   "sov": 1.2,
    "tono": {
-    "n": 158,
-    "pos": 4.4,
-    "neu": 74.1,
-    "neg": 21.5,
+    "n": 173,
+    "pos": 4.0,
+    "neu": 74.6,
+    "neg": 21.4,
     "agresivo": 0.0,
-    "neto": -17.1
+    "neto": -17.4
    },
-   "ult7": 17,
-   "prev7": 11,
+   "ult7": 27,
+   "prev7": 12,
    "plataformas": {
-    "Medios": 157,
+    "Medios": 172,
     "YouTube": 1
    },
    "ejes": {
@@ -3487,8 +3490,8 @@
    "tono": {
     "n": 2
    },
-   "ult7": 1,
-   "prev7": 0,
+   "ult7": 0,
+   "prev7": 1,
    "plataformas": {
     "Medios": 2
    },
@@ -3622,8 +3625,8 @@
    "tono": {
     "n": 17
    },
-   "ult7": 5,
-   "prev7": 4,
+   "ult7": 3,
+   "prev7": 6,
    "plataformas": {
     "Medios": 17
    },
@@ -3793,15 +3796,15 @@
    }
   },
   "Bernardino Rivadavia": {
-   "n": 13,
+   "n": 14,
    "sov": 0.1,
    "tono": {
-    "n": 13
+    "n": 14
    },
-   "ult7": 4,
+   "ult7": 5,
    "prev7": 1,
    "plataformas": {
-    "Medios": 13
+    "Medios": 14
    },
    "ejes": {
     "fed": 0,
@@ -3829,8 +3832,8 @@
     "agresivo": 0.0,
     "neto": -4.3
    },
-   "ult7": 13,
-   "prev7": 6,
+   "ult7": 11,
+   "prev7": 8,
    "plataformas": {
     "Medios": 23
    },
@@ -3886,8 +3889,8 @@
     "agresivo": 0.0,
     "neto": -3.7
    },
-   "ult7": 6,
-   "prev7": 8,
+   "ult7": 5,
+   "prev7": 9,
    "plataformas": {
     "Medios": 27
    },
@@ -3907,15 +3910,15 @@
    }
   },
   "Domingo Faustino Sarmiento": {
-   "n": 12,
+   "n": 13,
    "sov": 0.1,
    "tono": {
-    "n": 12
+    "n": 13
    },
    "ult7": 2,
-   "prev7": 1,
+   "prev7": 2,
    "plataformas": {
-    "Medios": 12
+    "Medios": 13
    },
    "ejes": {
     "fed": 0,
@@ -4056,7 +4059,7 @@
     "neto": 6.1
    },
    "ult7": 12,
-   "prev7": 11,
+   "prev7": 10,
    "plataformas": {
     "Medios": 49
    },
@@ -4076,20 +4079,20 @@
    }
   },
   "Roque Sáenz Peña": {
-   "n": 21,
-   "sov": 0.1,
+   "n": 22,
+   "sov": 0.2,
    "tono": {
-    "n": 21,
-    "pos": 4.8,
-    "neu": 95.2,
+    "n": 22,
+    "pos": 4.5,
+    "neu": 95.5,
     "neg": 0.0,
     "agresivo": 0.0,
-    "neto": 4.8
+    "neto": 4.5
    },
-   "ult7": 4,
+   "ult7": 5,
    "prev7": 7,
    "plataformas": {
-    "Medios": 21
+    "Medios": 22
    },
    "ejes": {
     "fed": 0,
@@ -4107,20 +4110,20 @@
    }
   },
   "Hipólito Yrigoyen": {
-   "n": 78,
+   "n": 82,
    "sov": 0.6,
    "tono": {
-    "n": 78,
-    "pos": 6.4,
-    "neu": 78.2,
-    "neg": 15.4,
+    "n": 82,
+    "pos": 6.1,
+    "neu": 78.0,
+    "neg": 15.9,
     "agresivo": 0.0,
-    "neto": -9.0
+    "neto": -9.8
    },
-   "ult7": 18,
+   "ult7": 22,
    "prev7": 19,
    "plataformas": {
-    "Medios": 78
+    "Medios": 82
    },
    "ejes": {
     "fed": 5,
@@ -4167,8 +4170,8 @@
    "tono": {
     "n": 17
    },
-   "ult7": 8,
-   "prev7": 0,
+   "ult7": 7,
+   "prev7": 1,
    "plataformas": {
     "Medios": 17
    },
@@ -4219,14 +4222,16 @@
    }
   },
   "Alfredo Palacios": {
-   "n": 0,
+   "n": 1,
    "sov": 0.0,
    "tono": {
-    "n": 0
+    "n": 1
    },
-   "ult7": 0,
+   "ult7": 1,
    "prev7": 0,
-   "plataformas": {},
+   "plataformas": {
+    "Medios": 1
+   },
    "ejes": {
     "fed": 0,
     "dem": 0,
@@ -4322,20 +4327,20 @@
    }
   },
   "Eva Perón": {
-   "n": 108,
+   "n": 109,
    "sov": 0.8,
    "tono": {
-    "n": 108,
-    "pos": 9.3,
-    "neu": 80.6,
-    "neg": 10.2,
+    "n": 109,
+    "pos": 9.2,
+    "neu": 80.7,
+    "neg": 10.1,
     "agresivo": 0.0,
     "neto": -0.9
    },
-   "ult7": 33,
-   "prev7": 17,
+   "ult7": 34,
+   "prev7": 16,
    "plataformas": {
-    "Medios": 108
+    "Medios": 109
    },
    "ejes": {
     "fed": 2,
@@ -4410,8 +4415,8 @@
    "tono": {
     "n": 13
    },
-   "ult7": 4,
-   "prev7": 4,
+   "ult7": 2,
+   "prev7": 6,
    "plataformas": {
     "Medios": 13
    },
@@ -4627,20 +4632,20 @@
    }
   },
   "Raúl Alfonsín": {
-   "n": 45,
+   "n": 46,
    "sov": 0.3,
    "tono": {
-    "n": 45,
-    "pos": 6.7,
-    "neu": 86.7,
-    "neg": 6.7,
+    "n": 46,
+    "pos": 6.5,
+    "neu": 87.0,
+    "neg": 6.5,
     "agresivo": 0.0,
     "neto": 0.0
    },
    "ult7": 7,
    "prev7": 12,
    "plataformas": {
-    "Medios": 45
+    "Medios": 46
    },
    "ejes": {
     "fed": 0,
@@ -4682,20 +4687,20 @@
    }
   },
   "Carlos Menem": {
-   "n": 28,
+   "n": 29,
    "sov": 0.2,
    "tono": {
-    "n": 28,
-    "pos": 7.1,
-    "neu": 89.3,
-    "neg": 3.6,
+    "n": 29,
+    "pos": 6.9,
+    "neu": 89.7,
+    "neg": 3.4,
     "agresivo": 0.0,
     "neto": 3.5
    },
-   "ult7": 14,
+   "ult7": 15,
    "prev7": 1,
    "plataformas": {
-    "Medios": 28
+    "Medios": 29
    },
    "ejes": {
     "fed": 2,
@@ -4724,7 +4729,7 @@
     "neto": -26.2
    },
    "ult7": 10,
-   "prev7": 5,
+   "prev7": 3,
    "plataformas": {
     "Medios": 65
    },
@@ -4820,20 +4825,20 @@
    }
   },
   "Néstor Kirchner": {
-   "n": 119,
+   "n": 120,
    "sov": 0.8,
    "tono": {
-    "n": 119,
-    "pos": 7.6,
-    "neu": 87.4,
-    "neg": 5.0,
+    "n": 120,
+    "pos": 7.5,
+    "neu": 86.7,
+    "neg": 5.8,
     "agresivo": 0.0,
-    "neto": 2.6
+    "neto": 1.7
    },
-   "ult7": 6,
+   "ult7": 7,
    "prev7": 9,
    "plataformas": {
-    "Medios": 119
+    "Medios": 120
    },
    "ejes": {
     "fed": 4,
@@ -5039,8 +5044,8 @@
    "tono": {
     "n": 10
    },
-   "ult7": 2,
-   "prev7": 3,
+   "ult7": 1,
+   "prev7": 1,
    "plataformas": {
     "Medios": 10
    },
@@ -5232,20 +5237,20 @@
    }
   },
   "Rodolfo Walsh": {
-   "n": 75,
+   "n": 76,
    "sov": 0.5,
    "tono": {
-    "n": 75,
+    "n": 76,
     "pos": 1.3,
-    "neu": 68.0,
-    "neg": 30.7,
+    "neu": 68.4,
+    "neg": 30.3,
     "agresivo": 0.0,
-    "neto": -29.4
+    "neto": -29.0
    },
-   "ult7": 13,
+   "ult7": 14,
    "prev7": 4,
    "plataformas": {
-    "Medios": 75
+    "Medios": 76
    },
    "ejes": {
     "fed": 0,
@@ -5315,20 +5320,20 @@
    }
   },
   "Facundo Quiroga": {
-   "n": 289,
-   "sov": 2.1,
+   "n": 292,
+   "sov": 2.0,
    "tono": {
-    "n": 289,
-    "pos": 12.5,
+    "n": 292,
+    "pos": 12.3,
     "neu": 70.2,
-    "neg": 17.3,
+    "neg": 17.5,
     "agresivo": 0.0,
-    "neto": -4.8
+    "neto": -5.2
    },
-   "ult7": 103,
-   "prev7": 107,
+   "ult7": 100,
+   "prev7": 110,
    "plataformas": {
-    "Medios": 289
+    "Medios": 292
    },
    "ejes": {
     "fed": 5,
@@ -5346,20 +5351,20 @@
    }
   },
   "Manuel Belgrano": {
-   "n": 96,
+   "n": 99,
    "sov": 0.7,
    "tono": {
-    "n": 96,
-    "pos": 12.5,
-    "neu": 81.2,
-    "neg": 6.2,
+    "n": 99,
+    "pos": 12.1,
+    "neu": 81.8,
+    "neg": 6.1,
     "agresivo": 0.0,
-    "neto": 6.3
+    "neto": 6.0
    },
-   "ult7": 12,
-   "prev7": 10,
+   "ult7": 13,
+   "prev7": 9,
    "plataformas": {
-    "Medios": 96
+    "Medios": 99
    },
    "ejes": {
     "fed": 2,
@@ -5377,20 +5382,20 @@
    }
   },
   "Mariano Moreno": {
-   "n": 125,
+   "n": 127,
    "sov": 0.9,
    "tono": {
-    "n": 125,
-    "pos": 13.6,
-    "neu": 80.8,
-    "neg": 5.6,
+    "n": 127,
+    "pos": 14.2,
+    "neu": 80.3,
+    "neg": 5.5,
     "agresivo": 0.0,
-    "neto": 8.0
+    "neto": 8.7
    },
    "ult7": 20,
    "prev7": 35,
    "plataformas": {
-    "Medios": 125
+    "Medios": 127
    },
    "ejes": {
     "fed": 2,
@@ -5408,20 +5413,20 @@
    }
   },
   "José de San Martín": {
-   "n": 35,
-   "sov": 0.2,
+   "n": 37,
+   "sov": 0.3,
    "tono": {
-    "n": 35,
-    "pos": 14.3,
-    "neu": 82.9,
-    "neg": 2.9,
+    "n": 37,
+    "pos": 13.5,
+    "neu": 83.8,
+    "neg": 2.7,
     "agresivo": 0.0,
-    "neto": 11.4
+    "neto": 10.8
    },
    "ult7": 2,
    "prev7": 4,
    "plataformas": {
-    "Medios": 35
+    "Medios": 37
    },
    "ejes": {
     "fed": 1,
@@ -5433,7 +5438,7 @@
     "rel": 6,
     "pro": 2,
     "mig": 0,
-    "pla": 4,
+    "pla": 5,
     "glo": 0,
     "tec": 0
    }
@@ -5442,36 +5447,36 @@
  "plataformas": {
   "Medios": {
    "tono": {
-    "n": 25226,
+    "n": 25927,
     "pos": 6.3,
-    "neu": 80.6,
+    "neu": 80.5,
     "neg": 13.1,
     "agresivo": 0.1,
     "neto": -6.8
    },
    "ejes": {
-    "fed": 1493,
-    "dem": 846,
-    "int": 1248,
-    "mil": 828,
-    "lib": 850,
-    "col": 412,
-    "rel": 1462,
-    "pro": 1215,
-    "mig": 276,
-    "pla": 807,
-    "glo": 1193,
-    "tec": 832
+    "fed": 1544,
+    "dem": 857,
+    "int": 1264,
+    "mil": 842,
+    "lib": 871,
+    "col": 416,
+    "rel": 1490,
+    "pro": 1253,
+    "mig": 280,
+    "pla": 829,
+    "glo": 1254,
+    "tec": 887
    }
   },
   "YouTube": {
    "tono": {
-    "n": 1872,
-    "pos": 24.0,
-    "neu": 35.9,
-    "neg": 40.1,
+    "n": 1867,
+    "pos": 24.1,
+    "neu": 36.0,
+    "neg": 39.9,
     "agresivo": 12.7,
-    "neto": -16.1
+    "neto": -15.8
    },
    "ejes": {
     "fed": 29,
@@ -5481,11 +5486,11 @@
     "lib": 46,
     "col": 22,
     "rel": 111,
-    "pro": 80,
+    "pro": 79,
     "mig": 60,
     "pla": 56,
     "glo": 30,
-    "tec": 45
+    "tec": 44
    }
   }
  },
