@@ -377,7 +377,8 @@ def hashtags(df, top=30):
         fig.add_scatter(x=[pos[a][0], pos[b][0]], y=[pos[a][1], pos[b][1]], mode="lines", hoverinfo="skip", showlegend=False,
                         line=dict(color="#34465e", width=0.5 + 4 * d["w"] / mw))
     nodes = list(G.nodes())
-    fig.add_scatter(x=[pos[n][0] for n in nodes], y=[pos[n][1] for n in nodes], mode="markers+text", text=["#" + n if cnt[n] >= sorted(cnt[x] for x in nodes)[-12] else "" for n in nodes],
+    umbral = sorted((cnt[x] for x in nodes), reverse=True)[:12][-1]  # etiqueta solo los 12 más usados
+    fig.add_scatter(x=[pos[n][0] for n in nodes], y=[pos[n][1] for n in nodes], mode="markers+text", text=["#" + n if cnt[n] >= umbral else "" for n in nodes],
                     textposition="top center", textfont=dict(size=11, color=MUTED), showlegend=False,
                     marker=dict(size=[8 + 30 * np.sqrt(cnt[n] / cnt.most_common(1)[0][1]) for n in nodes],
                                 color=[PALETTE[comm[n] % len(PALETTE)] for n in nodes]),
