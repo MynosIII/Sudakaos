@@ -1,0 +1,135 @@
+{
+ "updated_at": "2026-12-04T22:29-03:00",
+ "ads_days": 90,
+ "estado": "ok",
+ "error": null,
+ "figuras": [
+  {
+   "name": "Ramón Lanús",
+   "foco": true,
+   "ads": {
+    "n": 62,
+    "activos": 3,
+    "gasto": [
+     4319400,
+     5015438
+    ],
+    "impresiones": [
+     4483100,
+     5274938
+    ],
+    "moneda": "ARS",
+    "regiones": {
+     "Buenos Aires": 100.0,
+     "Ciudad Autónoma de Buenos Aires": 0.0
+    },
+    "edades": {
+     "25-34": 24.2,
+     "45-54": 18.5,
+     "35-44": 18.1,
+     "55-64": 13.6,
+     "65+": 12.8,
+     "18-24": 12.7,
+     "Unknown": 0.0
+    },
+    "genero": {
+     "male": 52.6,
+     "female": 46.7,
+     "unknown": 0.7
+    },
+    "plataformas": {
+     "facebook": 62,
+     "instagram": 62
+    },
+    "paginas": {
+     "Ramón Lanús": 62
+    },
+    "avisos": [
+     {
+      "t": "En San Isidro nos gusta pasar la tarde en la costa y compartir unos mates al aire libre. Los espero el domingo 15 de noviembre, de 15 a 19 h",
+      "d": "2026-11-10",
+      "u": "https://www.facebook.com/ads/library/?id=1128443226607351"
+     },
+     {
+      "t": "Durante la madrugada, las cámaras de seguridad detectaron a un hombre que escondía una escalera. Desde el Centro de Monitoreo lo seguimos a ",
+      "d": "2026-09-29",
+      "u": "https://www.facebook.com/ads/library/?id=4423471327786030"
+     },
+     {
+      "t": "Visitando la obra de lo que va a ser el nuevo Parque Público en la calle Ipiranga! Los esperamos el domingo 25 de octubre a las 12:30 para i",
+      "d": "2026-10-06",
+      "u": "https://www.facebook.com/ads/library/?id=3992253064404319"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Gustavo Posse",
+   "foco": false,
+   "ads": {
+    "n": 1,
+    "activos": 0,
+    "gasto": [
+     20000,
+     24999
+    ],
+    "impresiones": [
+     30000,
+     34999
+    ],
+    "moneda": "ARS",
+    "regiones": {
+     "Buenos Aires": 100.0
+    },
+    "edades": {
+     "25-34": 38.7,
+     "18-24": 37.4,
+     "35-44": 12.1,
+     "45-54": 6.6,
+     "55-64": 2.9,
+     "65+": 2.3,
+     "Unknown": 0.0
+    },
+    "genero": {
+     "male": 47.0,
+     "female": 43.4,
+     "unknown": 9.6
+    },
+    "plataformas": {
+     "instagram": 1
+    },
+    "paginas": {
+     "Gustavo Posse": 1
+    },
+    "avisos": [
+     {
+      "t": "Hay decisiones que, con el paso del tiempo, demuestran que mirar hacia adelante siempre fue el camino. En San Isidro hubo una forma de enten",
+      "d": "2026-09-23",
+      "u": "https://www.facebook.com/ads/library/?id=1737398145057397"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Axel Kicillof",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Diego Santilli",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Sergio Massa",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  }
+ ]
+}
