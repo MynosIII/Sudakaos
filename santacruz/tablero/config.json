@@ -11,7 +11,12 @@
   "objetivo": "Medirse con Pablo Grasso por la candidatura peronista a gobernador en 2027, frente a la reelección de Claudio Vidal.",
   "fuentes": [
    "https://es.wikipedia.org/wiki/Juan_Carlos_Molina"
-  ]
+  ],
+  "peso": {
+   "competencia": 60,
+   "opinion": 40,
+   "porque": "Es una pelea por la candidatura a gobernador: la comparación con Grasso y Vidal es central."
+  }
  },
  "store_dir": "santacruz/.store",
  "store_prefix": "tablero_",

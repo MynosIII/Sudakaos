@@ -257,11 +257,12 @@
       h.innerHTML='<span class="sl-th-n">'+num+'</span><span class="sl-th-k">'+k.replace(/[<>&]/g,'')+'</span><h2 class="sl-th-t">'+t.replace(/[<>&]/g,'')+'</h2>';
     });
   }
-  /* "En simple" para páginas que no lo calculan solas: Sala.simple('panorama', ['línea', 'línea'], 'por qué importa') */
-  function simple(id,lineas,porque){
+  /* "En simple" para páginas que no lo calculan solas: Sala.simple('panorama', ['qué pasa', ...], 'qué hacer', bueno)
+     Fórmula: pasa esto → hay que hacer esto (o "Cómo aprovecharlo" si bueno=true). */
+  function simple(id,lineas,porque,bueno){
     var sec=document.getElementById('t-'+id);if(!sec||!lineas||!lineas.length)return;
     var el=sec.querySelector(':scope > .qyp');if(!el){el=document.createElement('div');el.className='qyp';var h=sec.querySelector(':scope > .sl-th');sec.insertBefore(el,h?h.nextSibling:sec.firstChild)}
-    el.innerHTML='<div class="qyp-k">En simple</div>'+lineas.map(function(l){return '<p>'+l+'</p>'}).join('')+(porque?'<p class="qyp-p"><b>Por qué importa:</b> '+porque+'</p>':'');
+    el.innerHTML='<div class="qyp-k">En simple</div>'+lineas.map(function(l){return '<p>'+l+'</p>'}).join('')+(porque?'<p class="qyp-h"><b>'+(bueno?'Cómo aprovecharlo:':'Hay que:')+'</b> '+porque+'</p>':'');
   }
   window.Sala=window.Sala||{};window.Sala.simple=simple;
   function init(){

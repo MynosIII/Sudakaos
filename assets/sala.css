@@ -349,3 +349,11 @@ nav button::after{background:var(--acc)!important}
 .kpi .v,.kpi b{font-size:26px!important}
 }
 @media (prefers-reduced-motion:reduce){.tab.on{animation:none}}
+
+/* En simple: fórmula "pasa esto → hay que hacer esto" */
+@media screen{
+.qyp p.qyp-h{font:500 15.5px/1.5 var(--sans)!important;color:var(--txt)!important;margin:10px 0 2px!important;padding:8px 12px!important;background:color-mix(in srgb,var(--acc) 9%,transparent);border-left:2px solid var(--acc)}
+.qyp p.qyp-h b{color:var(--acc)!important;font-weight:700;letter-spacing:.02em}
+.qyp p.qyp-w{font:400 12.5px/1.5 var(--sans)!important;color:var(--dim,var(--muted))!important;margin-top:10px!important}
+}
+@media screen and (max-width:760px){.qyp p.qyp-h{font-size:14px!important}}

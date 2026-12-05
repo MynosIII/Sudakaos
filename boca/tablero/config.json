@@ -11,7 +11,12 @@
   "objetivo": "Llegar a las elecciones del club de diciembre de 2027 con el apoyo de los hinchas intacto y sin que la oposición le gane la agenda.",
   "fuentes": [
    "https://es.wikipedia.org/wiki/Juan_Rom%C3%A1n_Riquelme"
-  ]
+  ],
+  "peso": {
+   "competencia": 40,
+   "opinion": 60,
+   "porque": "En una elección de club define el humor del hincha más que la oposición, que todavía no tiene candidato único."
+  }
  },
  "store_dir": "boca/.store",
  "store_prefix": "tablero_",
@@ -19,12 +24,11 @@
   "Juan Román Riquelme"
  ],
  "rivales": [
-  "Mauricio Macri",
   "Andrés Ibarra",
   "Daniel Angelici",
   "José Beraldi",
   "Walter Klix",
-  "Jorge Amor Ameal"
+  "Mauricio Macri"
  ],
  "co_clave": [],
  "window_days": 365,
