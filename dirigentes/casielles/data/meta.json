@@ -1,0 +1,109 @@
+{
+ "updated_at": "2026-12-04T21:54-03:00",
+ "ads_days": 90,
+ "estado": "ok",
+ "error": null,
+ "figuras": [
+  {
+   "name": "Eugenio Casielles",
+   "foco": true,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Ramiro Marra",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Pilar Ramírez",
+   "foco": false,
+   "ads": {
+    "n": 100,
+    "activos": 0,
+    "gasto": [
+     8938400,
+     10311901
+    ],
+    "impresiones": [
+     4909100,
+     5821500
+    ],
+    "moneda": "ARS",
+    "regiones": {
+     "Ciudad Autónoma de Buenos Aires": 91.8,
+     "Buenos Aires": 5.3,
+     "Córdoba": 0.6,
+     "Santa Fe": 0.5,
+     "Entre Rios": 0.2,
+     "Mendoza": 0.2,
+     "Misiones": 0.2,
+     "Tucuman": 0.1
+    },
+    "edades": {
+     "65+": 28.0,
+     "55-64": 17.5,
+     "25-34": 15.8,
+     "18-24": 14.1,
+     "45-54": 13.2,
+     "35-44": 11.5,
+     "Unknown": 0.0
+    },
+    "genero": {
+     "male": 67.0,
+     "female": 32.6,
+     "unknown": 0.4
+    },
+    "plataformas": {
+     "facebook": 100,
+     "instagram": 100,
+     "threads": 14
+    },
+    "paginas": {
+     "María del Pilar Ramírez": 100
+    },
+    "avisos": [
+     {
+      "t": "El sistema de recolección en CABA tiene más de 20 años. ❌ Pretender que todos los barrios funcionen igual no tiene sentido práctico. No es u",
+      "d": "2026-09-18",
+      "u": "https://www.facebook.com/ads/library/?id=2533123387183302"
+     },
+     {
+      "t": "El sistema de recolección en CABA tiene más de 20 años. ❌ Pretender que todos los barrios funcionen igual no tiene sentido práctico. No es u",
+      "d": "2026-08-24",
+      "u": "https://www.facebook.com/ads/library/?id=1381269510775004"
+     },
+     {
+      "t": "Si querés abrir un local, la Ciudad te pone mil palos en la rueda. Eso se termina. Presentamos la Ley de Libertad Comercial: menos Estado as",
+      "d": "2026-09-18",
+      "u": "https://www.facebook.com/ads/library/?id=1831643318012554"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Jorge Macri",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Leandro Santoro",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Manuel Adorni",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  }
+ ]
+}
