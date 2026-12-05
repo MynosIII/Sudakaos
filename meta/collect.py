@@ -306,7 +306,8 @@ def pauta_tableros(now, cache):
     days = CFG.get("ads_days", 90)
     for slug in CFG.get("tableros_dirigentes", []):
         try:
-            tcfg = json.loads((root / slug / "config.json").read_text(encoding="utf8"))
+            base = HERE.parent / slug if "/" in slug else root / slug  # "roca/tablero": formato único de otro módulo
+            tcfg = json.loads((base / "config.json").read_text(encoding="utf8"))
         except Exception as e:
             print(f"Pauta {slug}: sin config ({e})")
             continue
@@ -320,7 +321,7 @@ def pauta_tableros(now, cache):
             a = cache[name]
             err = err or a.get("error")
             rows.append({"name": name, "foco": name in tcfg.get("focos", []), "ads": a})
-        path = root / slug / "data" / "meta.json"
+        path = base / "data" / "meta.json"
         if err and all(not r["ads"].get("n") for r in rows) and path.exists():
             print(f"Pauta {slug}: error de Meta ({str(err)[:80]}), se mantienen los datos anteriores")
             continue

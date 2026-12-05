@@ -31,12 +31,18 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-SLUG = sys.argv[1] if len(sys.argv) > 1 else "pagano"
+ARG = sys.argv[1] if len(sys.argv) > 1 else "pagano"
 # --solo x: corre solo la búsqueda en X (workflow "X tableros"), sin tocar el resto de las fuentes
 SOLO_X = "--solo" in sys.argv and "x" in sys.argv[sys.argv.index("--solo") + 1:]
-HERE = Path(__file__).resolve().parent / SLUG
+# --solo extras: solo Wikipedia y Google Trends (tableros de formato único que usan el almacén de su módulo)
+SOLO_EXTRAS = "--solo" in sys.argv and "extras" in sys.argv[sys.argv.index("--solo") + 1:]
+ROOT = Path(__file__).resolve().parent
+HERE = ROOT.parent / ARG if "/" in ARG else ROOT / ARG
 CONFIG = json.loads((HERE / "config.json").read_text(encoding="utf8"))
-STORE = HERE / ".store" / "items.jsonl"
+SLUG = CONFIG.get("slug") or ARG
+SDIR = ROOT.parent / CONFIG["store_dir"] if CONFIG.get("store_dir") else HERE / ".store"
+SPRE = CONFIG.get("store_prefix", "")
+STORE = SDIR / "items.jsonl"
 UA = "MonitorDirigentes/0.1 (+https://github.com/MynosIII/Sudakaos; investigación agregada)"
 TAG_RE = re.compile(r"<[^>]+>")
 
@@ -221,7 +227,7 @@ def rss():
 
 
 # ---------------------------------------------------------------- Wikipedia / Wikidata
-WIKI = HERE / ".store" / "wiki.json"
+WIKI = SDIR / f"{SPRE}wiki.json"
 WAPI = "https://es.wikipedia.org/w/api.php?"
 
 
@@ -273,7 +279,7 @@ def wiki():
     return len(out["personas"]), bool(club)
 
 
-TRENDS = HERE / ".store" / "trends.json"
+TRENDS = SDIR / f"{SPRE}trends.json"
 
 
 def trends():
@@ -330,13 +336,13 @@ X_ESTADO = {}
 
 def x_config():
     """Bloque "x" del tablero: en su config.json o en x/tableros.json."""
-    xt = HERE.parent.parent / "x" / "tableros.json"
+    xt = ROOT.parent / "x" / "tableros.json"
     return (json.loads(xt.read_text(encoding="utf8")).get(SLUG) if xt.exists() else None)
 
 
 def x_posts():
     """Posts recientes de X con tope de gasto (ver x/x_api.py)."""
-    sys.path.insert(0, str(HERE.parent.parent / "x"))
+    sys.path.insert(0, str(ROOT.parent / "x"))
     from x_api import buscar
     rows, estado = buscar(SLUG, x_config())
     if not estado.get("ok"):
@@ -361,11 +367,11 @@ def main():
                 known[r["id"]] = r
             except (ValueError, KeyError):
                 pass
-    status_path = HERE / ".store" / "status.json"
+    status_path = SDIR / f"{SPRE}status.json"
     status = {}
     if SOLO_X and status_path.exists():  # conservar el estado de las otras fuentes
         status = json.loads(status_path.read_text(encoding="utf8"))
-    fuentes = [] if SOLO_X else [("youtube", youtube), ("google_news", google_news), ("rss", rss)]
+    fuentes = [] if SOLO_X or SOLO_EXTRAS else [("youtube", youtube), ("google_news", google_news), ("rss", rss)]
     if SOLO_X and x_config():  # X es pago: solo a mano (workflow "X tableros"), nunca en la corrida diaria
         fuentes.insert(0, ("x", x_posts))
     for name, fn in fuentes:
@@ -380,7 +386,8 @@ def main():
         log(source=name, **status[name])
         if name == "x":
             save(known)
-    save(known)
+    if not SOLO_EXTRAS:  # el almacén es del módulo: con extras no se toca
+        save(known)
     status_path.write_text(json.dumps(status, ensure_ascii=False), encoding="utf8")
     if SOLO_X:
         return

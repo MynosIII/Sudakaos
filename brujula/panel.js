@@ -265,6 +265,17 @@
   const get = p => fetch(p, { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
   Promise.all([get('datos/ejes.json'), get('datos/figuras.json'), get(BASE + 'quiz.json'), get(BASE + 'listener.json'), get(BASE + 'cruce.json')]).then(([e, f, q, l, x]) => {
     S.E = e; S.figs = f.ar || []; S.Q = q; S.L = l; S.X = x;
-    cabecera(); tab('panorama'); resumen();
+    cabecera(); tab('panorama'); resumen(); simples();
   });
+  // "En simple": dos o tres líneas en lenguaje llano arriba de cada pestaña
+  function simples() {
+    const S2 = (id, l, p) => window.Sala && Sala.simple(id, l.filter(Boolean), p);
+    const T = S.L.totales || {}, C = (S.Q.campo || {}), ejes = (S.X.ejes || []).filter(e => e.share != null).sort((a, b) => b.share - a.share), al = (S.X.alertas || [])[0];
+    S2('panorama', [`Se escucharon ${fmt(T.textos)} textos de medios y YouTube y se cruzan con las respuestas del quiz.`, ejes[0] ? `El eje del que más se habla hoy: ${esc(ejes[0].nombre.toLowerCase())} (${String(ejes[0].share).replace('.', ',')}% de la conversación).` : '', al ? esc(al.t) : ''], 'muestra en qué temas se divide la gente y de cuáles se habla.');
+    S2('encuesta', [C.validas ? `${fmt(C.validas)} respuestas válidas del quiz.` : `Todavía no hay respuestas válidas suficientes del quiz (${fmt(C.recibidas || 0)} recibidas).`, 'Cada respuesta ubica a la persona en los mismos ejes que la conversación.'], 'es lo que la gente piensa cuando se le pregunta, no solo lo que comenta.');
+    S2('conversacion', [`${fmt(T.textos)} textos entre el ${esc(T.desde || '')} y el ${esc(T.hasta || '')}.`, ejes.length > 1 ? `Los ejes más conversados: ${esc(ejes[0].nombre.toLowerCase())} y ${esc(ejes[1].nombre.toLowerCase())}.` : ''], 'dice de qué se habla sin que nadie pregunte.');
+    S2('cruce', ['Pone lado a lado lo que la gente responde y lo que se conversa en medios y redes.', 'Donde no coinciden hay una oportunidad: un tema que importa y del que nadie habla, o al revés.'], 'es donde aparecen los temas para instalar.');
+    S2('resumen', ['Las acciones que sugieren los datos de hoy, ordenadas por prioridad.'], 'es la página para decidir sin leer todo el tablero.');
+    S2('metodo', ['Fuentes públicas y gratuitas más un quiz propio con controles de calidad de respuesta.', 'Las respuestas demasiado rápidas o repetidas se descartan.'], 'para saber cuánto confiar en cada número.');
+  }
 })();

@@ -1,0 +1,704 @@
+{
+ "nombre": "Monitor Ramón Lanús",
+ "slug": "lanus",
+ "color": "#3987e5",
+ "distrito": "San Isidro",
+ "perfil": {
+  "nombre": "Ramón Lanús",
+  "corto": "Lanús",
+  "cargo": "Intendente de San Isidro (desde diciembre de 2023)",
+  "resumen": "Llegó a la intendencia en 2023 tras romper con Gustavo Posse, que gobernó San Isidro 24 años. Gestiona con foco en seguridad, orden urbano y cuentas municipales, y se acercó a la alianza entre el PRO y La Libertad Avanza en la provincia.",
+  "objetivo": "Consolidar una gestión propia, despegada de Posse, y llegar a 2027 con la reelección en San Isidro como piso.",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Ram%C3%B3n_Lan%C3%BAs"
+  ]
+ },
+ "store_dir": "sanisidro/.store",
+ "store_prefix": "tablero_",
+ "focos": [
+  "Ramón Lanús"
+ ],
+ "rivales": [
+  "Gustavo Posse",
+  "Axel Kicillof",
+  "Diego Santilli",
+  "Sergio Massa"
+ ],
+ "co_clave": [],
+ "window_days": 365,
+ "conversacion_dias": 365,
+ "eleccion": "2027-10-24",
+ "eleccion_nota": "Fecha de referencia: octubre de 2027, cuando se renuevan intendencias en la provincia.",
+ "tema_elecciones": "Elecciones 2027 y candidaturas",
+ "mapa_poder": {
+  "metodo": "Codificación editorial inicial, a revisar con el cliente. Eje horizontal: 0 = peronismo, 100 = La Libertad Avanza. Eje vertical: peso propio en San Isidro y en la provincia. El tamaño de cada punto sale de las menciones medidas.",
+  "eje_x": "← peronismo · · · PRO · · · LLA →",
+  "anot": [
+   [
+    8,
+    "PERONISMO",
+    "#5fb3c9"
+   ],
+   [
+    62,
+    "PRO",
+    "#f2d14b"
+   ],
+   [
+    94,
+    "LLA",
+    "#9085e9"
+   ]
+  ],
+  "puntos": {
+   "Ramón Lanús": {
+    "alineamiento": 68,
+    "peso": 55,
+    "nota": "Intendente en su primer mandato; construye aparato propio tras romper con Posse."
+   },
+   "Gustavo Posse": {
+    "alineamiento": 50,
+    "peso": 45,
+    "nota": "24 años intendente: conserva estructura y llegada en el Concejo."
+   },
+   "Diego Santilli": {
+    "alineamiento": 88,
+    "peso": 75,
+    "nota": "Cara de la alianza LLA-PRO en la provincia."
+   },
+   "Mauricio Macri": {
+    "alineamiento": 65,
+    "peso": 60,
+    "nota": "Jefe del PRO; su relación con Milei define el lugar de Lanús."
+   },
+   "Axel Kicillof": {
+    "alineamiento": 5,
+    "peso": 95,
+    "nota": "Gobernador: administra fondos y seguridad que importan en el distrito."
+   },
+   "Sergio Massa": {
+    "alineamiento": 22,
+    "peso": 55,
+    "nota": "Frente Renovador, con presencia histórica en la zona norte."
+   },
+   "Javier Milei": {
+    "alineamiento": 100,
+    "peso": 100,
+    "nota": "Presidente de la Nación."
+   }
+  }
+ },
+ "intenciones": {
+  "quiere": [
+   "queremos",
+   "quiero",
+   "hay que",
+   "necesitamos",
+   "necesita",
+   "necesitan",
+   "hace falta",
+   "falta de",
+   "que se vaya",
+   "que se vayan",
+   "se tiene que ir",
+   "que renuncie",
+   "fuera",
+   "pedimos",
+   "exigimos",
+   "reclamamos",
+   "que pongan",
+   "que arreglen",
+   "que paguen",
+   "aumento",
+   "trabajo genuino",
+   "que vuelva",
+   "que gobierne",
+   "que se presente",
+   "candidato ya"
+  ],
+  "espera": [
+   "ojalá",
+   "ojala",
+   "espero",
+   "esperamos",
+   "a ver si",
+   "tengo fe",
+   "fe en",
+   "confío",
+   "confio",
+   "confiamos",
+   "se viene",
+   "se vienen",
+   "en 2027",
+   "el año que viene",
+   "vamos a ganar",
+   "vamos a volver",
+   "volver a gobernar",
+   "recuperar santa cruz",
+   "recuperar la provincia",
+   "ilusión",
+   "ilusion",
+   "esperanza",
+   "sueño",
+   "próximo gobernador",
+   "proximo gobernador",
+   "futuro gobernador",
+   "gobernador 2027"
+  ],
+  "critica": [
+   "vergüenza",
+   "verguenza",
+   "desastre",
+   "fracaso",
+   "horrible",
+   "inútil",
+   "inutil",
+   "no sabe",
+   "no saben",
+   "mediocre",
+   "culpa",
+   "culpable",
+   "pésimo",
+   "pesimo",
+   "un asco",
+   "basta",
+   "lamentable",
+   "patético",
+   "patetico",
+   "ridículo",
+   "ridiculo",
+   "nefasto",
+   "incapaz",
+   "chanta",
+   "mentiroso",
+   "mentira",
+   "se robó",
+   "se robo",
+   "chorro",
+   "chorros",
+   "ladrón",
+   "ladron",
+   "corrupto",
+   "corruptos",
+   "corrupción",
+   "corrupcion",
+   "kukas",
+   "kuka",
+   "caradura",
+   "decepción",
+   "decepcion",
+   "hipócrita",
+   "hipocrita",
+   "traidor",
+   "oportunista",
+   "cínico",
+   "cinico",
+   "peor",
+   "fundieron",
+   "destruyeron",
+   "nunca más",
+   "nunca mas"
+  ],
+  "apoya": [
+   "gracias",
+   "excelente",
+   "bien ahí",
+   "bien ahi",
+   "acierto",
+   "felicitaciones",
+   "bravo",
+   "aplausos",
+   "el mejor",
+   "impecable",
+   "lo banco",
+   "bancamos",
+   "todos con",
+   "vamos pablo",
+   "vamos padre",
+   "fuerza padre",
+   "fuerza pablo",
+   "gran persona",
+   "gran tipo",
+   "un lujo",
+   "coherente",
+   "honesto",
+   "buen intendente",
+   "buena gestión",
+   "buena gestion",
+   "orgullo",
+   "genio",
+   "capo",
+   "querido",
+   "sí se puede",
+   "si se puede",
+   "mi voto",
+   "tiene mi voto",
+   "lo voto",
+   "la voto"
+  ]
+ },
+ "temas": {
+  "Inseguridad": [
+   "insegur",
+   "seguridad",
+   "robo",
+   "robaron",
+   "roban",
+   "asalt",
+   "chorro",
+   "delinc",
+   "motochorr",
+   "entradera",
+   "tiroteo",
+   "balacera",
+   "baleado",
+   "arrebat",
+   "saqueo",
+   "patrullero",
+   "policía",
+   "policia",
+   "secuestr",
+   "narco",
+   "droga",
+   "transa"
+  ],
+  "Calles y veredas": [
+   "bache",
+   "pozo",
+   "asfalto",
+   "repavim",
+   "vereda",
+   "cordón",
+   "empedrado",
+   "calle rota",
+   "calles rotas",
+   "adoquín"
+  ],
+  "Inundaciones y desagües": [
+   "inund",
+   "anegad",
+   "desagüe",
+   "desague",
+   "pluvial",
+   "zanja",
+   "arroyo",
+   "alcantarill",
+   "se llueve",
+   "lluvia",
+   "temporal",
+   "tormenta",
+   "sudestada"
+  ],
+  "Tránsito y estacionamiento": [
+   "tránsito",
+   "transito",
+   "embotell",
+   "estacionam",
+   "semáforo",
+   "semaforo",
+   "multa",
+   "fotomulta",
+   "acoplado",
+   "accidente",
+   "choque",
+   "lomo de burro",
+   "velocidad",
+   "acarreo",
+   "grúa",
+   "grua"
+  ],
+  "Transporte público": [
+   "colectivo",
+   "bondi",
+   "tren",
+   "línea mitre",
+   "linea mitre",
+   "tren de la costa",
+   "frecuencia",
+   "parada",
+   "sube",
+   "boleto"
+  ],
+  "Basura y limpieza": [
+   "basura",
+   "residuo",
+   "recolecci",
+   "contenedor",
+   "basural",
+   "limpieza",
+   "barrido",
+   "ratas",
+   "roedor",
+   "mugre",
+   "suciedad"
+  ],
+  "Alumbrado": [
+   "alumbrado",
+   "luminaria",
+   "luz de la calle",
+   "oscur",
+   "lamparita",
+   "poste de luz"
+  ],
+  "Arbolado y espacios verdes": [
+   "árbol",
+   "arbol",
+   "poda",
+   "raíces",
+   "raices",
+   "plaza",
+   "parque",
+   "espacio verde",
+   "costa del río",
+   "costanera",
+   "ribera"
+  ],
+  "Servicios (luz, agua, cloacas)": [
+   "corte de luz",
+   "cortes de luz",
+   "sin luz",
+   "edenor",
+   "aysa",
+   "sin agua",
+   "cloaca",
+   "presión de agua",
+   "gas natural",
+   "metrogas",
+   "naturgy"
+  ],
+  "Tasas e impuestos": [
+   "tasas municipales",
+   "tasa municipal",
+   "tasa vial",
+   "tasa de seguridad",
+   "tasa de alumbrado",
+   "tasas",
+   "abl",
+   "impuesto",
+   "aumento de tasa",
+   "boleta municipal",
+   "tributo",
+   "tarifazo"
+  ],
+  "Urbanismo y construcción": [
+   "edificio",
+   "torre",
+   "construcci",
+   "obra",
+   "demolic",
+   "código urbano",
+   "codigo urbano",
+   "zonificaci",
+   "barrio cerrado",
+   "country",
+   "loteo",
+   "desarrollo inmobiliario"
+  ],
+  "Salud": [
+   "hospital",
+   "salita",
+   "caps",
+   "guardia",
+   "turno",
+   "médico",
+   "medico",
+   "ambulancia",
+   "vacuna",
+   "dengue",
+   "materno infantil"
+  ],
+  "Educación": [
+   "escuela",
+   "colegio",
+   "jardín",
+   "jardin",
+   "docente",
+   "maestr",
+   "aula",
+   "vacante"
+  ],
+  "Situación de calle y social": [
+   "situación de calle",
+   "situacion de calle",
+   "personas en la calle",
+   "indigente",
+   "comedor",
+   "olla popular",
+   "hambre",
+   "pobreza",
+   "desocup",
+   "trabajo"
+  ],
+  "Ruidos y convivencia": [
+   "ruido",
+   "música fuerte",
+   "musica fuerte",
+   "fiesta",
+   "boliche",
+   "perros",
+   "vecino ruidoso",
+   "cuidacoches",
+   "trapito"
+  ],
+  "Elecciones 2027 y candidaturas": [
+   "2027",
+   "elecciones",
+   "candidat",
+   "precandidat",
+   "reelección",
+   "reeleccion",
+   "gobernación",
+   "gobernacion",
+   "intendencia",
+   "lista",
+   "internas",
+   "encuesta"
+  ]
+ },
+ "narrativas": {
+  "Gestión y obra pública": [
+   "obra",
+   "obras",
+   "asfalt",
+   "pavimen",
+   "inaugur",
+   "licitaci",
+   "plaza",
+   "luminaria",
+   "gestión",
+   "gestion"
+  ],
+  "Seguridad": [
+   "insegur",
+   "seguridad",
+   "robo",
+   "delito",
+   "cámaras",
+   "camaras",
+   "policía",
+   "policia",
+   "patrull"
+  ],
+  "Ruptura con Posse": [
+   "posse",
+   "posismo",
+   "ruptura",
+   "interna",
+   "concejo deliberante"
+  ],
+  "Alianza con LLA": [
+   "libertad avanza",
+   "milei",
+   "lla",
+   "alianza",
+   "santilli",
+   "acuerdo"
+  ],
+  "Tasas y cuentas": [
+   "tasa",
+   "tasas",
+   "abl",
+   "impuesto",
+   "presupuesto",
+   "deuda",
+   "aumento"
+  ],
+  "Candidatura 2027": [
+   "2027",
+   "reelección",
+   "reeleccion",
+   "candidat",
+   "gobernación",
+   "gobernacion"
+  ]
+ },
+ "positivo": [
+  "gracias",
+  "excelente",
+  "bien hecho",
+  "muy bien",
+  "mejoró",
+  "mejoro",
+  "felicit",
+  "impecable",
+  "genial",
+  "bravo",
+  "buenísimo",
+  "buenisimo",
+  "por fin",
+  "aplaudo",
+  "orgullo"
+ ],
+ "negativo": [
+  "chorro",
+  "corrupt",
+  "inútil",
+  "inutil",
+  "mentiroso",
+  "verso",
+  "vergüenza",
+  "verguenza",
+  "desastre",
+  "basura",
+  "ladr",
+  "nefasto",
+  "patético",
+  "patetico",
+  "fuera",
+  "vende humo",
+  "no hace nada",
+  "no hacen nada",
+  "abandon",
+  "peor"
+ ],
+ "contexto": [
+  "san isidro",
+  "sanisidrense",
+  "martínez",
+  "martinez",
+  "boulogne",
+  "beccar",
+  "acassuso",
+  "villa adelina",
+  "la cava"
+ ],
+ "excluir_frases": [],
+ "medios_locales": [],
+ "sitios_locales": [],
+ "rss": [],
+ "trends": {
+  "terminos": [
+   "Ramón Lanús",
+   "Gustavo Posse",
+   "Axel Kicillof",
+   "Diego Santilli",
+   "Sergio Massa"
+  ],
+  "geos": {
+   "AR-B": "Provincia de Buenos Aires",
+   "AR": "Argentina"
+  },
+  "geo_local": "AR-B"
+ },
+ "wiki_provincia": [],
+ "stop_extra": [
+  "san",
+  "isidro",
+  "ramon",
+  "ramón",
+  "lanus",
+  "lanús",
+  "buenos",
+  "aires"
+ ],
+ "textos_comentarios": "extracto",
+ "figuras": {
+  "Ramón Lanús": {
+   "alias": [
+    "ramón lanús",
+    "ramon lanus",
+    "intendente lanús",
+    "intendente lanus",
+    "intendente de san isidro"
+   ],
+   "alias_contexto": [
+    "lanús",
+    "lanus"
+   ],
+   "excluir_si": [
+    "partido de lanús",
+    "partido de lanus",
+    "municipio de lanús",
+    "municipio de lanus",
+    "club lanús",
+    "club lanus",
+    "intendente de lanús",
+    "intendente de lanus",
+    "julián álvarez",
+    "julian alvarez"
+   ],
+   "bando": "PRO",
+   "cargo": "Intendente de San Isidro (desde 2023)",
+   "foco": true,
+   "wiki": [
+    "Ramón Lanús"
+   ],
+   "trends": "Ramón Lanús"
+  },
+  "Gustavo Posse": {
+   "alias": [
+    "gustavo posse",
+    "posse"
+   ],
+   "bando": "Oposición",
+   "cargo": "Exintendente de San Isidro (1999-2023)",
+   "wiki": [
+    "Gustavo Posse"
+   ],
+   "trends": "Gustavo Posse"
+  },
+  "Axel Kicillof": {
+   "alias": [
+    "axel kicillof",
+    "kicillof",
+    "kicilof"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Gobernador de Buenos Aires",
+   "wiki": [
+    "Axel Kicillof"
+   ],
+   "trends": "Axel Kicillof"
+  },
+  "Diego Santilli": {
+   "alias": [
+    "diego santilli",
+    "santilli"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Referente de la alianza LLA-PRO en la provincia",
+   "wiki": [
+    "Diego Santilli"
+   ],
+   "trends": "Diego Santilli"
+  },
+  "Mauricio Macri": {
+   "alias": [
+    "mauricio macri",
+    "macri"
+   ],
+   "bando": "PRO",
+   "cargo": "Presidente del PRO",
+   "wiki": [
+    "Mauricio Macri"
+   ],
+   "trends": "Mauricio Macri"
+  },
+  "Javier Milei": {
+   "alias": [
+    "javier milei",
+    "milei"
+   ],
+   "bando": "Nacional",
+   "cargo": "Presidente de la Nación",
+   "wiki": [
+    "Javier Milei"
+   ],
+   "trends": "Javier Milei"
+  },
+  "Sergio Massa": {
+   "alias": [
+    "sergio massa",
+    "massa"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Referente del Frente Renovador",
+   "wiki": [
+    "Sergio Massa"
+   ],
+   "trends": "Sergio Massa"
+  }
+ },
+ "titulo_elecciones": "Titulares sobre 2027 en San Isidro y la provincia",
+ "ig_data": "ig/data/sanisidro.json"
+}

@@ -1,4 +1,5 @@
 """Arma el tablero publicado de un solo dirigente: python dirigentes/build_page.py <slug> <carpeta_salida>
+Formato único: <slug> también puede ser la carpeta de otro módulo ("roca/tablero", "boca/tablero"...).
 
 Cada tablero se comparte por separado con su dirigente, así que la página publicada
 no puede nombrar a los otros: ni en el título o la vista previa del link (description,
@@ -12,15 +13,17 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-slug, out = sys.argv[1], Path(sys.argv[2])
-cfg = json.loads((ROOT / slug / "config.json").read_text(encoding="utf8"))
+arg, out = sys.argv[1], Path(sys.argv[2])
+HERE = ROOT.parent / arg if "/" in arg else ROOT / arg
+cfg = json.loads((HERE / "config.json").read_text(encoding="utf8"))
+slug = cfg.get("slug") or arg
 perfil = cfg.get("perfil", {})
 nombre = perfil.get("nombre") or cfg["nombre"]
 color = cfg.get("color", "#e2557b")
 distrito = cfg.get("distrito", "")
 
 src = (ROOT / "index.html").read_text(encoding="utf8")
-title = f"Monitor {nombre}"
+title = cfg.get("titulo") or f"Monitor {nombre}"
 desc = (f"{nombre}: qué dice, espera y critica la gente, temas que le convienen, flancos "
         f"y comparación con su competencia" + (f" en {distrito}" if distrito else "") + ".")
 t, d = html.escape(title), html.escape(desc)
@@ -45,7 +48,7 @@ s = src
 s = sub1(r'<html lang="es">', f'<html lang="es" data-slug="{slug}">', s)
 s = sub1(r"<title>[^<]*</title>", f"<title>{t}</title>", s)
 s = sub1(r'<meta name="description" content="[^"]*">', meta, s)
-s = sub1(r'<span id="lg-n">[^<]*</span>', f'<span id="lg-n">{html.escape("Monitor " + nombre.split()[-1])}</span>', s)
+s = sub1(r'<span id="lg-n">[^<]*</span>', f'<span id="lg-n">{html.escape(cfg.get("titulo_corto") or "Monitor " + nombre.split()[-1])}</span>', s)
 who = json.dumps([{"s": slug, "n": nombre, "c": color}], ensure_ascii=False)
 s = sub1(r"const WHO=\[.*?\];", f"const WHO={who};", s)
 s = sub1(r"IGReporte\.init\(\{data:.*?\}\)", "IGReporte.init({data:'ig.json'})", s)
@@ -55,10 +58,13 @@ if cfg.get("pais", {}).get("nombre"):
 
 # Ningún otro dirigente del módulo puede quedar nombrado en la página
 # "comparte_con": tableros que se nombran entre sí a propósito (p. ej. hermanos con candidatura conjunta)
-otros = [p for p in sorted(x.name for x in ROOT.iterdir() if (x / "config.json").exists())
-         if p != slug and p not in cfg.get("comparte_con", [])]
+# (incluye a los tableros de formato único de otros módulos: <módulo>/tablero)
+cfgs = {x.name: x for x in ROOT.iterdir() if (x / "config.json").exists()}
+cfgs |= {json.loads((x / "config.json").read_text(encoding="utf8")).get("slug", x.parent.name): x
+         for x in ROOT.parent.glob("*/tablero") if (x / "config.json").exists()}
+otros = [p for p in sorted(cfgs) if p != slug and p not in cfg.get("comparte_con", [])]
 for o in otros:
-    oc = json.loads((ROOT / o / "config.json").read_text(encoding="utf8"))
+    oc = json.loads((cfgs[o] / "config.json").read_text(encoding="utf8"))
     on = (oc.get("perfil") or {}).get("nombre") or oc["nombre"]
     for marca in {o, on, on.split()[-1]}:
         if marca.lower() in s.lower():
@@ -66,9 +72,9 @@ for o in otros:
 
 out.mkdir(parents=True, exist_ok=True)
 (out / "index.html").write_text(s, encoding="utf8")
-if (ROOT / slug / "data").is_dir():
-    shutil.copytree(ROOT / slug / "data", out / "data", dirs_exist_ok=True)
-ig = ROOT.parent / "ig" / "data" / f"dirigentes-{slug}.json"
+if (HERE / "data").is_dir():
+    shutil.copytree(HERE / "data", out / "data", dirs_exist_ok=True)
+ig = ROOT.parent / (cfg.get("ig_data") or f"ig/data/dirigentes-{slug}.json")
 if ig.exists():
     shutil.copy(ig, out / "ig.json")
 print(f"{slug}: {title} -> {out}")

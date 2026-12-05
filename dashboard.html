@@ -740,6 +740,25 @@ Promise.all([J('radar/data/radar.json',window.RADAR),J('radar/data/actors.json',
   drawTab('panorama');
   const h=decodeURIComponent(location.hash.slice(1));if(h){const b=$(`#tabs button[data-t="${h}"]`);if(b)b.click();else if(byName[h])go(h)}
   if(massa&&massa.n&&!sel.includes('Sergio Massa'))sel.push('Sergio Massa');
+  // ---------- "En simple": dos o tres líneas en lenguaje llano arriba de cada pestaña ----------
+  const S2=(id,l,p)=>window.Sala&&Sala.simple(id,l,p);
+  const AR=ACT.filter(a=>a.pais==='AR'&&a.n).sort((a,b)=>b.n-a.n),top=AR[0]||{},sube=[...AR].filter(a=>a.last7>=20&&a.delta!=null).sort((a,b)=>b.delta-a.delta)[0],baja=[...AR].filter(a=>a.prev7>=20&&a.delta!=null).sort((a,b)=>a.delta-b.delta)[0];
+  const tn=s.tone||{},nar=(s.narratives||[])[0];let agTop=null;
+  const simples=()=>{
+    S2('panorama',[`Se leyeron ${fmt(s.posts)} textos de redes y medios entre el ${esc(s.from||'')} y el ${esc(s.to||'')}.`,top.name?`El dirigente argentino más nombrado es ${esc(top.name)}, con el ${String(top.share).replace('.',',')}% de la conversación.`:'',alerts[0]?`Alerta del día: ${esc(alerts[0].titulo)}.`:''].filter(Boolean),'muestra quién marca la agenda hoy y quién se está acelerando.');
+    S2('politicos',[`${fmt(ACT.length)} dirigentes seguidos todos los días.`,sube?`El que más creció esta semana: ${esc(sube.name)} (${sube.delta>0?'+':''}${sube.delta}% de menciones).`:'',baja&&baja!==sube?`El que más cayó: ${esc(baja.name)} (${baja.delta}%).`:''].filter(Boolean),'para ver de un vistazo quién sube, quién baja y cómo lo tratan.');
+    S2('massa',['Massa y Galmarini frente a su competencia: cuánto se habla de cada uno y qué temas nadie está tomando.',agTop?`Tema que nadie está tomando y más se conversa: «${esc(agTop)}».`:''].filter(Boolean),'los temas que nadie ocupa son la forma más barata de instalarse.');
+    S2('nubes',['Las palabras que más se repiten cuando se habla de cada dirigente.','Tocá una palabra para ver las notas y comentarios de donde sale.'],'dice con qué ideas asocia la gente a cada uno, en sus propias palabras.');
+    S2('cubo',[`Ubica a ${fmt(Object.keys((POS&&POS.positions)||{}).length)} dirigentes en tres ejes: economía, valores y estilo político.`,'Los más cercanos entre sí compiten por el mismo votante.'],'sirve para elegir aliados que no contradigan y rivales a los que diferenciarse.');
+    S2('conversacion',[nar?`La conversación que más circula gira alrededor de «${esc(nar.narrativa)}» (${fmt(nar.publicaciones)} publicaciones).`:'Las conversaciones que más circulan, agrupadas por tema.',`El tono general es ${Math.round(tn.NEG||0)}% negativo y ${Math.round(tn.POS||0)}% positivo.`],'muestra de qué se habla de verdad, más allá de lo que dicen los medios.');
+    S2('busquedas',['Qué tanto busca la gente en Google a cada dirigente, comparados entre sí.','Un salto en las búsquedas suele anticipar un tema que va a crecer en medios.'],'es la señal más rápida de interés real, sin intermediarios.');
+    S2('integridad',[`${fmt(s.factchecks)} chequeos de verificadores en el período.`,(s.coordination||{}).cuentas?`${fmt(s.coordination.cuentas)} cuentas con señales de actuar coordinadas.`:'No se detectaron cuentas actuando de forma coordinada.'],'ayuda a separar una ola real de una campaña armada.');
+    S2('metodo',[`Todo sale de fuentes públicas y gratuitas: ${fmt(s.news)} notas de ${fmt(s.outlets)} medios y ${fmt(s.social_posts)} publicaciones y comentarios.`,'Las redes no son una encuesta: muestran a quienes hablan, no a todo el electorado.'],'para saber cuánto confiar en cada número.');
+    S2('meta',['Instagram y avisos pagos en Facebook e Instagram de los dirigentes seguidos.','Quién publica más, a quién le rinde y quién está pagando para llegar.'],'muestra la pelea por la atención en el canal propio de cada uno.');
+    S2('resumen',['Las acciones que sugieren los datos de hoy, ordenadas por prioridad.','Se puede bajar en PDF para compartir.'],'es la página para decidir qué hacer esta semana sin leer todo el tablero.');
+  };
+  if(window.MassaPanel&&MassaPanel.load)MassaPanel.load().then(d=>{const a=(d&&d.agenda||[]).filter(x=>x.pct_sin_dirigente>=50).sort((x,y)=>y.n-x.n)[0];agTop=a&&a.tema;simples()}).catch(()=>{});
+  simples();
 });
 </script>
 <script src="assets/ig.js"></script>

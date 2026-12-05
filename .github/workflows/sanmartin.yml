@@ -9,6 +9,8 @@ on:
     paths:
       - 'sanmartin/config.json'
       - 'sanmartin/*.py'
+      - 'sanmartin/tablero/config.json'
+      - 'dirigentes/analyze.py'
       - '.github/workflows/sanmartin.yml'
 
 permissions:
@@ -55,6 +57,11 @@ jobs:
         run: timeout 1200 python sanmartin/collect.py || echo "recolección cortada por tiempo"
       - name: Analyze
         run: python sanmartin/analyze.py
+      # Formato único: el mismo motor que los tableros de dirigentes, sobre el almacén de este módulo
+      - name: Analyze (formato único)
+        run: |
+          timeout 300 python dirigentes/collect.py sanmartin/tablero --solo extras || echo "wiki/trends cortado"
+          python dirigentes/analyze.py sanmartin/tablero
       - name: Save store
         if: always()
         uses: actions/cache/save@v4
@@ -68,7 +75,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add sanmartin/data/sanmartin.json sanmartin/data/textos.json
+          git add sanmartin/data/sanmartin.json sanmartin/data/textos.json sanmartin/tablero/data
           if ! git diff --cached --quiet; then
             git commit -m 'San Martín: actualizar agregados'
             for i in 1 2 3; do

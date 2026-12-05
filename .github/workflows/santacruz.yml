@@ -9,6 +9,8 @@ on:
     paths:
       - 'santacruz/config.json'
       - 'santacruz/*.py'
+      - 'santacruz/tablero/config.json'
+      - 'dirigentes/analyze.py'
       - '.github/workflows/santacruz.yml'
 
 permissions:
@@ -56,6 +58,11 @@ jobs:
         run: timeout 1200 python santacruz/collect.py || echo "recolección cortada por tiempo"
       - name: Analyze
         run: python santacruz/analyze.py
+      # Formato único: el mismo motor que los tableros de dirigentes, sobre el almacén de este módulo
+      - name: Analyze (formato único)
+        run: |
+          timeout 300 python dirigentes/collect.py santacruz/tablero --solo extras || echo "wiki/trends cortado"
+          python dirigentes/analyze.py santacruz/tablero
       - name: Save store
         if: always()
         uses: actions/cache/save@v4
@@ -69,7 +76,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add santacruz/data/santacruz.json santacruz/data/textos.json
+          git add santacruz/data/santacruz.json santacruz/data/textos.json santacruz/tablero/data
           if ! git diff --cached --quiet; then
             git commit -m 'Santa Cruz: actualizar agregados'
             for i in 1 2 3; do

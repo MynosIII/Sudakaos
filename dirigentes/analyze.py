@@ -22,19 +22,25 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-SLUG = sys.argv[1] if len(sys.argv) > 1 else "pagano"
+ARG = sys.argv[1] if len(sys.argv) > 1 else "pagano"
 ROOT = Path(__file__).resolve().parent
-HERE = ROOT / SLUG
+# Formato único: "boca/tablero", "roca/tablero"... analiza con este mismo motor el almacén de otro módulo
+# (config "store_dir": carpeta .store del módulo; "store_prefix": prefijo de wiki/trends/status propios).
+HERE = ROOT.parent / ARG if "/" in ARG else ROOT / ARG
 sys.path.insert(0, str(ROOT.parent / "radar"))
 import nlp  # noqa: E402  (tono/emoción/agresividad compartidos con el Radar)
 
 CONFIG = json.loads((HERE / "config.json").read_text(encoding="utf8"))
-STORE = HERE / ".store" / "items.jsonl"
-STATUS = HERE / ".store" / "status.json"
-WIKI = HERE / ".store" / "wiki.json"
-NLP_CACHE = HERE / ".store" / "nlp.jsonl.gz"
+SLUG = CONFIG.get("slug") or ARG
+SDIR = ROOT.parent / CONFIG["store_dir"] if CONFIG.get("store_dir") else HERE / ".store"
+SPRE = CONFIG.get("store_prefix", "")
+STORE = SDIR / "items.jsonl"
+STATUS = SDIR / "status.json"
+STATUS2 = SDIR / f"{SPRE}status.json"
+WIKI = SDIR / f"{SPRE}wiki.json"
+NLP_CACHE = SDIR / "nlp.jsonl.gz"
 OUT = HERE / "data" / "monitor.json"
-TRENDS = HERE / ".store" / "trends.json"
+TRENDS = SDIR / f"{SPRE}trends.json"
 TEXTOS = HERE / "data" / "textos.json"
 FOCOS = CONFIG["focos"]
 FOCO = FOCOS[0]
@@ -634,6 +640,8 @@ def main():
     TEXTOS.write_text(json.dumps({"updated_at": iso(now), "items": pub}, ensure_ascii=False, separators=(",", ":")), encoding="utf8")
 
     status = json.loads(STATUS.read_text(encoding="utf8")) if STATUS.exists() else {}
+    if SPRE and STATUS2.exists():  # wiki y trends propios del tablero, recolectados aparte
+        status |= json.loads(STATUS2.read_text(encoding="utf8"))
     news_all = [r for r in texts if r["kind"] == "news"]
     out = {
         "updated_at": iso(now), "nombre": CONFIG["nombre"], "focos": FOCOS, "eleccion_nota": CONFIG.get("eleccion_nota", ""), "window_days": CONFIG["window_days"],

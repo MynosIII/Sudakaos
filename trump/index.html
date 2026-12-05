@@ -391,8 +391,24 @@ function init(){
   $('#ticker').innerHTML=H.slice(0,22).map(h=>`<span><em style="color:${LEAN_C[h.l]||C.muted}">${esc(h.o.toUpperCase())}</em>${esc(h.t)}</span>`).join('')||'<span>Todavía sin titulares</span>';
   if(!D.totals.news&&!D.totals.polls)$('#warn').innerHTML='<div class="warnbox">La primera corrida todavía está completando el tablero.</div>';
   $('#foot').innerHTML=`Demo en vivo de <a href="../../">Sudakaos LATAM</a> · solo fuentes públicas y gratuitas · se actualiza todos los días · última actualización ${new Date(D.updated_at).toLocaleString('es-AR')} · <a href="../../#contacto">Pedí un monitor para tu candidato u organización</a>`;
-  draw('overview');
+  draw('overview');simples();
 }
+// ---------------------------------------------------------------- "En simple": dos o tres líneas en lenguaje llano por pestaña
+function simples(){const S2=(id,l,p)=>window.Sala&&Sala.simple(id,l.filter(Boolean),p),A=D.approval,M=D.media,T=D.truth,Y=D.youtube,X=D.x,R=D.attention||{},O=D.orders,AD=D.ads,ST=D.states,pc=v=>String(v).replace('.',',');
+  try{
+  if(A){const a=A.avg;S2('overview',[`Hoy aprueba a Trump el ${pc(a.a.toFixed(1))}% y lo desaprueba el ${pc(a.x)}%.`,`En el último mes ${a.d30>=0?'subió':'bajó'} ${pc(Math.abs(a.d30).toFixed(1))} puntos; al empezar el mandato tenía ${pc(a.first)}%.`,M&&M.topics[0]?`El tema que más ocupa a los medios: ${esc(M.topics[0].k)}.`:''],'es la foto del día: cómo está y qué se discute.');
+    S2('approval',[`Promedio de ${fmt(A.counts.polls)} encuestas de ${A.counts.pollsters} encuestadoras.`,`Máximo del mandato: ${pc(A.hi.a)}% (${esc(A.hi.d)}). Mínimo: ${pc(A.lo.a)}% (${esc(A.lo.d)}).`],'una sola encuesta engaña; el promedio muestra la tendencia real.')}
+  if(ST)S2('states',[`Cómo se reparte el apoyo estado por estado, con datos del censo y del voto de 2024.`,`Aprobación nacional de referencia: ${pc(ST.approval)}%.`],'muestra dónde se gana y dónde se pierde, y qué tienen en común esos lugares.');
+  if(M){const t=[...M.topics].filter(x=>x.s21!=null).sort((a,b)=>(b.s7-b.s21)-(a.s7-a.s21))[0];
+    S2('media',[`${fmt(M.n30)} notas sobre Trump en 30 días; ${pc(M.tone.NEG)}% con titular negativo.`,t?`El tema que más crece esta semana: ${esc(t.k)}.`:''],'dice qué historia está ganando la agenda antes de que llegue a las encuestas.')}
+  if(Y&&Y.n)S2('voice',[`${fmt(Y.n)} comentarios de YouTube leídos: ${pc(Y.tone.POS)}% positivos y ${pc(Y.tone.NEG)}% negativos.`,'Son palabras de la gente, sin filtro de periodistas.'],'muestra el humor del público, no el de los medios.');
+  if(T)S2('truth',[`Publicó ${fmt(T.n30)} veces en Truth Social en 30 días (${fmt(T.n7)} esta semana).`,T.topics[0]?`De lo que más habla: ${esc(T.topics[0].k)}.`:''],'es su agenda propia, la que él elige.');
+  if(X&&X.n)S2('social',[`${fmt(X.n)} posts de X analizados en la última corrida, más sus cuentas de Instagram.`,`En X, ${pc(X.tone.NEG)}% de los posts son negativos.`],'mide la temperatura en las redes donde se arma la conversación política.');
+  if(R.rising)S2('search',[R.rising.length?`Búsquedas en alza en Google: ${R.rising.slice(0,2).map(r=>'«'+esc(r.q)+'»').join(' y ')}.`:'Qué busca la gente en Google y en Wikipedia sobre Trump y su agenda.','Un salto de búsquedas suele anticipar el tema de la semana que viene.'],'es la señal más rápida de interés real.');
+  if(O)S2('policy',[`${fmt(O.total.executive_order)} órdenes ejecutivas desde que asumió; ${fmt(O.d30)} en los últimos 30 días.`,'Al lado: economía (desempleo, inflación, confianza) y apuestas de mercado sobre su gobierno.'],'conecta lo que hace el gobierno con lo que siente el bolsillo.');
+  if(AD&&AD.n)S2('ads',[`${fmt(AD.n)} avisos políticos sobre Trump en Facebook e Instagram desde el ${esc(AD.since)}.`,AD.pages[0]?`La página que más pauta: ${esc(AD.pages[0].p)}.`:''],'muestra quién paga para hablar de él y a qué público apunta.');
+  S2('method',[`Todo sale de fuentes públicas y gratuitas: ${fmt(D.totals.news)} notas, ${fmt(D.totals.comments)} comentarios y ${fmt(D.totals.polls)} encuestas.`,'Se actualiza todos los días.'],'para saber de dónde sale cada número.');
+  }catch(e){console.warn('en simple',e)}}
 
 // ---------------------------------------------------------------- overview
 function overview(){const A=D.approval,M=D.media,T=D.truth,Y=D.youtube,O=D.orders;

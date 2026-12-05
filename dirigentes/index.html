@@ -285,10 +285,10 @@ footer{color:var(--dim);font-size:12px;max-width:1560px;margin:0 auto;padding:0 
     <div class="ctrl" id="pf-sel"></div>
     <div class="g">
       <div class="card c5"><h3>Perfil <span class="tag">Wikipedia</span></h3><div class="wk" id="r-wiki"></div></div>
-      <div class="card c7"><h3>Balance apoyo − crítica <span class="tag">comentarios que lo nombran, por semana</span></h3><div id="r-bal" style="height:280px"></div></div>
+      <div class="card c7"><h3>Balance apoyo − crítica <span class="tag">comentarios que la nombran, por semana</span></h3><div id="r-bal" style="height:280px"></div></div>
       <div class="card c4"><h3>Tono <span class="tag" id="tone-base"></span></h3><div id="r-tone"></div>
         <div class="sect" style="margin-top:16px">Emociones</div><div class="bars" id="r-emo"></div><p class="note" id="r-agr"></p></div>
-      <div class="card c8"><h3>Narrativas <span class="tag">marcos con los que se habla de él</span></h3><div id="r-narr" style="height:320px"></div></div>
+      <div class="card c8"><h3>Narrativas <span class="tag">marcos con los que se habla de la figura</span></h3><div id="r-narr" style="height:320px"></div></div>
       <div class="card c6"><h3>Nube de palabras <span class="tag">clic en una palabra</span></h3><div id="r-cloud"></div>
         <div class="legend"><span style="--c:var(--neg)">más en textos negativos</span><span style="--c:var(--pos)">más en textos positivos</span><span style="--c:var(--muted)">mixto</span></div></div>
       <div class="card c6"><h3>Qué le critican y qué le bancan</h3><div class="sect" style="margin-top:0;color:var(--critica)">Crítica</div><div id="r-fc"></div><div class="sect" style="color:var(--apoya)">Apoyo</div><div id="r-fa"></div></div>
@@ -339,7 +339,7 @@ footer{color:var(--dim);font-size:12px;max-width:1560px;margin:0 auto;padding:0 
   <section class="tab" id="t-metodo">
     <div class="g">
       <div class="card c6"><h3>Estado de las fuentes</h3><div id="st"></div><p class="note" id="st-n"></p></div>
-      <div class="card c6"><h3 id="nox-h">Por qué no hay Facebook, Instagram ni X</h3><p style="color:var(--muted);margin:0" id="nox">Meta no ofrece una API abierta para buscar publicaciones o comentarios, y scrapear sus sitios viola sus términos. La API de X es paga. El monitor usa fuentes públicas y gratuitas: comentarios de YouTube (API oficial), notas de medios del distrito y nacionales (Google News y RSS), Google Trends y visitas a Wikipedia.</p></div>
+      <div class="card c6"><h3 id="nox-h">Qué se toma de Instagram, Facebook y X</h3><p style="color:var(--muted);margin:0" id="nox">De Instagram se leen las cifras públicas de cada cuenta profesional (posts, likes y comentarios por mes) con la API oficial de Meta, y la pauta política sale de la Biblioteca de Anuncios. Meta no permite buscar comentarios ni publicaciones de terceros, así que eso queda afuera. La API de X es paga. El monitor usa fuentes públicas y gratuitas: comentarios de YouTube (API oficial), notas de medios del distrito y nacionales (Google News y RSS), Google Trends y visitas a Wikipedia.</p></div>
       <div class="card c6"><h3>Cómo se mide</h3><div id="mt" style="color:var(--muted)"></div></div>
       <div class="card c6"><h3>Alias de cada figura</h3><table id="mt-al"></table></div>
       <div class="card c6"><h3>Diccionario de intenciones</h3><table id="mt-int"></table></div>
@@ -378,7 +378,7 @@ let PA={},CLOUDS=[],D,F,FO,FA,FB,RIV=[],colorOf={},drawn=new Set(),cmp=null,gI='
 (function(){const w=WHO.find(x=>x.s===SLUG);document.documentElement.style.setProperty('--foco',w.c);C.foco=w.c;C.ma=w.c;
   document.documentElement.style.setProperty('--fbg',w.c+'26');
   if(FIX)$('#who').remove();else $('#who').innerHTML=WHO.map(x=>`<a href="?d=${x.s}" class="${x.s===SLUG?'on':''}" style="--c:${x.c}"><i>${ini(x.n)}</i>${esc(x.n)}</a>`).join('');
-  $('#lg').textContent=ini(w.n);$('#lg-n').textContent='Monitor '+w.n.split(' ').pop();document.title='Monitor '+w.n})();
+  $('#lg').textContent=ini(w.n);if(!FIX||$('#lg-n').textContent==='Monitor de dirigentes'){$('#lg-n').textContent='Monitor '+w.n.split(' ').pop();document.title='Monitor '+w.n}})();
 const last=n=>{const p=n.split(' '),l=p.pop();return p.length&&(F||[]).filter(x=>x.name!==n&&x.name.split(' ').pop()===l).length?p[0]:l};
 
 $$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
@@ -392,7 +392,7 @@ function init(){
   FB=[...RIV].sort((a,b)=>b.n-a.n)[0]||RIV[0];
   let j=0;F.forEach(p=>colorOf[p.name]=p.name===FA.name?C.ma:PAL[j++%PAL.length]);
   cmp=FB?FB.name:null;PA=Object.assign({codigo:'AR',nombre:'Argentina',zona:'America/Argentina/Buenos_Aires',reloj:'ARG',hito:'2027'},D.pais||{});
-  $('#lg-s').textContent=(D.distrito||'').toUpperCase()+' · '+PA.hito;$('#tab-el').textContent='Hacia '+PA.hito;if(D.titulo_elecciones)$('#e-ht').textContent=D.titulo_elecciones;$('#tab-pf').textContent=last(FA.name);
+  $('#lg-s').textContent=(D.distrito||'').toUpperCase()+' · '+PA.hito;$('#tab-el').textContent='Hacia '+PA.hito;if(D.titulo_elecciones)$('#e-ht').textContent=D.titulo_elecciones;$('#tab-pf').textContent=(D.perfil&&D.perfil.corto)||last(FA.name);
   const age=(Date.now()-new Date(D.updated_at))/36e5;
   if(age>36){$('#live').classList.add('old');$('#live').innerHTML='<b></b>DATOS DE HACE '+Math.round(age/24)+' DÍAS'}
   const tick=()=>{const t=new Date();$('#clock').innerHTML=`<span>${PA.reloj} <b>${t.toLocaleTimeString('es-AR',{timeZone:PA.zona,hour:'2-digit',minute:'2-digit'})}</b></span><span>${PA.hito} <b>${D.elecciones?D.elecciones.dias+' DÍAS':'–'}</b></span><span>ACTUALIZADO <b>${new Date(D.updated_at).toLocaleString('es-AR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})}</b></span>`};tick();setInterval(tick,30000);
@@ -416,14 +416,14 @@ function informeSit(){const j=INF;if(!j)return;let gi=0;const G=[];
     case 'ul':return `<ul>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ul>`;
     case 'ol':return `<ol>${b.items.map(i=>`<li>${md(i)}</li>`).join('')}</ol>`;
     case 'lectura':return `<div class="inf-lec"><p><b>Lectura.</b> ${md(b.x)}</p></div>`;
-    case 'qyp':return `<div class="qyp inf-q"><div class="qyp-k">Qué y por qué</div>${(b.que||[]).map(x=>`<p><b>Qué.</b> ${md(x)}</p>`).join('')}${(b.porque||[]).map(x=>`<p class="qyp-p"><b>Por qué importa.</b> ${md(x)}</p>`).join('')}</div>`;
+    case 'qyp':return `<div class="qyp inf-q"><div class="qyp-k">En simple</div>${(b.que||[]).map(x=>`<p>${md(x)}</p>`).join('')}${(b.porque||[]).map(x=>`<p class="qyp-p"><b>Por qué importa:</b> ${md(x)}</p>`).join('')}</div>`;
     case 'tabla':return `<div style="overflow-x:auto"><table class="inf-tb"><thead><tr>${b.cols.map(c=>`<th>${md(c)}</th>`).join('')}</tr></thead><tbody>${b.filas.map(f=>`<tr>${f.map(c=>`<td>${md(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     case 'monitor':{const T=D.totales||{};return `<div class="inf-kp">${[['Menciones de '+last(FA.name),fmt(FA.n),'últimos '+(D.conversacion_dias||D.window_days)+' días'],['Textos analizados',fmt(T.textos),fmt(T.noticias)+' notas · '+fmt(T.comentarios)+' comentarios'],['Medios',fmt(T.medios),'del distrito y nacionales']].map(k=>`<div class="kpi"><div class="l">${esc(k[0])}</div><div class="v">${k[1]}</div><div class="d">${esc(k[2])}</div></div>`).join('')}</div><p class="note">Datos en vivo del monitor, actualizados el ${esc((D.updated_at||'').slice(0,10))}. El detalle está en las otras pestañas.</p>`}
     case 'barras':case 'linea':{const id='inf-g'+(gi++);G.push([id,b]);return `<div class="inf-g"><h5>${md(b.titulo)}</h5><div class="s">${md(b.sub||'')}</div><div id="${id}" style="height:${b.alto||(b.t==='barras'?Math.max(160,b.items.length*30+40):260)}px"></div></div>`}
     default:return ''}};
   $('#inf-body').innerHTML=`<div class="rs-doc inf-doc"><div class="rs-h"><div class="rs-k">Informe de situación</div><h2>${esc(j.titulo)}</h2><div class="rs-m">${esc(j.fecha||'')}</div>
     ${(j.descargas||[]).length?`<div class="inf-dl">${j.descargas.map(d=>`<a href="${esc(BASE+'data/'+d.archivo)}" download>${esc(d.label)}</a>`).join('')}</div>`:''}</div>
-    <div class="rs-sum">${QYP()?'<div class="qyp-k">Qué y por qué</div>':''}${(j.resumen||[]).map(p=>`<p style="margin:6px 0">${md(p)}</p>`).join('')}</div>
+    <div class="rs-sum"><div class="qyp-k">En simple</div>${(j.resumen||[]).map(p=>`<p style="margin:6px 0">${md(p)}</p>`).join('')}</div>
     ${(j.secciones||[]).map(s=>`<h3>${md(s.titulo)}</h3>${s.bloques.map(blk).join('')}`).join('')}
     ${(j.fuentes||[]).length?`<div class="rs-t">Fuentes</div><ol class="inf-src">${j.fuentes.map(f=>`<li>${md(f)}</li>`).join('')}</ol>`:''}
     <div class="rs-f">${j.metodo?md(j.metodo):''} <span class="rs-x" id="inf-x" aria-hidden="true">·</span></div></div>`;
@@ -435,19 +435,19 @@ function informeSit(){const j=INF;if(!j)return;let gi=0;const G=[];
 
 // ---------------------------------------------------------------- "Qué y por qué" al inicio de cada pestaña + Resumen Accionable simple
 // Se activa solo si data/informe.json trae "que_y_por_que": true (opt-in por tablero).
-const QYP=()=>!!(INF&&INF.que_y_por_que);
+const QYP=()=>!!(INF&&INF.que_y_por_que);  // informe.json: Resumen Accionable simple escrito a mano
 const pc=(a,b)=>b?Math.round(a/b*100):0;
 let IGD=null;
 function igData(){if(IGD!==null)return Promise.resolve(IGD);
   return fetch(FIX?'ig.json':'../ig/data/dirigentes-'+SLUG+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>IGD=j)}
-function qypLines(id){const la=last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.name),I=FA.intenciones||{},V=D.voz||{};
+function qypLines(id){const FEM=(D.perfil||{}).genero==='f',G=(m,w)=>FEM?w:m,la=(D.perfil&&D.perfil.corto)||last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.name),I=FA.intenciones||{},V=D.voz||{};
   const comp=[FA,...RIV].filter(p=>p.n!=null).sort((a,b)=>b.n-a.n),pos=comp.indexOf(FA)+1;
   const Q=[],P=[];
   switch(id){
   case 'panorama':
     Q.push(`${la} suma ${fmt(FA.n)} menciones en ${D.conversacion_dias} días: queda ${pos}º de ${comp.length} frente a su competencia directa${pos>1?` (encabeza ${esc(last(comp[0].name))} con ${fmt(comp[0].n)})`:''}.`);
-    if(n0&&n0.pct>=40)Q.push(`El ${Math.round(n0.pct)}% de lo que se dice de él entra en «${n0.n}».`);
-    P.push(n0&&n0.pct>=60?`Hoy se lo conoce por otro nombre más que por algo propio: si no elige él su tema, se lo eligen los demás.`:`Con poca conversación propia, cada aparición pesa: conviene que cada una deje un tema suyo.`);
+    if(n0&&n0.pct>=40)Q.push(`El ${Math.round(n0.pct)}% de lo que se dice de ${G('él','ella')} entra en «${n0.n}».`);
+    P.push(n0&&n0.pct>=60?`Casi todo lo que se dice de ${G('él','ella')} cae en un solo tema: si no elige ${G('él','ella')} de qué hablar, lo eligen los demás.`:`Con poca conversación propia, cada aparición pesa: conviene que cada una deje un tema suyo.`);
     break;
   case 'informe':return null;
   case 'gente':{const t0=(V.temas||[]).filter(t=>t.n).sort((a,b)=>b.n-a.n)[0],p0=(V.pedidos||[])[0];
@@ -457,27 +457,27 @@ function qypLines(id){const la=last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.
     P.push(FA.n_comments<100?`Es lo que la gente dice sin que nadie le pregunte; sobre ${la} todavía hay poco, así que la señal fuerte está en lo que se dice de su espacio.`:`Es lo que la gente dice sin que nadie le pregunte: sirve para elegir de qué hablar y qué no repetir.`);
     break}
   case 'duelo':{const b=[...RIV].filter(r=>r.balance!=null).sort((x,y)=>y.balance-x.balance)[0];
-    Q.push(pos===1?`${la} es el más nombrado de su competencia (${fmt(FA.n)} menciones).`:`Lo superan en conversación ${lista(comp.slice(0,pos-1).map(p=>last(p.name)))}; ${la} queda ${pos}º.`);
+    Q.push(pos===1?`${la} es ${G('el más nombrado','la más nombrada')} de su competencia (${fmt(FA.n)} menciones).`:`${G('Lo','La')} superan en conversación ${lista(comp.slice(0,pos-1).map(p=>last(p.name)))}; ${la} queda ${pos}º.`);
     if(FA.balance!=null)Q.push(`Balance apoyo − crítica: ${la} ${sgn(FA.balance)}${b?`; el mejor de sus rivales es ${last(b.name)} con ${sgn(b.balance)}`:''}.`);
-    if(dA.trends_local!=null&&dA.trends_local<5)Q.push(`En Google casi no lo buscan: ${String(dA.trends_local).replace('.',',')} sobre 100 en ${esc(geoName())}.`);
-    P.push(`Para competir en ${PA.hito} tiene que ser conocido por algo propio antes de que empiece la campaña.`);
+    if(dA.trends_local!=null&&dA.trends_local<5)Q.push(`En Google casi no ${G('lo','la')} buscan: ${String(dA.trends_local).replace('.',',')} sobre 100 en ${esc(geoName())}.`);
+    P.push(`Para competir en ${PA.hito} tiene que ser ${G('conocido','conocida')} por algo propio antes de que empiece la campaña.`);
     break}
   case 'temas':{const X=diagnostico(),ft=(FA.temas||[]).slice(0,2).map(t=>'«'+t[0]+'»');
-    if(ft.length)Q.push(`Cuando lo nombran, se habla sobre todo de ${lista(ft)}.`);
+    if(ft.length)Q.push(`Cuando ${G('lo','la')} nombran, se habla sobre todo de ${lista(ft)}.`);
     Q.push(X.propios.length?`Temas donde le gana a la mayoría de sus rivales: ${lista(X.propios.map(t=>'«'+t.tema+'»'))}.`:`Todavía no tiene un tema donde le gane a la mayoría de sus rivales.`);
     const mine=new Set([...X.propios.map(t=>t.tema),...(FA.temas||[]).slice(0,2).map(t=>t[0])]),vac=X.vac.filter(t=>!mine.has(t.tema));
-    if(vac.length)Q.push(`Agenda vacante (la gente habla y él casi no aparece): ${lista(vac.map(t=>'«'+t.tema+'»'))}.`);
-    P.push(`Un tema propio es lo que hace que lo llamen los medios y que la gente lo recuerde.`);
+    if(vac.length)Q.push(`Agenda vacante (la gente habla y ${G('él','ella')} casi no aparece): ${lista(vac.map(t=>'«'+t.tema+'»'))}.`);
+    P.push(`Un tema propio es lo que hace que ${G('lo','la')} llamen los medios y que la gente ${G('lo','la')} recuerde.`);
     break}
   case 'perfil':{const t=FA.tone||{},co=FA.co||[];
-    Q.push(`Tono de lo que se dice de él: ${Math.round(t.NEG||0)}% negativo y ${Math.round(t.POS||0)}% positivo.`);
+    Q.push(`Tono de lo que se dice de ${G('él','ella')}: ${Math.round(t.NEG||0)}% negativo y ${Math.round(t.POS||0)}% positivo.`);
     if(co.length)Q.push(`Aparece sobre todo junto a ${lista(co.slice(0,2).map(c=>c.a))}${co[0]&&FA.n?` (${co[0].a.split(' ').pop()} en ${pc(co[0].n,FA.n)}% de sus menciones)`:''}.`);
-    P.push(co[0]&&FA.n&&co[0].n/FA.n>=.25?`Si su imagen depende de otro nombre, sube y baja con él: necesita una voz propia al lado.`:`Muestra con qué palabras y con quién lo asocian: es la base para elegir el tono.`);
+    P.push(co[0]&&FA.n&&co[0].n/FA.n>=.25?`Si su imagen depende de otro nombre, sube y baja con ese nombre: necesita una voz propia al lado.`:`Muestra con qué palabras y con quién ${G('lo','la')} asocian: es la base para elegir el tono.`);
     break}
   case 'figuras':{const all=[...F].filter(p=>p.n).sort((a,b)=>b.n-a.n),b=[...RIV].filter(r=>r.balance!=null).sort((x,y)=>y.balance-x.balance)[0];
     Q.push(`La figura que más conversación mueve es ${all[0].name} (${fmt(all[0].n)} menciones); ${la} tiene ${fmt(FA.n)}.`);
     if(comp[0]!==FA||b)Q.push(`Entre sus rivales directos, el más nombrado es ${last((comp[0]===FA?comp[1]:comp[0]).name)}${b?` y el de mejor balance, ${last(b.name)}`:''}.`);
-    P.push(`Sirve para ver contra quién lo comparan y a quién le conviene no nombrar.`);
+    P.push(`Sirve para ver contra quién ${G('lo','la')} comparan y a quién le conviene no nombrar.`);
     break}
   case 'elecciones':{const E=D.elecciones||{},f=(E.figuras||[]),me=f.find(x=>x.name===FA.name);if(!E.n)return null;
     Q.push(`Faltan ${fmt(E.dias)} días a la fecha de referencia; ${fmt(E.n)} textos ya hablan de ${PA.hito}.`);
@@ -490,7 +490,7 @@ function qypLines(id){const la=last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.
     P.push(`Muestra con quién puede sumar sin contradecirse y con quién disputa el mismo votante.`);
     break}
   case 'medios':{const X=diagnostico(),o=(FA.outlets||[]).slice(0,3);
-    if(o.length)Q.push(`Los medios que más lo nombran: ${lista(o.map(x=>`${x.o} (${x.n})`))}.`);
+    if(o.length)Q.push(`Los medios que más ${G('lo','la')} nombran: ${lista(o.map(x=>`${x.o} (${x.n})`))}.`);
     if(dA.pct_local!=null)Q.push(`El ${Math.round(dA.pct_local)}% de sus notas sale en medios de ${esc(D.distrito)}; el resto es prensa nacional.`);
     if(X.mNeg[0]||X.mPos[0])Q.push(`${X.mNeg[0]?`El más duro: ${X.mNeg[0].medio} (${Math.round(X.mNeg[0].neg)}% negativo). `:''}${X.mPos[0]?`El más amable: ${X.mPos[0].medio}.`:''}`);
     P.push(`Dice a qué periodistas llamar primero y dónde una nota mala pesa más.`);
@@ -500,21 +500,63 @@ function qypLines(id){const la=last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.
     Q.push(`Los comentarios no son una encuesta: muestran a quienes comentan, no a todo el electorado.`);
     P.push(`Para saber cuánto confiar en cada número antes de tomar una decisión.`);
     break}
-  case 'instagram':{const j=IGD,f=j&&(j.figuras||[]).find(x=>x.name===FA.name);if(!f||!(f.posts||[]).length)return null;
+  case 'instagram':{const j=IGD,f=j&&(j.figuras||[]).find(x=>x.name===FA.name);if(!f)return null;
+    if(!(f.posts||[]).length){const ot=(j.figuras||[]).filter(x=>x!==f&&(x.posts||[]).length).map(x=>[x,x.posts.reduce((s,p)=>s+(p[1]||0),0)]).sort((a,b)=>b[1]-a[1]);
+      Q.push(`@${esc(f.usuario)} tiene ${fmt(f.followers)} seguidores pero no publicó nada este año.`);
+      if(ot[0])Q.push(`En este tablero, la cuenta que más likes juntó en el año es la de ${esc(ot[0][0].name)} (${fmt(ot[0][1])}).`);
+      P.push(`Un canal propio quieto deja que los demás cuenten la historia.`);break}
     const ps=f.posts,now=Date.now(),d30=ps.filter(p=>now-new Date(p[0])<30*864e5).length,reels=ps.filter(p=>p[3]==='Reel'),top=[...ps].sort((a,b)=>b[1]-a[1])[0];
     const avg=a=>a.length?Math.round(a.reduce((s,p)=>s+p[1],0)/a.length):0,otros=ps.filter(p=>p[3]!=='Reel');
     Q.push(`@${esc(f.usuario)} tiene ${fmt(f.followers)} seguidores. En los últimos 30 días publicó ${d30} ${d30===1?'vez':'veces'} (último posteo: ${new Date(ps[0][0]).toLocaleDateString('es-AR',{day:'numeric',month:'short'})}).`);
     if(reels.length&&otros.length)Q.push(`Los reels promedian ${fmt(avg(reels))} likes contra ${fmt(avg(otros))} de fotos y carruseles.`);
     if(top)Q.push(`Su posteo con más likes del año: «${esc(String(top[5]).slice(0,70))}…» (${fmt(top[1])} likes, ${fmt(top[2])} comentarios).`);
-    P.push(`Es su canal propio: lo que publica ahí no depende de que un medio lo llame.`);
+    P.push(`Es su canal propio: lo que publica ahí no depende de que un medio ${G('lo','la')} llame.`);
+    break}
+  case 'resumen':{const nA=(INF&&INF.accionable||[]).length;
+    Q.push(nA?`${nA} acciones concretas para ${la}, en orden de prioridad, con el porqué de cada una.`:`Las acciones que sugieren los datos de hoy para ${la}, en orden de prioridad.`);
+    Q.push(`Se puede bajar en PDF para compartirlo con el equipo.`);
+    P.push(`Es la página para decidir qué hacer esta semana sin leer todo el tablero.`);
+    break}
+  case 'pauta':{const M=window.MetaPauta&&MetaPauta._S&&MetaPauta._S.D;if(!M)return null;const rows=(M.figuras||[]).filter(r=>r.ads),me=rows.find(r=>r.foco)||rows[0];
+    const con=rows.filter(r=>(r.ads.n||0)>0).sort((a,b)=>(b.ads.n||0)-(a.ads.n||0));
+    if(me)Q.push(me.ads.n?`${la} tiene ${fmt(me.ads.n)} avisos políticos en Facebook e Instagram en los últimos ${M.ads_days||90} días${me.ads.activos?` (${fmt(me.ads.activos)} activos hoy)`:''}.`:`${la} no tiene avisos políticos pagos en Facebook ni Instagram en los últimos ${M.ads_days||90} días.`);
+    if(con.length&&con[0]!==me)Q.push(`El que más pauta de su competencia es ${last(con[0].name)}, con ${fmt(con[0].ads.n)} avisos.`);
+    else if(!con.length)Q.push(`Nadie de su competencia está pautando en Meta en este período.`);
+    P.push(`Muestra quién está pagando para llegar a la gente y a qué público le habla.`);
+    break}
+  case 'cubo':{const T=window.Territorio&&Territorio.D;if(!T||!T.cubo)return null;const pts=T.cubo.puntos||{},me=pts[FA.name];if(!me)return null;
+    const nn=Object.entries(pts).filter(([k])=>k!==FA.name).map(([k,v])=>[k,Math.hypot(v.eco-me.eco,v.soc-me.soc,v.pol-me.pol)]).sort((a,b)=>a[1]-b[1]);
+    Q.push(`Ubica a cada dirigente en tres ejes: economía, valores y estilo político.`);
+    if(nn[0])Q.push(`Los más parecidos a ${la}: ${lista(nn.slice(0,2).map(x=>x[0]))}. El más lejano: ${nn[nn.length-1][0]}.`);
+    P.push(`Sirve para ver con quién puede sumar sin contradecirse y a quién le disputa el mismo votante.`);
+    break}
+  case 'vecinal':{const T=window.Territorio&&Territorio.D;if(!T||!T.vecinal)return null;const V=T.vecinal,TT=T.totales||{},lg=T.lugar==='localidad'?'localidad':'barrio';
+    const top=[...V.temas].sort((a,b)=>b.reclamos-a.reclamos)[0],lmax=[...V.localidades].sort((a,b)=>b.reclamos-a.reclamos)[0];
+    Q.push(`Se detectaron ${fmt(TT.reclamos)} reclamos de vecinos en notas y comentarios${top&&top.reclamos?`; el que más se repite es «${top.tema}»`:''}.`);
+    if(lmax&&lmax.reclamos)Q.push(`${lg==='localidad'?'La localidad':'El barrio'} con más reclamos es ${lmax.nombre} (${fmt(lmax.reclamos)}).`);
+    P.push(`Dice dónde poner la próxima obra o la próxima recorrida para que se note.`);
+    break}
+  case 'intendentes':{const T=window.Territorio&&Territorio.D;if(!T||!(T.intendentes||[]).length)return null;const I=[...T.intendentes].sort((a,b)=>b.n-a.n),me=I.find(x=>x.foco),pos=I.indexOf(me)+1;
+    Q.push(`Compara a ${la} con ${I.length-1} intendentes de la región por cuánto se habla de cada uno.`);
+    if(me)Q.push(pos===1?`${la} encabeza el grupo con ${fmt(me.n)} menciones.`:`${la} queda ${pos}º; encabeza ${I[0].name} con ${fmt(I[0].n)} menciones.`);
+    P.push(`Muestra si su gestión se ve fuera de su ciudad, que es lo que pesa en una candidatura provincial.`);
+    break}
+  case 'aspirante':{const A=window.Aspirante&&Aspirante.A;if(!A)return null;const ro=A.rank_oposicion||{};
+    Q.push(`${A.name} aparece en ${fmt(A.n)} textos; ${ro.pos?`es el ${ro.pos}º opositor más nombrado de ${ro.de}`:'se lo mide dentro de la oposición'}.`);
+    Q.push(`Solo el ${String(A.rol_pct??0).replace('.',',')}% de esos textos lo vincula con una candidatura; casi todo lo que se dice de él es por ${(A.encuadres||[])[0]?'«'+A.encuadres[0].n+'»':'otros temas'}.`);
+    P.push(`Mide si su candidatura a vice crece o si la gente lo conoce solo por sus denuncias.`);
     break}
   default:return null}
   return [...Q.slice(0,3),...P].slice(0,4).map((x,i)=>({x,p:i>=Math.min(Q.length,3)}))}
-function qypRender(id){if(!QYP()||!D)return;const sec=$('#t-'+id);if(!sec)return;
-  const go=()=>{const L=qypLines(id);let el=sec.querySelector(':scope > .qyp');if(!L||!L.length){if(el)el.remove();return}
-    if(!el){el=document.createElement('div');el.className='qyp';sec.prepend(el)}
-    el.innerHTML=`<div class="qyp-k">Qué y por qué</div>${L.map(l=>`<p class="${l.p?'qyp-p':''}"><b>${l.p?'Por qué importa':'Qué'}.</b> ${l.x}</p>`).join('')}`};
+// "En simple": dos o tres líneas en lenguaje llano arriba de cada pestaña, en todos los tableros (formato único)
+function qypRender(id){if(!D)return;const sec=$('#t-'+id);if(!sec)return;
+  const go=()=>{let L=null;try{L=qypLines(id)}catch(e){console.warn('en simple',id,e)}let el=sec.querySelector(':scope > .qyp');if(!L||!L.length){if(el)el.remove();return}
+    if(!el){el=document.createElement('div');el.className='qyp';const h=sec.querySelector(':scope > .sl-th');h?h.after(el):sec.prepend(el)}
+    el.innerHTML=`<div class="qyp-k">En simple</div>${L.map(l=>`<p class="${l.p?'qyp-p':''}">${l.p?'<b>Por qué importa:</b> ':''}${l.x}</p>`).join('')}`};
   if(id==='instagram')igData().then(go);else go()}
+// Pestañas que agregan los módulos (Pauta, Instagram, Radar vecinal, Intendentes, Cubo, aspirante)
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#tabs button');if(!b||!D)return;const t=b.dataset.t;
+  if(!['panorama','informe','resumen','gente','temas','duelo','perfil','figuras','elecciones','poder','medios','metodo'].includes(t))setTimeout(()=>qypRender(t),120)});
 // Resumen Accionable "apto para cualquiera": qué hacer y por qué, sin jerga (escrito a mano en informe.json → "accionable")
 function accionableHTML(){const A=(INF&&INF.accionable)||[];if(!QYP()||!A.length)return '';
   return `<section class="ra"><div class="ra-k">Qué hacer y por qué${INF.accionable_fecha?` · ${esc(INF.accionable_fecha)}`:''}</div>
@@ -960,7 +1002,7 @@ function mHeads(){const ps=F.filter(p=>(p.headlines||[]).length);
 function metodo(){const S=D.status||{},nm={youtube:'YouTube (comentarios)',google_news:'Google News (medios)',rss:'RSS de medios del distrito y nacionales',google_trends:'Google Trends',wikipedia:'Wikipedia',x:'X (posts recientes, API paga con tope de gasto)'};
   $('#st').innerHTML=Object.entries(nm).filter(([k])=>k!=='x'||S.x).map(([k,n])=>{const s=S[k]||{};return `<span class="chip ${s.ok?'ok':'no'}">${n}${s.items!=null?' · '+fmt(s.items):''}</span>`}).join('')+'<span class="chip no">Facebook / Instagram · sin API abierta</span>'+(S.x?'':'<span class="chip no">X · API paga</span>');
   $('#st-n').textContent=`Ventana: ${D.window_days} días de almacenamiento, ${D.conversacion_dias} días para los indicadores. Tono calculado con ${D.totales.metodo_nlp==='modelo'?'modelos pysentimiento':'diccionarios'}. Se actualiza todos los días desde GitHub Actions.`;
-  if(S.x){$('#nox-h').textContent='Por qué no hay Facebook ni Instagram';$('#nox').textContent='Meta no ofrece una API abierta para buscar publicaciones o comentarios, y scrapear sus sitios viola sus términos. De X se leen posts recientes con la API oficial (paga), con un tope de gasto fijo: '+(S.x.gasto_usd!=null?'USD '+S.x.gasto_usd+' usados de '+S.x.presupuesto_usd+'.':'se consulta cada pocos días.')}
+  if(S.x){$('#nox-h').textContent='Qué se toma de Instagram, Facebook y X';$('#nox').textContent='De Instagram se leen las cifras públicas de cada cuenta profesional con la API oficial de Meta, y la pauta política sale de la Biblioteca de Anuncios. Meta no permite buscar comentarios de terceros. De X se leen posts recientes con la API oficial (paga), con un tope de gasto fijo: '+(S.x.gasto_usd!=null?'USD '+S.x.gasto_usd+' usados de '+S.x.presupuesto_usd+'.':'se consulta cada pocos días.')}
   const M=D.metodo;$('#mt').innerHTML=['menciones','intencion','balance','pedidos','tono'].map(k=>`<p>${esc(M[k])}</p>`).join('')+'<p>Son indicadores para orientar la mirada, no una encuesta: quienes comentan en YouTube no son una muestra representativa del electorado. El mapa de poder es una codificación editorial a revisar.</p>';
   const tbl=o=>'<thead><tr><th></th><th>Términos</th></tr></thead><tbody>'+Object.entries(o).map(([k,v])=>`<tr><td style="color:var(--txt)">${esc(IN[k]||k)}</td><td style="font-size:12px">${esc(v.join(', '))}</td></tr>`).join('')+'</tbody>';
   $('#mt-al').innerHTML=tbl(M.figuras);$('#mt-int').innerHTML=tbl(M.intenciones);$('#mt-tem').innerHTML=tbl(M.temas);
@@ -1004,6 +1046,7 @@ document.addEventListener('click',e=>{
 });
 })();
 </script>
+<!--modulos-->
 <script src="../assets/pauta.js"></script>
 <script>MetaPauta.init({data:(document.documentElement.dataset.slug?'':(new URLSearchParams(location.search).get('d')||'')+'/')+'data/meta.json'})</script>
 <script src="../assets/ig.js"></script>

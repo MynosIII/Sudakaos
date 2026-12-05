@@ -10,6 +10,7 @@
 - Ningún tablero enlaza a otro; si aparece un link, la publicación se corta.
 """
 import base64
+import json
 import hashlib
 import html
 import os
@@ -96,18 +97,73 @@ cp("radar/data/fuentes", n / "radar" / "data" / "fuentes")
 editar(n / "radar" / "index.html", ('href="../dashboard.html"', 'href="../"'))
 editar(n / "index.html", ('massa/panel.js"', f'massa/panel.js?v={SHA}"'), ('resumen.js"', f'resumen.js?v={SHA}"'))
 
-# Tableros de cliente: cada uno con sus datos y su reporte de Instagram adentro
-for b in ("boca", "roca", "santacruz", "sanisidro", "sanmartin"):
+# Tableros de cliente con módulo propio. Formato único: si el módulo ya tiene <módulo>/tablero/data/monitor.json,
+# se publica con la misma página que los dirigentes (todas las pestañas) más sus módulos propios (radar vecinal,
+# intendentes, cubo). Si todavía no corrió el análisis de formato único, sale la página anterior del módulo.
+def territorio(b, d):
+    """territorio/territorio.json + textos.json para assets/territorio.js, a partir de los datos del módulo."""
+    D = json.loads((REPO / b / "data" / f"{b}.json").read_text(encoding="utf8"))
+    t = d / "territorio"
+    t.mkdir(parents=True, exist_ok=True)
+    out = {"municipio": D.get("municipio"), "lugar": "barrio", "semanas": D.get("semanas", []), "wiki": D.get("wiki", {})}
+    if "vecinal" in D:  # roca / sanmartin
+        T = D["totales"]
+        out |= {"foco": D.get("foco"), "vecinal": D["vecinal"], "intendentes": D.get("intendentes", []), "cubo": D.get("cubo"),
+                "totales": {"reclamos": T.get("reclamos"), "reclamos_con_lugar": T.get("reclamos_con_barrio"),
+                            "vecinales": T.get("vecinales"), "comentarios": T.get("comentarios")},
+                "politicos_reclamo": sorted([[p["name"], sum(x[1] for x in p.get("temas_reclamo", []))] for p in D.get("politicos", [])
+                                             if p.get("temas_reclamo")], key=lambda x: -x[1])}
+        if (REPO / b / "data" / "textos.json").exists():
+            cp(f"{b}/data/textos.json", t / "textos.json")
+    else:  # sanisidro: el radar es todo el módulo
+        L = D["localidades"]
+        c = [l["centro"] for l in L if l.get("centro")]
+        V = {k: D.get(k) for k in ("localidades", "matriz", "serie", "temas", "ejemplos", "frases_tema", "frases_localidad",
+                                   "equipamiento_puntos", "videos", "titulares")}
+        V |= {"centro": [sum(x[0] for x in c) / len(c), sum(x[1] for x in c) / len(c)], "ejido_poligono": D.get("partido_poligono") or [], "zoom": 12}
+        T = D["totales"]
+        out |= {"foco": json.loads((REPO / b / "tablero" / "config.json").read_text(encoding="utf8"))["focos"][0], "lugar": "localidad",
+                "vecinal": V, "poblacion": D.get("poblacion_partido"),
+                "totales": {"reclamos": T.get("reclamos"), "reclamos_con_lugar": T.get("reclamos_con_localidad"),
+                            "vecinales": T.get("textos"), "comentarios": T.get("comentarios")},
+                "politicos_reclamo": sorted([[k, v.get("en_reclamos", 0)] for k, v in D.get("politicos", {}).items() if v.get("en_reclamos")],
+                                            key=lambda x: -x[1])}
+        # Sin comentarios publicados: el panel lateral muestra titulares y ejemplos de reclamo con su link
+        items = [{"k": "n", "t": x["titulo"], "o": x.get("medio", ""), "d": x.get("fecha", ""), "u": x.get("url"), "loc": x.get("localidad"),
+                  "temas": x.get("temas", []), "rec": bool(x.get("reclamo"))} for x in D.get("titulares", [])]
+        items += [{"k": "n", "t": x["texto"], "o": x.get("fuente", ""), "d": x.get("fecha", ""), "u": x.get("url"), "loc": x.get("localidad"),
+                   "temas": x.get("temas", []), "rec": True} for x in D.get("ejemplos", [])]
+        (t / "textos.json").write_text(json.dumps({"items": items}, ensure_ascii=False), encoding="utf8")
+    (t / "territorio.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf8")
+
+
+MODULOS = ("boca", "roca", "santacruz", "sanisidro", "sanmartin")
+UNICO = {b for b in MODULOS if (REPO / b / "tablero" / "data" / "monitor.json").exists()}
+for b in MODULOS:
     d = carpeta(b)
     tableros[b] = d
+    if b in UNICO:
+        subprocess.run([sys.executable, str(REPO / "dirigentes" / "build_page.py"), f"{b}/tablero", str(d)], check=True,
+                       stdout=subprocess.DEVNULL)
+        if b in ("roca", "sanmartin", "sanisidro"):
+            territorio(b, d)
+            cp("radar/data/positions.json", d / "positions.json")
+            editar(d / "index.html", ("<!--modulos-->", '<script src="../assets/territorio.js"></script>\n'
+                   "<script>Territorio.init({data:'territorio/territorio.json',textos:'territorio/textos.json',positions:'positions.json'})</script>\n<!--modulos-->"))
+        asp = json.loads((REPO / b / "data" / f"{b}.json").read_text(encoding="utf8")).get("aspirante")
+        if asp:  # Boca: Klix como posible vice
+            (d / "aspirante.json").write_text(json.dumps(asp, ensure_ascii=False), encoding="utf8")
+            editar(d / "index.html", ("<!--modulos-->", '<script src="../assets/aspirante.js"></script>\n'
+                   "<script>Aspirante.init({data:'aspirante.json'})</script>\n<!--modulos-->"))
+        continue
     cp(f"{b}/index.html", d / "index.html")
     cp(f"{b}/data", d / "data")
     if (REPO / "ig" / "data" / f"{b}.json").exists():
         cp(f"ig/data/{b}.json", d / "ig.json")
     editar(d / "index.html", (f"'../ig/data/{b}.json'", "'ig.json'"))
-for b in ("roca", "sanmartin"):
-    cp("radar/data/positions.json", tableros[b] / "positions.json")
-    editar(tableros[b] / "index.html", ("'../radar/data/positions.json'", "'positions.json'"))
+    if b in ("roca", "sanmartin"):
+        cp("radar/data/positions.json", d / "positions.json")
+        editar(d / "index.html", ("'../radar/data/positions.json'", "'positions.json'"))
 
 DIRIGENTES = ("pagano", "casielles", "braillard", "clark",
               "raverta", "otermin", "rehl", "ramos", "avila", "akirchner", "zicarelli", "presto", "danann", "letcher",
