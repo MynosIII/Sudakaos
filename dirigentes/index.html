@@ -440,119 +440,146 @@ const pc=(a,b)=>b?Math.round(a/b*100):0;
 let IGD=null;
 function igData(){if(IGD!==null)return Promise.resolve(IGD);
   return fetch(FIX?'ig.json':'../ig/data/dirigentes-'+SLUG+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>IGD=j)}
-function qypLines(id){const FEM=(D.perfil||{}).genero==='f',G=(m,w)=>FEM?w:m,la=(D.perfil&&D.perfil.corto)||last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.name),I=FA.intenciones||{},V=D.voz||{};
-  const comp=[FA,...RIV].filter(p=>p.n!=null).sort((a,b)=>b.n-a.n),pos=comp.indexOf(FA)+1;
-  const Q=[],P=[];
+// "En simple": arriba de cada pestaña, la fórmula «pasa esto → hay que hacer esto» (o cómo aprovecharlo si es bueno).
+// Solo lo que cambia una decisión: si un dato no lleva a ninguna acción, no se muestra.
+const FRASE_OK=f=>f&&!/https?|www\.|\.com/i.test(f[0])&&f[0].trim().split(/\s+/).length>=2&&!esNombre(f[0])&&!/^(gracias|muchas gracias|bien dicho|que bueno|excelente|grande)$/i.test(f[0].trim());
+const fold=s=>String(s||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const conNombre=tema=>(F||[]).some(f=>{const w=fold(f.name.split(' ').pop());return w.length>3&&fold(tema).includes(w)});
+const esNombre=fr=>(F||[]).some(f=>(f.alias||[]).some(a=>fold(fr).includes(fold(a))))||/^(mart[ií]n|juan|jos[eé]|carlos|mar[ií]a|ana|luis|jorge) \w+$/i.test(fr.trim());
+const pl=(n,a,b)=>`${fmt(n)} ${n===1?a:b}`;
+const PESO=()=>{const p=(D.perfil||{}).peso||{};return {c:p.competencia??50,o:p.opinion??50,porque:p.porque||''}};
+function qypLines(id){const FEM=(D.perfil||{}).genero==='f',G=(m,w)=>FEM?w:m,la=(D.perfil&&D.perfil.corto)||last(FA.name),n0=(FA.narrativas||[])[0],dA=CD(FA.name),I=FA.intenciones||{},V=D.voz||{},W=PESO();
+  const comp=[FA,...RIV].filter(p=>p.n!=null).sort((a,b)=>b.n-a.n),pos=comp.indexOf(FA)+1,lid=comp[0]===FA?comp[1]:comp[0];
+  const nac=/argentina|venezuela|diputados de la naci|juniors/i.test(D.distrito||'');
+  const crit=(FA.frases_critica||[]).filter(FRASE_OK),apoy=(FA.frases_apoya||[]).filter(FRASE_OK),EL=D.tema_elecciones,noEl=t=>t&&t.tema!==EL;
+  const nc=FA.n_comments||0,cr=Math.round(I.critica||0),ap=Math.round(I.apoya||0);
+  const pasa=[];let hacer='',bueno=false;const X=()=>diagnostico();
   switch(id){
-  case 'panorama':
-    Q.push(`${la} suma ${fmt(FA.n)} menciones en ${D.conversacion_dias} días: queda ${pos}º de ${comp.length} frente a su competencia directa${pos>1?` (encabeza ${esc(last(comp[0].name))} con ${fmt(comp[0].n)})`:''}.`);
-    if(n0&&n0.pct>=40)Q.push(`El ${Math.round(n0.pct)}% de lo que se dice de ${G('él','ella')} entra en «${n0.n}».`);
-    P.push(n0&&n0.pct>=60?`Casi todo lo que se dice de ${G('él','ella')} cae en un solo tema: si no elige ${G('él','ella')} de qué hablar, lo eligen los demás.`:`Con poca conversación propia, cada aparición pesa: conviene que cada una deje un tema suyo.`);
-    break;
+  case 'panorama':{const x=X(),a=x.acts[0];
+    if(W.o>W.c&&nc>=20)pasa.push(`Lo que más pesa para ${la} es la opinión de la gente: de ${fmt(nc)} comentarios sobre ${G('él','ella')}, ${ap>cr?`apoya el ${ap}% y critica el ${cr}%`:`critica el ${cr}% y apoya el ${ap}%`}.`);
+    if(FA.n<30)pasa.push(`Casi no se habla de ${la}: ${fmt(FA.n)} menciones en ${D.conversacion_dias} días${lid?`, contra ${fmt(lid.n)} de ${esc(lid.name)}`:''}.`);
+    else if(lid)pasa.push(pos===1?`Frente a su competencia directa, ${la} es ${G('el más nombrado','la más nombrada')} (${fmt(FA.n)} menciones; ${G('lo','la')} sigue ${esc(lid.name)} con ${fmt(lid.n)}).`:`Frente a su competencia directa queda ${pos}º en conversación: ${esc(comp[0].name)} tiene ${fmt(comp[0].n)} menciones y ${la} ${fmt(FA.n)}.`);
+    if(a){const tp=x.propios[0],tv=x.vac[0];
+      hacer=/^instalar/.test(a.titulo)&&tp?`Instalar «${esc(tp.tema)}» como tema propio: ya le gana ahí a ${tp.gana} de sus ${RIV.length} rivales directos.`
+        :/^ocupar la agenda/.test(a.titulo)&&tv?`Ocupar «${esc(tv.tema)}»: la gente habla de eso y ${la} casi no aparece${tv.dueno&&tv.dueno[0]!==FA.name?` (hoy lo capitaliza ${esc(tv.dueno[0])})`:''}.`
+        :`${cap(a.titulo)}: ${a.porque}.`;bueno=/^instalar|capitalizar/.test(a.titulo)}
+    break}
   case 'informe':return null;
-  case 'gente':{const t0=(V.temas||[]).filter(t=>t.n).sort((a,b)=>b.n-a.n)[0],p0=(V.pedidos||[])[0];
-    Q.push(`${fmt(V.comentarios)} comentarios de YouTube analizados${t0?`; el tema que más mueve es «${t0.tema}» (${fmt(t0.n)} textos)`:''}.`);
-    if(FA.n_comments)Q.push(`Sobre ${la} hay ${fmt(FA.n_comments)} comentarios: critica el ${Math.round(I.critica||0)}% y apoya el ${Math.round(I.apoya||0)}%.`);
-    if(p0)Q.push(`Lo que más se pide: «${p0.p}» (${fmt(p0.n)} veces).`);
-    P.push(FA.n_comments<100?`Es lo que la gente dice sin que nadie le pregunte; sobre ${la} todavía hay poco, así que la señal fuerte está en lo que se dice de su espacio.`:`Es lo que la gente dice sin que nadie le pregunte: sirve para elegir de qué hablar y qué no repetir.`);
+  case 'gente':{const t0=(V.temas||[]).filter(t=>t.n&&t.tema!==EL).sort((a,b)=>b.n-a.n)[0],p0=(V.pedidos||[])[0];
+    if(nc>=20){pasa.push(`De ${fmt(nc)} comentarios sobre ${la}, ${ap>=cr?`apoya el ${ap}% y critica el ${cr}%`:`critica el ${cr}% y apoya el ${ap}%`}.`);
+      if(cr>ap&&crit[0]){pasa.push(`En los comentarios que ${G('lo','la')} critican, lo que más se repite es «${esc(crit[0][0])}» (${crit[0][1]} veces).`);hacer=`Leer esos comentarios (están en esta pestaña) y responder el reclamo de fondo con un hecho concreto, sin repetir la frase.`}
+      else if(apoy[0]){pasa.push(`En los comentarios de apoyo, lo que más se repite es «${esc(apoy[0][0])}» (${apoy[0][1]} veces).`);hacer=`Convertir eso en el centro de sus próximas piezas: ya tiene apoyo, falta que circule más allá de quienes ya ${G('lo','la')} siguen.`;bueno=true}
+      else if(p0){pasa.push(`Lo que más pide la gente en los comentarios del tablero: «${esc(p0.p)}» (${fmt(p0.n)} veces).`);hacer=`Responder ese pedido en primera persona y con un compromiso que se pueda verificar.`}
+      else hacer=cr>ap?`Hay más crítica que apoyo y no se repite una queja puntual: conviene abrir canales de respuesta (videos cortos contestando preguntas reales) antes de sumar exposición.`:`El apoyo es mayor que la crítica: pedir a quienes ya apoyan que compartan, para llegar a gente nueva.`;if(!hacer.startsWith('Hay más')&&!crit[0]&&ap>=cr)bueno=true}
+    else{pasa.push(`Casi no hay comentarios sobre ${la} (${fmt(nc)}): la gente todavía no ${G('lo','la')} tiene en la cabeza.`);
+      if(t0)pasa.push(`Lo que más mueve a la gente de ${esc(D.distrito)} es «${esc(t0.tema)}» (${fmt(t0.n)} textos).`);
+      hacer=t0?`Hablar de «${esc(t0.tema)}» con un caso concreto: es la forma más rápida de que empiecen a comentar sobre ${G('él','ella')}.`:`Generar conversación propia antes de leer opiniones: un video corto por semana con una propuesta concreta.`}
     break}
-  case 'duelo':{const b=[...RIV].filter(r=>r.balance!=null).sort((x,y)=>y.balance-x.balance)[0];
-    Q.push(pos===1?`${la} es ${G('el más nombrado','la más nombrada')} de su competencia (${fmt(FA.n)} menciones).`:`${G('Lo','La')} superan en conversación ${lista(comp.slice(0,pos-1).map(p=>last(p.name)))}; ${la} queda ${pos}º.`);
-    if(FA.balance!=null)Q.push(`Balance apoyo − crítica: ${la} ${sgn(FA.balance)}${b?`; el mejor de sus rivales es ${last(b.name)} con ${sgn(b.balance)}`:''}.`);
-    if(dA.trends_local!=null&&dA.trends_local<5)Q.push(`En Google casi no ${G('lo','la')} buscan: ${String(dA.trends_local).replace('.',',')} sobre 100 en ${esc(geoName())}.`);
-    P.push(`Para competir en ${PA.hito} tiene que ser ${G('conocido','conocida')} por algo propio antes de que empiece la campaña.`);
+  case 'duelo':{if(!RIV.length||!lid)return null;const x=X(),b=[...RIV].filter(r=>r.balance!=null).sort((p,q)=>q.balance-p.balance)[0];
+    pasa.push(pos===1?`${la} es ${G('el más nombrado','la más nombrada')} de su competencia directa (${fmt(FA.n)} menciones contra ${fmt(lid.n)} de ${esc(lid.name)}).`:`${esc(comp[0].name)} tiene ${fmt(comp[0].n)} menciones y ${la} ${fmt(FA.n)}: queda ${pos}º de ${comp.length}.`);
+    if(FA.balance!=null&&b)pasa.push(FA.balance>=b.balance?`En comentarios le va mejor que a todos sus rivales (balance ${sgn(FA.balance)} contra ${sgn(b.balance)} de ${esc(b.name)}).`:`En comentarios le va peor que a ${esc(b.name)} (${sgn(FA.balance)} contra ${sgn(b.balance)}).`);
+    const t=x.propios.filter(noEl)[0]||x.vac.filter(noEl)[0];
+    if(pos===1&&FA.balance!=null&&b&&FA.balance>=b.balance){bueno=true;hacer=`Aprovechar la ventaja para fijar agenda: que cada aparición deje ${t?`«${esc(t.tema)}»`:'un tema propio'}, así la comparación se da en su terreno.`}
+    else if(pos===1)hacer=`Tiene más volumen que imagen: bajar la exposición en lo que ${G('lo','la')} critican y subirla en ${t?`«${esc(t.tema)}»`:'un tema propio'}.`;
+    else hacer=`Diferenciarse de ${esc(comp[0].name)} en ${t?`«${esc(t.tema)}»`:'un tema que no ocupe'}: competir en volumen contra quien ya lidera sale caro.`;
+    if(W.c<40)hacer+=` En este tablero la competencia pesa poco (${W.c}%): la prioridad es la opinión de la gente.`;
     break}
-  case 'temas':{const X=diagnostico(),ft=(FA.temas||[]).slice(0,2).map(t=>'«'+t[0]+'»');
-    if(ft.length)Q.push(`Cuando ${G('lo','la')} nombran, se habla sobre todo de ${lista(ft)}.`);
-    Q.push(X.propios.length?`Temas donde le gana a la mayoría de sus rivales: ${lista(X.propios.map(t=>'«'+t.tema+'»'))}.`:`Todavía no tiene un tema donde le gane a la mayoría de sus rivales.`);
-    const mine=new Set([...X.propios.map(t=>t.tema),...(FA.temas||[]).slice(0,2).map(t=>t[0])]),vac=X.vac.filter(t=>!mine.has(t.tema));
-    if(vac.length)Q.push(`Agenda vacante (la gente habla y ${G('él','ella')} casi no aparece): ${lista(vac.map(t=>'«'+t.tema+'»'))}.`);
-    P.push(`Un tema propio es lo que hace que ${G('lo','la')} llamen los medios y que la gente ${G('lo','la')} recuerde.`);
+  case 'temas':{const x=X(),ft=(FA.temas||[]).slice(0,2).map(t=>'«'+t[0]+'»');
+    if(ft.length)pasa.push(`Cuando ${G('lo','la')} nombran, se habla sobre todo de ${lista(ft)}.`);
+    const mine=new Set([...x.propios.map(t=>t.tema),...(FA.temas||[]).slice(0,2).map(t=>t[0])]),vac=x.vac.filter(t=>!mine.has(t.tema)&&noEl(t));
+    const pr=x.propios.filter(noEl);if(pr[0]){const t=pr[0];bueno=true;pasa.push(RIV.length===1?`En «${esc(t.tema)}» le gana a ${esc(RIV[0].name)}.`:`En «${esc(t.tema)}» le gana a ${t.gana} de sus ${RIV.length} rivales directos.`);hacer=`Explotar «${esc(t.tema)}»: repetirlo con casos concretos hasta que sea lo primero que se asocia con ${la}.`}
+    else if(vac[0]){const t=vac[0];pasa.push(`«${esc(t.tema)}» mueve ${fmt(t.n)} textos y ${la} casi no aparece${t.dueno?` (lo capitaliza ${esc(t.dueno[0])})`:''}.`);hacer=`Ocupar «${esc(t.tema)}» con una propuesta propia antes de que otro se quede con el tema.`}
+    else{pasa.push(`No tiene un tema donde le gane a su competencia.`);hacer=`Elegir un solo tema y sostenerlo cuatro semanas seguidas: sin tema propio, los medios no saben para qué llamar${G('lo','la')}.`}
     break}
-  case 'perfil':{const t=FA.tone||{},co=FA.co||[];
-    Q.push(`Tono de lo que se dice de ${G('él','ella')}: ${Math.round(t.NEG||0)}% negativo y ${Math.round(t.POS||0)}% positivo.`);
-    if(co.length)Q.push(`Aparece sobre todo junto a ${lista(co.slice(0,2).map(c=>c.a))}${co[0]&&FA.n?` (${co[0].a.split(' ').pop()} en ${pc(co[0].n,FA.n)}% de sus menciones)`:''}.`);
-    P.push(co[0]&&FA.n&&co[0].n/FA.n>=.25?`Si su imagen depende de otro nombre, sube y baja con ese nombre: necesita una voz propia al lado.`:`Muestra con qué palabras y con quién ${G('lo','la')} asocian: es la base para elegir el tono.`);
+  case 'perfil':{const t=FA.tone||{},co=(FA.co||[])[0],neg=Math.round(t.NEG||0),po=Math.round(t.POS||0);if(FA.n<10)return null;
+    pasa.push(`De lo que se dice de ${la}, el ${neg}% es negativo y el ${po}% positivo.`);
+    const dep=co&&FA.n&&co.n/FA.n>=.25,esRiv=co&&RIV.some(r=>r.name===co.a);
+    if(dep)pasa.push(`Aparece junto a ${esc(co.a)} en el ${pc(co.n,FA.n)}% de sus menciones.`);
+    if(dep)hacer=esRiv?`Su imagen se arma en contraste con ${esc(co.a)}: hay que sumar apariciones sin ${G('él','ella')} para tener voz propia.`:`Su imagen depende de ${esc(co.a)}: sube y baja con ese nombre, así que necesita apariciones con agenda propia.`;
+    else if(neg>po+15)hacer=crit[0]?`Bajar el ruido negativo empezando por la crítica que más se repite («${esc(crit[0][0])}»).`:`Bajar el ruido negativo: menos respuesta a polémicas y más datos o hechos propios.`;
+    else{bueno=po>=neg;hacer=po>=neg?`Aprovechar el buen tono: es momento de más exposición (entrevistas largas, recorridas), no de bajar el perfil.`:`El tono está parejo: lo que defina la imagen va a ser el próximo tema fuerte, conviene elegirlo ${G('él','ella')}.`}
     break}
-  case 'figuras':{const all=[...F].filter(p=>p.n).sort((a,b)=>b.n-a.n),b=[...RIV].filter(r=>r.balance!=null).sort((x,y)=>y.balance-x.balance)[0];
-    Q.push(`La figura que más conversación mueve es ${all[0].name} (${fmt(all[0].n)} menciones); ${la} tiene ${fmt(FA.n)}.`);
-    if(comp[0]!==FA||b)Q.push(`Entre sus rivales directos, el más nombrado es ${last((comp[0]===FA?comp[1]:comp[0]).name)}${b?` y el de mejor balance, ${last(b.name)}`:''}.`);
-    P.push(`Sirve para ver contra quién ${G('lo','la')} comparan y a quién le conviene no nombrar.`);
+  case 'figuras':{const all=[...F].filter(p=>p.n).sort((a,b)=>b.n-a.n),x=X(),s=x.sube;if(!all.length)return null;
+    pasa.push(all[0]===FA?`${la} es quien más conversación mueve de todas las figuras del tablero (${fmt(FA.n)} menciones).`:`La figura que más conversación mueve es ${esc(all[0].name)} (${fmt(all[0].n)}); ${la} tiene ${fmt(FA.n)}.`);
+    if(s&&s.r){pasa.push(`${esc(s.r.name)} creció ${s.delta}% esta semana.`);hacer=`Seguir de cerca a ${esc(s.r.name)} y marcar contraste con propuestas, sin mencionar al rival: nombrarlo le suma.`}
+    else{bueno=true;hacer=`Ningún rival directo está en alza esta semana: es momento de instalar agenda propia, no de responder.`}
     break}
   case 'elecciones':{const E=D.elecciones||{},f=(E.figuras||[]),me=f.find(x=>x.name===FA.name);if(!E.n)return null;
-    Q.push(`Faltan ${fmt(E.dias)} días a la fecha de referencia; ${fmt(E.n)} textos ya hablan de ${PA.hito}.`);
-    if(f[0])Q.push(`La figura más nombrada en esa conversación es ${f[0].name} (${fmt(f[0].n)})${me&&me!==f[0]?`; ${la} aparece en ${fmt(me.n)}`:''}.`);
-    P.push(`La conversación electoral todavía es chica: instalarse ahora cuesta menos que cuando arranque la campaña.`);
+    const mi=me?me.n:0,sh=pc(mi,E.n);
+    pasa.push(`${fmt(E.n)} textos ya hablan de ${PA.hito}; ${la} aparece en ${fmt(mi)} (${sh}%)${f[0]&&f[0]!==me?` y ${esc(f[0].name)} en ${fmt(f[0].n)}`:''}.`);
+    if(f[0]===me){bueno=true;hacer=`Ya es ${G('el más asociado','la más asociada')} a ${PA.hito}: sostenerlo con propuestas, no solo con la candidatura, para que no se desgaste.`}
+    else hacer=sh<10?`Instalarse en la conversación de ${PA.hito} ahora que es chica: una definición pública sobre su aspiración ${G('lo','la')} pone en la discusión.`:`Pasar de ser ${G('nombrado','nombrada')} a ser ${G('elegido','elegida')}: asociar su nombre a una propuesta concreta para ${PA.hito}.`;
     break}
-  case 'poder':{const M=D.mapa_poder||{},me=(M.puntos||[]).find(p=>p.name===FA.name);
-    Q.push(`El mapa ubica a cada figura por su cercanía a cada espacio (horizontal) y por su peso propio en ${esc(D.distrito)} (vertical).`);
-    if(me)Q.push(`${la} está en ${me.alineamiento} de 100 en el eje horizontal y en ${me.peso} de 100 en peso propio. Es una codificación editorial, para revisar con el equipo.`);
-    P.push(`Muestra con quién puede sumar sin contradecirse y con quién disputa el mismo votante.`);
+  case 'poder':{const M=D.mapa_poder||{},P=M.puntos||[],me=P.find(p=>p.name===FA.name);if(!me)return null;
+    const rv=new Set(RIV.map(r=>r.name)),d=p=>Math.hypot(p.alineamiento-me.alineamiento,(p.peso-me.peso)*.6);
+    const v=P.filter(p=>rv.has(p.name)).sort((a,b)=>d(a)-d(b))[0],big=P.filter(p=>p!==me&&!rv.has(p.name)&&Math.abs(p.alineamiento-me.alineamiento)<=20&&p.peso>me.peso).sort((a,b)=>d(a)-d(b))[0];
+    if(v)pasa.push(`De su competencia directa, quien está más cerca de ${la} en el mapa es ${esc(v.name)}: pelean por el mismo votante.`);
+    if(big)pasa.push(`Del mismo lado y con más peso propio está ${esc(big.name)}.`);
+    hacer=v&&big?`Marcar diferencia con ${esc(v.name)} y buscar respaldo en ${esc(big.name)}: así suma sin contradecirse.`:v?`Marcar en qué se diferencia de ${esc(v.name)}: si no, la gente los mezcla.`:big?`Buscar respaldo en ${esc(big.name)}: está del mismo lado y pesa más.`:'';
+    if(!pasa.length)return null;
     break}
-  case 'medios':{const X=diagnostico(),o=(FA.outlets||[]).slice(0,3);
-    if(o.length)Q.push(`Los medios que más ${G('lo','la')} nombran: ${lista(o.map(x=>`${x.o} (${x.n})`))}.`);
-    if(dA.pct_local!=null)Q.push(`El ${Math.round(dA.pct_local)}% de sus notas sale en medios de ${esc(D.distrito)}; el resto es prensa nacional.`);
-    if(X.mNeg[0]||X.mPos[0])Q.push(`${X.mNeg[0]?`El más duro: ${X.mNeg[0].medio} (${Math.round(X.mNeg[0].neg)}% negativo). `:''}${X.mPos[0]?`El más amable: ${X.mPos[0].medio}.`:''}`);
-    P.push(`Dice a qué periodistas llamar primero y dónde una nota mala pesa más.`);
+  case 'medios':{const x=X(),o=(FA.outlets||[]).slice(0,2);if(!o.length)return null;
+    pasa.push(`Los que más ${G('lo','la')} nombran: ${lista(o.map(m=>`${esc(m.o)} (${m.n})`))}.`);
+    if(x.mNeg[0]){pasa.push(`El más duro: ${esc(x.mNeg[0].medio)} (${Math.round(x.mNeg[0].neg)}% de notas negativas).`);}
+    if(!nac&&dA.pct_local!=null&&dA.pct_local>0&&dA.pct_local<35){pasa.push(`Solo el ${Math.round(dA.pct_local)}% de sus notas sale en medios de ${esc(D.distrito)}.`);hacer=`Llevar sus temas a radios y portales de ${esc(D.distrito)}: es donde vota la gente que ${G('lo','la')} tiene que elegir.`}
+    else if(x.mPos[0]){bueno=true;hacer=`Aprovechar ${esc(x.mPos[0].medio)}, donde le va mejor: ofrecerle la próxima primicia o entrevista.${x.mNeg[0]?` Con ${esc(x.mNeg[0].medio)}, llegar con datos y no con declaraciones.`:''}`}
+    else if(x.mNeg[0])hacer=`Con ${esc(x.mNeg[0].medio)}, llegar con datos y no con declaraciones.`;
+    else hacer=`Conseguir un medio amigo: hoy ninguno ${G('lo','la')} trata especialmente bien.`;
     break}
-  case 'metodo':{const T=D.totales||{};
-    Q.push(`Todo sale de fuentes públicas y gratuitas: ${fmt(T.noticias)} notas, ${fmt(T.comentarios)} comentarios de YouTube, Google Trends y Wikipedia.`);
-    Q.push(`Los comentarios no son una encuesta: muestran a quienes comentan, no a todo el electorado.`);
-    P.push(`Para saber cuánto confiar en cada número antes de tomar una decisión.`);
+  case 'metodo':{const T=D.totales||{},n=FA.n||0;
+    pasa.push(`Esta lectura sale de ${pl(n,'mención','menciones')} de ${la} y ${pl(nc,'comentario','comentarios')} sobre ${G('él','ella')}, en ${fmt(T.noticias)} notas y ${fmt(T.comentarios)} comentarios de fuentes públicas.`);
+    hacer=n>=300?`Hay base suficiente para decidir con estos datos; igual, no es una encuesta.`:n>=60?`Usarlo para orientar, no para decisiones grandes: la base todavía es chica.`:`Con tan pocas menciones, tomarlo como señal temprana y no sacar conclusiones fuertes.`;
     break}
   case 'instagram':{const j=IGD,f=j&&(j.figuras||[]).find(x=>x.name===FA.name);if(!f)return null;
-    if(!(f.posts||[]).length){const ot=(j.figuras||[]).filter(x=>x!==f&&(x.posts||[]).length).map(x=>[x,x.posts.reduce((s,p)=>s+(p[1]||0),0)]).sort((a,b)=>b[1]-a[1]);
-      Q.push(`@${esc(f.usuario)} tiene ${fmt(f.followers)} seguidores pero no publicó nada este año.`);
-      if(ot[0])Q.push(`En este tablero, la cuenta que más likes juntó en el año es la de ${esc(ot[0][0].name)} (${fmt(ot[0][1])}).`);
-      P.push(`Un canal propio quieto deja que los demás cuenten la historia.`);break}
-    const ps=f.posts,now=Date.now(),d30=ps.filter(p=>now-new Date(p[0])<30*864e5).length,reels=ps.filter(p=>p[3]==='Reel'),top=[...ps].sort((a,b)=>b[1]-a[1])[0];
-    const avg=a=>a.length?Math.round(a.reduce((s,p)=>s+p[1],0)/a.length):0,otros=ps.filter(p=>p[3]!=='Reel');
-    Q.push(`@${esc(f.usuario)} tiene ${fmt(f.followers)} seguidores. En los últimos 30 días publicó ${d30} ${d30===1?'vez':'veces'} (último posteo: ${new Date(ps[0][0]).toLocaleDateString('es-AR',{day:'numeric',month:'short'})}).`);
-    if(reels.length&&otros.length)Q.push(`Los reels promedian ${fmt(avg(reels))} likes contra ${fmt(avg(otros))} de fotos y carruseles.`);
-    if(top)Q.push(`Su posteo con más likes del año: «${esc(String(top[5]).slice(0,70))}…» (${fmt(top[1])} likes, ${fmt(top[2])} comentarios).`);
-    P.push(`Es su canal propio: lo que publica ahí no depende de que un medio ${G('lo','la')} llame.`);
+    if(!(f.posts||[]).length){pasa.push(`@${esc(f.usuario)} tiene ${fmt(f.followers)} seguidores y no publicó nada este año.`);hacer=`Reactivar la cuenta con una pieza por semana: hoy los demás cuentan su historia.`;break}
+    const ps=f.posts,now=Date.now(),d30=ps.filter(p=>now-new Date(p[0])<30*864e5).length,reels=ps.filter(p=>p[3]==='Reel'),otros=ps.filter(p=>p[3]!=='Reel'),top=[...ps].sort((a,b)=>b[1]-a[1])[0];
+    const avg=a=>a.length?Math.round(a.reduce((s,p)=>s+p[1],0)/a.length):0,r=avg(reels),o=avg(otros);
+    pasa.push(`@${esc(f.usuario)} publicó ${d30} ${d30===1?'vez':'veces'} en 30 días para ${fmt(f.followers)} seguidores.`);
+    if(reels.length>=3&&otros.length>=3&&(r>o*1.3||o>r*1.3))pasa.push(r>o?`Los reels rinden ${(r/Math.max(o,1)).toFixed(1).replace('.',',')} veces más likes que fotos y carruseles.`:`Fotos y carruseles rinden ${(o/Math.max(r,1)).toFixed(1).replace('.',',')} veces más likes que los reels.`);
+    if(d30<4)hacer=`Publicar al menos una vez por semana: con ${d30} posteos en un mes, el algoritmo ${G('lo','la')} muestra poco.`;
+    else if(reels.length>=3&&otros.length>=3&&r>o*1.3){bueno=true;hacer=`Pasar más contenido a reels: es el formato que ya le funciona.`}
+    else if(reels.length>=3&&otros.length>=3&&o>r*1.3){bueno=true;hacer=`Sostener fotos y carruseles y revisar los reels: hoy rinden menos.`}
+    else if(top){bueno=true;hacer=`Repetir la fórmula de su mejor posteo del año («${esc(String(top[5]).slice(0,60))}…», ${fmt(top[1])} likes).`}
     break}
-  case 'resumen':{const nA=(INF&&INF.accionable||[]).length;
-    Q.push(nA?`${nA} acciones concretas para ${la}, en orden de prioridad, con el porqué de cada una.`:`Las acciones que sugieren los datos de hoy para ${la}, en orden de prioridad.`);
-    Q.push(`Se puede bajar en PDF para compartirlo con el equipo.`);
-    P.push(`Es la página para decidir qué hacer esta semana sin leer todo el tablero.`);
+  case 'resumen':{const x=X(),a=x.acts[0];if(!a)return null;
+    pasa.push(`La prioridad de esta semana para ${la}: ${a.titulo}.`);
+    pasa.push(`Las acciones están ordenadas según lo que más pesa en este tablero: opinión de la gente ${W.o}% · competencia ${W.c}%.`);
+    hacer=`Asignar un responsable a cada acción y medirla con el indicador que trae al lado.`;
     break}
-  case 'pauta':{const M=window.MetaPauta&&MetaPauta._S&&MetaPauta._S.D;if(!M)return null;const rows=(M.figuras||[]).filter(r=>r.ads),me=rows.find(r=>r.foco)||rows[0];
-    const con=rows.filter(r=>(r.ads.n||0)>0).sort((a,b)=>(b.ads.n||0)-(a.ads.n||0));
-    if(me)Q.push(me.ads.n?`${la} tiene ${fmt(me.ads.n)} avisos políticos en Facebook e Instagram en los últimos ${M.ads_days||90} días${me.ads.activos?` (${fmt(me.ads.activos)} activos hoy)`:''}.`:`${la} no tiene avisos políticos pagos en Facebook ni Instagram en los últimos ${M.ads_days||90} días.`);
-    if(con.length&&con[0]!==me)Q.push(`El que más pauta de su competencia es ${last(con[0].name)}, con ${fmt(con[0].ads.n)} avisos.`);
-    else if(!con.length)Q.push(`Nadie de su competencia está pautando en Meta en este período.`);
-    P.push(`Muestra quién está pagando para llegar a la gente y a qué público le habla.`);
+  case 'pauta':{const M=window.MetaPauta&&MetaPauta._S&&MetaPauta._S.D;if(!M)return null;const rows=(M.figuras||[]).filter(r=>r.ads),me=rows.find(r=>r.foco);
+    const con=rows.filter(r=>r!==me&&(r.ads.n||0)>0).sort((a,b)=>(b.ads.n||0)-(a.ads.n||0)),mn=me&&me.ads.n||0;
+    pasa.push(mn?`${la} tiene ${pl(mn,'aviso político','avisos políticos')} en Facebook e Instagram en ${M.ads_days||90} días${me.ads.activos?` (${fmt(me.ads.activos)} activos)`:''}.`:`${la} no tiene avisos políticos pagos en Meta en ${M.ads_days||90} días.`);
+    if(con[0])pasa.push(`De las otras figuras, quien más pauta es ${esc(con[0].name)} (${pl(con[0].ads.n,'aviso','avisos')}).`);
+    hacer=!mn&&con[0]?`Evaluar una pauta chica y bien segmentada: ${esc(con[0].name)} ya está pagando para llegar a la misma gente.`:!mn?`Nadie pauta: un presupuesto chico alcanza para quedarse con el canal.`:con[0]&&con[0].ads.n>=mn*5?`No conviene competir en volumen con ${esc(con[0].name)}: concentrar la poca pauta en un público chico y propio (su ciudad, su tema).`:`Revisar qué avisos funcionan mejor y concentrar ahí la plata.`;
+    bueno=!mn&&!con[0];
     break}
   case 'cubo':{const T=window.Territorio&&Territorio.D;if(!T||!T.cubo)return null;const pts=T.cubo.puntos||{},me=pts[FA.name];if(!me)return null;
-    const nn=Object.entries(pts).filter(([k])=>k!==FA.name).map(([k,v])=>[k,Math.hypot(v.eco-me.eco,v.soc-me.soc,v.pol-me.pol)]).sort((a,b)=>a[1]-b[1]);
-    Q.push(`Ubica a cada dirigente en tres ejes: economía, valores y estilo político.`);
-    if(nn[0])Q.push(`Los más parecidos a ${la}: ${lista(nn.slice(0,2).map(x=>x[0]))}. El más lejano: ${nn[nn.length-1][0]}.`);
-    P.push(`Sirve para ver con quién puede sumar sin contradecirse y a quién le disputa el mismo votante.`);
+    const rv2=new Set(RIV.map(r=>r.name)),nn=Object.entries(pts).filter(([k])=>k!==FA.name&&(!RIV.length||rv2.has(k))).map(([k,v])=>[k,Math.hypot(v.eco-me.eco,v.soc-me.soc,v.pol-me.pol)]).sort((a,b)=>a[1]-b[1]);if(!nn[0])return null;
+    pasa.push(`Por posiciones públicas, de su competencia directa quien más se parece a ${la} es ${esc(nn[0][0])}${nn[1]?`, y después ${esc(nn[1][0])}`:''}.`);
+    hacer=`Diferenciarse de ${esc(nn[0][0])} en un punto concreto: competir por el mismo votante sin diferencia clara lo reparte.`;
     break}
-  case 'vecinal':{const T=window.Territorio&&Territorio.D;if(!T||!T.vecinal)return null;const V=T.vecinal,TT=T.totales||{},lg=T.lugar==='localidad'?'localidad':'barrio';
-    const top=[...V.temas].sort((a,b)=>b.reclamos-a.reclamos)[0],lmax=[...V.localidades].sort((a,b)=>b.reclamos-a.reclamos)[0];
-    Q.push(`Se detectaron ${fmt(TT.reclamos)} reclamos de vecinos en notas y comentarios${top&&top.reclamos?`; el que más se repite es «${top.tema}»`:''}.`);
-    if(lmax&&lmax.reclamos)Q.push(`${lg==='localidad'?'La localidad':'El barrio'} con más reclamos es ${lmax.nombre} (${fmt(lmax.reclamos)}).`);
-    P.push(`Dice dónde poner la próxima obra o la próxima recorrida para que se note.`);
+  case 'vecinal':{const T=window.Territorio&&Territorio.D;if(!T||!T.vecinal)return null;const V2=T.vecinal,TT=T.totales||{},lg=T.lugar==='localidad'?'localidad':'barrio';
+    const top=[...V2.temas].sort((a,b)=>b.reclamos-a.reclamos)[0],lmax=[...V2.localidades].sort((a,b)=>b.reclamos-a.reclamos)[0];if(!top||!top.reclamos)return null;
+    pasa.push(`El reclamo que más se repite es «${esc(top.tema)}» (${fmt(top.reclamos)} de ${fmt(TT.reclamos)})${lmax&&lmax.reclamos?`, y ${lg==='localidad'?'la localidad':'el barrio'} con más reclamos es ${esc(lmax.nombre)} (${fmt(lmax.reclamos)})`:''}.`);
+    hacer=`Llevar una respuesta visible sobre «${esc(top.tema)}»${lmax&&lmax.reclamos?` a ${esc(lmax.nombre)}`:''}: es donde una obra o una recorrida se nota más.`;
     break}
-  case 'intendentes':{const T=window.Territorio&&Territorio.D;if(!T||!(T.intendentes||[]).length)return null;const I=[...T.intendentes].sort((a,b)=>b.n-a.n),me=I.find(x=>x.foco),pos=I.indexOf(me)+1;
-    Q.push(`Compara a ${la} con ${I.length-1} intendentes de la región por cuánto se habla de cada uno.`);
-    if(me)Q.push(pos===1?`${la} encabeza el grupo con ${fmt(me.n)} menciones.`:`${la} queda ${pos}º; encabeza ${I[0].name} con ${fmt(I[0].n)} menciones.`);
-    P.push(`Muestra si su gestión se ve fuera de su ciudad, que es lo que pesa en una candidatura provincial.`);
+  case 'intendentes':{const T=window.Territorio&&Territorio.D;if(!T||!(T.intendentes||[]).length)return null;const I2=[...T.intendentes].sort((a,b)=>b.n-a.n),me=I2.find(x=>x.foco),p=I2.indexOf(me)+1;if(!me)return null;
+    pasa.push(p===1?`Entre los ${I2.length} intendentes de la región, ${la} es ${G('el más nombrado','la más nombrada')} (${fmt(me.n)} menciones).`:`Entre ${I2.length} intendentes de la región queda ${p}º; ${esc(I2[0].name)} tiene ${fmt(I2[0].n)} menciones y ${la} ${fmt(me.n)}.`);
+    if(p===1){bueno=true;hacer=`Usar la gestión como carta fuera de su ciudad: ya es lo que más se ve de la región.`}
+    else hacer=`Hacer que la gestión se vea fuera de la ciudad (medios provinciales, obras comparables): es lo que pesa en una candidatura más grande.`;
     break}
-  case 'aspirante':{const A=window.Aspirante&&Aspirante.A;if(!A)return null;const ro=A.rank_oposicion||{};
-    Q.push(`${A.name} aparece en ${fmt(A.n)} textos; ${ro.pos?`es el ${ro.pos}º opositor más nombrado de ${ro.de}`:'se lo mide dentro de la oposición'}.`);
-    Q.push(`Solo el ${String(A.rol_pct??0).replace('.',',')}% de esos textos lo vincula con una candidatura; casi todo lo que se dice de él es por ${(A.encuadres||[])[0]?'«'+A.encuadres[0].n+'»':'otros temas'}.`);
-    P.push(`Mide si su candidatura a vice crece o si la gente lo conoce solo por sus denuncias.`);
+  case 'aspirante':{const A=window.Aspirante&&Aspirante.A;if(!A)return null;const ro=A.rank_oposicion||{},e0=(A.encuadres||[])[0];
+    pasa.push(`${esc(A.name)} aparece en ${fmt(A.n)} textos${ro.pos?` (${ro.pos}º opositor más nombrado de ${ro.de})`:''}, y solo el ${String(A.rol_pct??0).replace('.',',')}% lo vincula con una candidatura${e0?`: casi todo es por «${esc(e0.n)}»`:''}.`);
+    hacer=`No amplificar sus denuncias: responder con hechos de gestión y dejar que su candidatura siga sin instalarse.`;
     break}
   default:return null}
-  return [...Q.slice(0,3),...P].slice(0,4).map((x,i)=>({x,p:i>=Math.min(Q.length,3)}))}
-// "En simple": dos o tres líneas en lenguaje llano arriba de cada pestaña, en todos los tableros (formato único)
+  if(!pasa.length&&!hacer)return null;
+  return {pasa:pasa.slice(0,2),hacer,bueno}}
 function qypRender(id){if(!D)return;const sec=$('#t-'+id);if(!sec)return;
-  const go=()=>{let L=null;try{L=qypLines(id)}catch(e){console.warn('en simple',id,e)}let el=sec.querySelector(':scope > .qyp');if(!L||!L.length){if(el)el.remove();return}
+  const go=()=>{let L=null;try{L=qypLines(id)}catch(e){console.warn('en simple',id,e)}let el=sec.querySelector(':scope > .qyp');if(!L){if(el)el.remove();return}
     if(!el){el=document.createElement('div');el.className='qyp';const h=sec.querySelector(':scope > .sl-th');h?h.after(el):sec.prepend(el)}
-    el.innerHTML=`<div class="qyp-k">En simple</div>${L.map(l=>`<p class="${l.p?'qyp-p':''}">${l.p?'<b>Por qué importa:</b> ':''}${l.x}</p>`).join('')}`};
+    const W=PESO(),peso=id==='panorama'&&(D.perfil||{}).peso?`<p class="qyp-w">En este tablero pesa ${W.o>=W.c?`más la opinión de la gente (${W.o}%) que la competencia (${W.c}%)`:`más la competencia (${W.c}%) que la opinión de la gente (${W.o}%)`}. ${esc(W.porque)}</p>`:'';
+    el.innerHTML=`<div class="qyp-k">En simple</div>${L.pasa.map(x=>`<p>${x}</p>`).join('')}${L.hacer?`<p class="qyp-h"><b>${L.bueno?'Cómo aprovecharlo:':'Hay que:'}</b> ${L.hacer}</p>`:''}${peso}`};
   if(id==='instagram')igData().then(go);else go()}
 // Pestañas que agregan los módulos (Pauta, Instagram, Radar vecinal, Intendentes, Cubo, aspirante)
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#tabs button');if(!b||!D)return;const t=b.dataset.t;
@@ -665,31 +692,31 @@ function pExtra(){
 // ---------------------------------------------------------------- resumen accionable (PDF) + prompt para videos (no visible)
 const cap=s=>s?s[0].toUpperCase()+s.slice(1):s;
 const lista=a=>a.length<=1?(a[0]||''):a.slice(0,-1).join(', ')+' y '+a[a.length-1];
-function diagnostico(){const A=FA,la=last(A.name),dA=CD(A.name),VS=D.duelo.versus||{},V=D.voz,P=D.perfil||{};
+function diagnostico(){const A=FA,la=(D.perfil&&D.perfil.corto)||last(A.name),dA=CD(A.name),VS=D.duelo.versus||{},V=D.voz,P=D.perfil||{};
   // temas que le convienen: dueño frente a la mayoría de los rivales y sin balance negativo
   const own={};RIV.forEach(r=>((VS[r.name]||{}).temas||[]).forEach(t=>{const o=own[t.tema]=own[t.tema]||{tema:t.tema,gana:0,n:t.a,pct:t.pct_a,bal:t.bal_a,neg:t.neg_a};if(t.duenio===A.name)o.gana++}));
-  const propios=Object.values(own).filter(t=>t.n>=3&&t.pct>=4&&t.gana>=Math.max(1,Math.ceil(RIV.length/2))&&(t.bal==null||t.bal>=0)).sort((x,y)=>y.gana-x.gana||y.pct-x.pct).slice(0,3);
+  const propios=Object.values(own).filter(t=>t.tema!==D.tema_elecciones&&!conNombre(t.tema)&&t.n>=3&&t.pct>=4&&t.gana>=Math.max(1,Math.ceil(RIV.length/2))&&(t.bal==null||t.bal>=0)).sort((x,y)=>y.gana-x.gana||y.pct-x.pct).slice(0,3);
   const flojos=Object.values(own).filter(t=>t.n>=3&&t.bal!=null&&t.bal<0).sort((x,y)=>x.bal-y.bal).slice(0,3);
   // agenda vacante: temas con demanda de la gente donde el dirigente casi no aparece
   const vac=(V.temas||[]).map(t=>{const fo=((t.figuras||[]).find(f=>f[0]===A.name)||[0,0])[1],dem=Math.round((t.comentarios||0)*((t.intenciones||{}).quiere||0)/100);
-    return {tema:t.tema,n:t.n,dem,pres:t.n?fo/t.n:0,dueno:(t.figuras||[])[0]}}).filter(t=>t.tema!==D.tema_elecciones&&!propios.some(x=>x.tema===t.tema)&&t.n>=5&&t.pres<.25&&(t.dem>=2||t.n>=15)).sort((x,y)=>y.dem-x.dem||y.n-x.n).slice(0,3);
-  const okF=f=>!/https?|www\.|\.com/i.test(f[0]),crit=(A.frases_critica||[]).filter(okF).slice(0,5),apoy=(A.frases_apoya||[]).filter(okF).slice(0,5);
+    return {tema:t.tema,n:t.n,dem,pres:t.n?fo/t.n:0,dueno:(t.figuras||[])[0]}}).filter(t=>t.tema!==D.tema_elecciones&&!conNombre(t.tema)&&!propios.some(x=>x.tema===t.tema)&&!(A.temas||[]).slice(0,2).some(x=>x[0]===t.tema)&&t.n>=5&&t.pres<.25&&(t.dem>=2||t.n>=15)).sort((x,y)=>y.dem-x.dem||y.n-x.n).slice(0,3);
+  const okF=FRASE_OK,crit=(A.frases_critica||[]).filter(okF).slice(0,5),apoy=(A.frases_apoya||[]).filter(okF).slice(0,5);
   const MT=((D.medios_tono||{})[A.name]||[]).filter(m=>m.n>=3);
   const mNeg=MT.filter(m=>m.neg>=20).sort((x,y)=>y.neg-x.neg).slice(0,3),mPos=MT.filter(m=>m.pos>=15).sort((x,y)=>y.pos-x.pos).slice(0,3);
   const comp=RIV.map(r=>{const d=CD(r.name);return {r,n:r.n,delta:r.delta,bal:r.balance,tr:d.trends_local,neg:(r.tone||{}).NEG,juntos:((VS[r.name]||{}).ambos||{}).n||0}}).sort((x,y)=>y.n-x.n);
   const sube=comp.filter(c=>c.delta!=null&&c.delta>=40&&c.r.last7>=5).sort((x,y)=>y.delta-x.delta)[0];
   const lider=comp[0];
   const acts=[];
-  const add=(score,titulo,porque,kpi,video)=>acts.push({score,titulo,porque,kpi,video});
-  propios.forEach((t,i)=>add(60-i*8+t.gana*3,`instalar «${t.tema}» como tema propio`,`${la} le dedica a ${t.tema.toLowerCase()} el ${t.pct}% de su conversación, más que ${t.gana} de sus ${RIV.length} rivales${t.bal!=null?`, y ahí el balance en comentarios es ${sgn(t.bal)}`:''}`,`que «${t.tema}» siga entre sus tres temas principales y suba su participación en las próximas 4 semanas`,`propuesta concreta sobre ${t.tema.toLowerCase()} contada con un caso real del distrito`));
-  vac.forEach((t,i)=>add(55-i*8+Math.min(t.dem,20),`ocupar la agenda vacante en «${t.tema}»`,`${t.dem?`la gente pide cosas sobre ${t.tema.toLowerCase()} (${fmt(t.dem)} pedidos en comentarios, ${fmt(t.n)} textos)`:`${t.tema.toLowerCase()} mueve ${fmt(t.n)} textos`} y ${la} aparece en menos del ${Math.max(1,Math.round(t.pres*100))}% de esa conversación${t.dueno?`; hoy el más asociado es ${t.dueno[0]}`:''}`,`que ${la} aparezca en al menos 1 de cada 5 textos sobre ${t.tema.toLowerCase()}`,`responder en primera persona al pedido más repetido sobre ${t.tema.toLowerCase()}`));
-  if(crit.length)add(50+Math.min(crit[0][1],25),`responder el flanco «${crit[0][0]}»`,`es la frase que más se repite en los comentarios que le critican (${crit[0][1]} veces)${crit[1]?`, seguida de «${crit[1][0]}»`:''}`,`que la frase baje en la lista de críticas y el balance apoyo − crítica mejore`,`dar vuelta la crítica con hechos, sin repetir la frase literal`);
-  if(A.balance!=null&&A.balance<0)add(48,'dar vuelta el balance en comentarios',`hoy critican más de lo que apoyan (balance ${sgn(A.balance)})`,'balance apoyo − crítica en terreno positivo en 8 semanas','tono cercano, respuesta a preguntas reales de la gente');
+  const W=PESO(),add=(score,titulo,porque,kpi,video,dim)=>acts.push({score:Math.round(score*(dim==='c'?.5+W.c/100:dim==='o'?.5+W.o/100:1)),titulo,porque,kpi,video,dim});
+  propios.forEach((t,i)=>add(60-i*8+t.gana*3,`instalar «${t.tema}» como tema propio`,`${la} le dedica a ${t.tema.toLowerCase()} el ${t.pct}% de su conversación, más que ${t.gana} de sus ${RIV.length} rivales${t.bal!=null?`, y ahí el balance en comentarios es ${sgn(t.bal)}`:''}`,`que «${t.tema}» siga entre sus tres temas principales y suba su participación en las próximas 4 semanas`,`propuesta concreta sobre ${t.tema.toLowerCase()} contada con un caso real del distrito`,'c'));
+  vac.forEach((t,i)=>add(55-i*8+Math.min(t.dem,20),`ocupar la agenda vacante en «${t.tema}»`,`${t.dem?`la gente pide cosas sobre ${t.tema.toLowerCase()} (${fmt(t.dem)} pedidos en comentarios, ${fmt(t.n)} textos)`:`${t.tema.toLowerCase()} mueve ${fmt(t.n)} textos`} y ${la} aparece en menos del ${Math.max(1,Math.round(t.pres*100))}% de esa conversación${t.dueno?`; hoy el más asociado es ${t.dueno[0]}`:''}`,`que ${la} aparezca en al menos 1 de cada 5 textos sobre ${t.tema.toLowerCase()}`,`responder en primera persona al pedido más repetido sobre ${t.tema.toLowerCase()}`,'o'));
+  if(crit.length)add(50+Math.min(crit[0][1],25),`responder el flanco «${crit[0][0]}»`,`es la frase que más se repite en los comentarios que le critican (${crit[0][1]} veces)${crit[1]?`, seguida de «${crit[1][0]}»`:''}`,`que la frase baje en la lista de críticas y el balance apoyo − crítica mejore`,`dar vuelta la crítica con hechos, sin repetir la frase literal`,'o');
+  if(A.balance!=null&&A.balance<0)add(48,'dar vuelta el balance en comentarios',`hoy critican más de lo que apoyan (balance ${sgn(A.balance)})`,'balance apoyo − crítica en terreno positivo en 8 semanas','tono cercano, respuesta a preguntas reales de la gente','o');
   if(dA.pct_local!=null&&dA.pct_local<35)add(42,`ganar presencia en medios de ${D.distrito}`,`solo el ${dA.pct_local}% de sus notas sale en medios del distrito; el resto es prensa nacional`,`llevar la cobertura local por encima del 40%`,'piezas pensadas para radios y portales del distrito');
   if(FA.delta!=null&&FA.delta<=-30)add(40,'recuperar volumen de conversación',`sus menciones bajaron ${Math.abs(FA.delta)}% en la última semana`,'volver al promedio de las últimas 4 semanas','una toma de posición sobre el tema del día');
   if(FA.delta!=null&&FA.delta>=30)add(40,'capitalizar el pico de atención',`sus menciones subieron ${FA.delta}% en la última semana`,'sostener el volumen dos semanas más con contenido propio','seguimiento del tema que generó el pico');
-  if(sube&&sube.r)add(38,`marcar diferencia con ${sube.r.name}`,`${last(sube.r.name)} creció ${sube.delta}% en menciones esta semana`,`que ${la} no pierda participación frente a ${last(sube.r.name)}`,`contraste de propuestas sin nombrarlo`);
-  const ped=(V.pedidos||[])[0];if(ped)add(35+Math.min(ped.n,15),`responder el pedido «${ped.p}»`,`es lo que más se repite en los comentarios (${fmt(ped.n)} veces)`,'que la respuesta junte comentarios de apoyo en las publicaciones donde aparece','respuesta directa al pedido, con compromiso verificable');
+  if(sube&&sube.r)add(38,`marcar diferencia con ${sube.r.name}`,`${last(sube.r.name)} creció ${sube.delta}% en menciones esta semana`,`que ${la} no pierda participación frente a ${last(sube.r.name)}`,`contraste de propuestas sin nombrarlo`,'c');
+  const ped=(V.pedidos||[])[0];if(ped)add(35+Math.min(ped.n,15),`responder el pedido «${ped.p}»`,`es lo que más se repite en los comentarios (${fmt(ped.n)} veces)`,'que la respuesta junte comentarios de apoyo en las publicaciones donde aparece','respuesta directa al pedido, con compromiso verificable','o');
   if(!acts.length)add(10,'juntar más conversación antes de decidir','todavía hay pocos textos para sacar conclusiones firmes','tener al menos 200 menciones en el período','presentación personal y una propuesta');
   acts.sort((x,y)=>y.score-x.score);
   return {A,la,dA,P,propios,flojos,vac,crit,apoy,mNeg,mPos,comp,lider,sube,acts:acts.slice(0,5),ped}}

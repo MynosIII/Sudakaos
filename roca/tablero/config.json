@@ -12,7 +12,12 @@
   "fuentes": [
    "https://es.wikipedia.org/wiki/Mar%C3%ADa_Emilia_Soria"
   ],
-  "genero": "f"
+  "genero": "f",
+  "peso": {
+   "competencia": 55,
+   "opinion": 45,
+   "porque": "La gobernación se disputa contra el oficialismo provincial y LLA; la gestión en Roca es su carta."
+  }
  },
  "store_dir": "roca/.store",
  "store_prefix": "tablero_",
@@ -21,12 +26,11 @@
  ],
  "rivales": [
   "Alberto Weretilneck",
-  "Aníbal Tortoriello",
   "Pedro Pesatti",
+  "Aníbal Tortoriello",
   "Lorena Villaverde",
   "Enzo Fullone",
-  "Juan Martín",
-  "Martín Soria"
+  "Juan Martín"
  ],
  "co_clave": [],
  "window_days": 365,

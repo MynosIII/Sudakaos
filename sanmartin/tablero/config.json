@@ -11,7 +11,12 @@
   "objetivo": "Sostener la gestión y llegar a 2027 con peso propio en el peronismo bonaerense, sea por un tercer mandato o por un salto provincial.",
   "fuentes": [
    "https://es.wikipedia.org/wiki/Fernando_Moreira"
-  ]
+  ],
+  "peso": {
+   "competencia": 40,
+   "opinion": 60,
+   "porque": "Su peso depende de la gestión que ven los vecinos y de la interna peronista local."
+  }
  },
  "store_dir": "sanmartin/.store",
  "store_prefix": "tablero_",
@@ -19,11 +24,10 @@
   "Fernando Moreira"
  ],
  "rivales": [
-  "Mauricio D'Alessandro",
-  "Santiago López Medrano",
   "Gabriel Katopodis",
   "Leonardo Grosso",
-  "Axel Kicillof"
+  "Mauricio D'Alessandro",
+  "Santiago López Medrano"
  ],
  "co_clave": [],
  "window_days": 365,

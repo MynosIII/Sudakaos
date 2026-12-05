@@ -11,7 +11,12 @@
   "objetivo": "Consolidar una gestión propia, despegada de Posse, y llegar a 2027 con la reelección en San Isidro como piso.",
   "fuentes": [
    "https://es.wikipedia.org/wiki/Ram%C3%B3n_Lan%C3%BAs"
-  ]
+  ],
+  "peso": {
+   "competencia": 30,
+   "opinion": 70,
+   "porque": "La reelección se juega en cómo los vecinos ven la gestión; el único rival claro hoy es Posse."
+  }
  },
  "store_dir": "sanisidro/.store",
  "store_prefix": "tablero_",
@@ -19,10 +24,7 @@
   "Ramón Lanús"
  ],
  "rivales": [
-  "Gustavo Posse",
-  "Axel Kicillof",
-  "Diego Santilli",
-  "Sergio Massa"
+  "Gustavo Posse"
  ],
  "co_clave": [],
  "window_days": 365,
