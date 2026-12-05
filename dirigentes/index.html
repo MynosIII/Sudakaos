@@ -378,7 +378,7 @@ let PA={},CLOUDS=[],D,F,FO,FA,FB,RIV=[],colorOf={},drawn=new Set(),cmp=null,gI='
 (function(){const w=WHO.find(x=>x.s===SLUG);document.documentElement.style.setProperty('--foco',w.c);C.foco=w.c;C.ma=w.c;
   document.documentElement.style.setProperty('--fbg',w.c+'26');
   if(FIX)$('#who').remove();else $('#who').innerHTML=WHO.map(x=>`<a href="?d=${x.s}" class="${x.s===SLUG?'on':''}" style="--c:${x.c}"><i>${ini(x.n)}</i>${esc(x.n)}</a>`).join('');
-  $('#lg').textContent=ini(w.n);$('#lg-n').textContent='Monitor '+w.n.split(' ').pop();document.title='Monitor '+w.n})();
+  $('#lg').textContent=ini(w.n);if(!FIX||$('#lg-n').textContent==='Monitor de dirigentes'){$('#lg-n').textContent='Monitor '+w.n.split(' ').pop();document.title='Monitor '+w.n}})();
 const last=n=>{const p=n.split(' '),l=p.pop();return p.length&&(F||[]).filter(x=>x.name!==n&&x.name.split(' ').pop()===l).length?p[0]:l};
 
 $$('#tabs button').forEach(b=>b.onclick=()=>{$$('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
