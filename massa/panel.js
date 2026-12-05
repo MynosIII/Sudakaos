@@ -209,6 +209,6 @@ function datosQuant(S){const ok=S.filter(s=>s.https===true&&s.puntaje);
   ok.forEach(s=>Object.keys(s.rastreadores||{}).forEach(e=>{if(!lab.includes(e)){lab.push(e);par.push('Rastreadores');val.push(0)}lab.push(e+' · '+s.nombre);par.push(e);val.push(1)}));
   plot('mg-sun',lab.length>1?[{type:'sunburst',labels:lab,parents:par,values:val,branchvalues:'remainder',marker:{colors:lab.map((l,i)=>par[i]==='Rastreadores'?PAL[i%PAL.length]:null)},
     insidetextfont:{size:10},hovertemplate:'%{label}<extra></extra>'}]:[],{margin:{l:0,r:0,t:0,b:0}})}
-window.MassaPanel={draw,src:n=>{const p=D&&(D.politicos||[]).find(x=>x.name===n);return p&&p.cloud_src||null}};
+window.MassaPanel={draw,load,src:n=>{const p=D&&(D.politicos||[]).find(x=>x.name===n);return p&&p.cloud_src||null}};
 
 })();

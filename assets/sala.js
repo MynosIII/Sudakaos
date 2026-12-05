@@ -241,15 +241,38 @@
       if(y>tope&&window.scrollY>tope)window.scrollTo(0,tope);   // la pestaña nueva empieza arriba, con las pestañas a la vista
     },30);
   }
+  /* ---------- apertura numerada de cada pestaña (formato único) ---------- */
+  function aperturas(){
+    var bs=Array.prototype.filter.call(document.querySelectorAll('#tabs button'),function(b){return !b.hidden&&b.dataset.t});
+    var marca=(document.querySelector('#lg-n,.logo>span,.brand')||{}).textContent||'';
+    bs.forEach(function(b,i){
+      var sec=document.getElementById('t-'+b.dataset.t);if(!sec)return;
+      var t=Array.prototype.filter.call(b.childNodes,function(n){return n.nodeType===3}).map(function(n){return n.textContent}).join('').trim()||b.textContent.trim();
+      var num=(i+1<10?'0':'')+(i+1),h=sec.querySelector(':scope > .sl-th');
+      var k=(marca.trim()?marca.trim()+' · ':'')+'sección '+num+' de '+bs.length;
+      if(!h){h=document.createElement('div');h.className='sl-th';sec.insertBefore(h,sec.firstChild)}
+      if(sec.firstElementChild!==h)sec.insertBefore(h,sec.firstChild);  // la apertura va siempre primero, "En simple" debajo
+      if(h.__k===num+t+k)return;
+      h.__k=num+t+k;
+      h.innerHTML='<span class="sl-th-n">'+num+'</span><span class="sl-th-k">'+k.replace(/[<>&]/g,'')+'</span><h2 class="sl-th-t">'+t.replace(/[<>&]/g,'')+'</h2>';
+    });
+  }
+  /* "En simple" para páginas que no lo calculan solas: Sala.simple('panorama', ['línea', 'línea'], 'por qué importa') */
+  function simple(id,lineas,porque){
+    var sec=document.getElementById('t-'+id);if(!sec||!lineas||!lineas.length)return;
+    var el=sec.querySelector(':scope > .qyp');if(!el){el=document.createElement('div');el.className='qyp';var h=sec.querySelector(':scope > .sl-th');sec.insertBefore(el,h?h.nextSibling:sec.firstChild)}
+    el.innerHTML='<div class="qyp-k">En simple</div>'+lineas.map(function(l){return '<p>'+l+'</p>'}).join('')+(porque?'<p class="qyp-p"><b>Por qué importa:</b> '+porque+'</p>':'');
+  }
+  window.Sala=window.Sala||{};window.Sala.simple=simple;
   function init(){
     document.documentElement.classList.add('sl-on');
     var li=document.querySelector('.logo i');
     if(li&&/^[◉·\s]*$/.test(li.textContent)&&!li.id){li.outerHTML=mark()}
     else if(!li){var lg=document.querySelector('.logo,.brand');if(lg)lg.insertAdjacentHTML('afterbegin',mark())}
-    kpiText();fotos();tablas();revelar();
+    kpiText();fotos();tablas();revelar();aperturas();
     document.addEventListener('click',pestana,true);
     new MutationObserver(function(){
-      if(pend)return;pend=1;requestAnimationFrame(function(){pend=0;kpiText();fotos();tablas();revelar()});
+      if(pend)return;pend=1;requestAnimationFrame(function(){pend=0;kpiText();fotos();tablas();revelar();aperturas()});
     }).observe(document.body,{attributes:true,attributeFilter:['data-foto'],subtree:true,childList:true});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();

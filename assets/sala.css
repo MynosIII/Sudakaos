@@ -289,3 +289,63 @@ nav button.on::after{transform:scaleX(1)}
 .live b::after{display:none}
 .kpi::after{transition:none!important}
 }
+
+/* ---------- formato único (dic-2026): portada, aperturas numeradas y "En simple" ----------
+   Cada pestaña abre como la sección de una revista: número, título grande y, debajo, dos o tres
+   líneas en lenguaje llano. El acento es el color de la persona del tablero (--foco); los tableros
+   que no lo definen usan el ámbar de siempre. Sin vidrio, sin brillos, sin degradés. Solo pantalla. */
+@media screen{
+:root{--acc:var(--foco,var(--sig))}
+/* pestañas numeradas, como un índice */
+nav .in,#tabs{counter-reset:sl-tb}
+#tabs button:not([hidden]){counter-increment:sl-tb}
+#tabs button::before{content:counter(sl-tb,decimal-leading-zero);font:500 10.5px var(--mono);color:var(--dim);margin-right:7px;letter-spacing:0;vertical-align:1px}
+#tabs button.on::before{color:var(--acc)}
+nav button::after{background:var(--acc)!important}
+#tabs button.on{color:var(--txt)!important}
+/* apertura de cada pestaña */
+.sl-th{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:end;gap:4px 18px;margin:6px 0 14px;padding:0 0 12px;border-bottom:1px solid var(--line2)}
+.sl-th-n{font:300 54px/0.9 var(--mono);color:var(--acc);letter-spacing:-2px;grid-row:1/3}
+.sl-th-k{font:500 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.sl-th-t{margin:0;font:600 34px/1.05 var(--serif);letter-spacing:-.6px;color:var(--txt)}
+/* "En simple": la bajada de la sección */
+.qyp{background:transparent!important;border:0!important;border-left:3px solid var(--acc)!important;padding:2px 0 2px 20px!important;margin:0 0 22px!important;max-width:980px!important}
+.qyp-k{font:600 11px var(--sans)!important;letter-spacing:.14em!important;color:var(--acc)!important;margin-bottom:8px!important}
+.qyp p{font:400 18px/1.5 var(--serif)!important;color:var(--txt)!important;margin:0 0 6px!important;letter-spacing:-.1px}
+.qyp p b{font-weight:600;color:var(--txt)!important}
+.qyp p.qyp-p{font:400 14.5px/1.5 var(--sans)!important;color:var(--muted)!important;margin-top:10px!important}
+.qyp p.qyp-p b{color:var(--acc)!important;font-weight:600}
+.inf-q{background:transparent!important}
+/* entrada de la pestaña */
+.tab.on{animation:sl-abre .5s cubic-bezier(.2,.7,.2,1)}
+@keyframes sl-abre{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* portada: el nombre manda y el retrato va en duotono con el color de la persona */
+.hero2 .me h1,.hero h1{font-size:46px!important;line-height:1.02!important;letter-spacing:-1.2px!important}
+.hero2 .me .k,.hero .k{font-size:14px!important;color:var(--muted)!important}
+.hero2 .me .hd>.av.sl-foto,.hero>.av.sl-foto,.duel .side .hd>.av.sl-foto{position:relative;overflow:hidden;filter:grayscale(1) contrast(1.08) brightness(1.04)!important;box-shadow:none!important}
+.hero2 .me .hd>.av.sl-foto::after,.hero>.av.sl-foto::after{content:"";position:absolute;inset:0;background:var(--acc);mix-blend-mode:multiply;opacity:.62;pointer-events:none}
+.hero2 .me .hd>.av.sl-foto,.hero>.av.sl-foto{width:132px!important;height:164px!important;background-position:50% 18%!important}
+.hero2 .me{border-top:3px solid var(--acc)!important}
+.hero2 .nums div{border:0!important;border-top:1px solid var(--line2)!important;padding:10px 2px 4px!important}
+.hero2 .nums b{font:600 30px/1.1 var(--sans)!important;letter-spacing:-.8px}
+/* paneles con más aire */
+.g{gap:16px!important}
+.card>h3:first-child{font-size:16px!important}
+.kpi .v,.kpi b{font-size:32px!important;letter-spacing:-.9px}
+.kpi::after{background:var(--acc)!important}
+/* duelo: los dos lados se distinguen por su color, no por cajas */
+.duel .side h2{font-size:26px!important}
+}
+@media screen and (max-width:760px){
+.sl-th{gap:2px 12px;margin:2px 0 12px;padding-bottom:10px}
+.sl-th-n{font-size:38px;letter-spacing:-1px}
+.sl-th-t{font-size:25px;letter-spacing:-.4px}
+.sl-th-k{font-size:10px}
+.qyp{padding-left:14px!important;margin-bottom:16px!important}
+.qyp p{font-size:16.5px!important}
+.qyp p.qyp-p{font-size:13.5px!important}
+.hero2 .me h1,.hero h1{font-size:34px!important;letter-spacing:-.8px!important}
+.hero2 .me .hd>.av.sl-foto,.hero>.av.sl-foto{width:100%!important;height:min(70vw,290px)!important}
+.kpi .v,.kpi b{font-size:26px!important}
+}
+@media (prefers-reduced-motion:reduce){.tab.on{animation:none}}

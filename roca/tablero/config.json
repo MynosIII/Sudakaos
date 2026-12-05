@@ -11,7 +11,8 @@
   "objetivo": "Llegar a 2027 como la candidata del peronismo rionegrino a la gobernación frente al oficialismo provincial de Juntos Somos Río Negro y a La Libertad Avanza.",
   "fuentes": [
    "https://es.wikipedia.org/wiki/Mar%C3%ADa_Emilia_Soria"
-  ]
+  ],
+  "genero": "f"
  },
  "store_dir": "roca/.store",
  "store_prefix": "tablero_",
@@ -852,5 +853,6 @@
  "titulo_elecciones": "Titulares sobre la gobernación 2027",
  "pais": {
   "hito": "2027"
- }
+ },
+ "ig_data": "ig/data/roca.json"
 }
