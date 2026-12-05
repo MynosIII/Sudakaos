@@ -1,0 +1,856 @@
+{
+ "nombre": "Monitor María Emilia Soria",
+ "slug": "soria",
+ "color": "#d95926",
+ "distrito": "Río Negro",
+ "perfil": {
+  "nombre": "María Emilia Soria",
+  "corto": "Soria",
+  "cargo": "Intendenta de General Roca · precandidata a gobernadora de Río Negro 2027",
+  "resumen": "Tercera gestión al frente de General Roca y heredera de un apellido con dos décadas de poder en la ciudad. Lanzó su candidatura a gobernadora para 2027 desde el PJ / Fuerza Patria, con la gestión municipal como carta de presentación y el ajuste nacional como contraste.",
+  "objetivo": "Llegar a 2027 como la candidata del peronismo rionegrino a la gobernación frente al oficialismo provincial de Juntos Somos Río Negro y a La Libertad Avanza.",
+  "fuentes": [
+   "https://es.wikipedia.org/wiki/Mar%C3%ADa_Emilia_Soria"
+  ]
+ },
+ "store_dir": "roca/.store",
+ "store_prefix": "tablero_",
+ "focos": [
+  "María Emilia Soria"
+ ],
+ "rivales": [
+  "Alberto Weretilneck",
+  "Aníbal Tortoriello",
+  "Pedro Pesatti",
+  "Lorena Villaverde",
+  "Enzo Fullone",
+  "Juan Martín",
+  "Martín Soria"
+ ],
+ "co_clave": [],
+ "window_days": 365,
+ "conversacion_dias": 180,
+ "eleccion": "2027-10-24",
+ "eleccion_nota": "Fecha de referencia: octubre de 2027. Río Negro elige gobernador en 2027; la fecha provincial todavía no está fijada.",
+ "tema_elecciones": "Elecciones 2027 y candidaturas",
+ "mapa_poder": {
+  "metodo": "Codificación editorial inicial, a revisar con el cliente. Eje horizontal: 0 = peronismo, 100 = La Libertad Avanza (con el provincialismo de JSRN en el centro). Eje vertical: peso propio en Río Negro (cargo, aparato, votos). El tamaño de cada punto sale de las menciones medidas.",
+  "eje_x": "← peronismo · · · provincialismo (JSRN) · · · LLA →",
+  "anot": [
+   [
+    8,
+    "PERONISMO",
+    "#5fb3c9"
+   ],
+   [
+    50,
+    "JSRN",
+    "#22b8a8"
+   ],
+   [
+    92,
+    "LLA",
+    "#9085e9"
+   ]
+  ],
+  "puntos": {
+   "María Emilia Soria": {
+    "alineamiento": 12,
+    "peso": 62,
+    "nota": "Intendenta de la segunda ciudad de la provincia y precandidata a gobernadora; el aparato del PJ roquense es propio."
+   },
+   "Martín Soria": {
+    "alineamiento": 8,
+    "peso": 55,
+    "nota": "Senador nacional y hermano; kirchnerismo duro, su perfil nacional suma y resta a la vez."
+   },
+   "Carlos Soria (h)": {
+    "alineamiento": 12,
+    "peso": 25,
+    "nota": "Mencionado para sucederla en Roca."
+   },
+   "Alberto Weretilneck": {
+    "alineamiento": 52,
+    "peso": 92,
+    "nota": "Gobernador; provincialismo pragmático que acuerda con cada gobierno nacional. El rival a vencer."
+   },
+   "Pedro Pesatti": {
+    "alineamiento": 50,
+    "peso": 60,
+    "nota": "Vicegobernador, posible sucesor dentro de JSRN."
+   },
+   "Aníbal Tortoriello": {
+    "alineamiento": 72,
+    "peso": 50,
+    "nota": "Exintendente de Cipolletti (CREO), aliado de LLA y precandidato a gobernador."
+   },
+   "Enzo Fullone": {
+    "alineamiento": 92,
+    "peso": 35,
+    "nota": "Armador de LLA en la provincia."
+   },
+   "Lorena Villaverde": {
+    "alineamiento": 95,
+    "peso": 45,
+    "nota": "Referente de LLA en Río Negro."
+   },
+   "Juan Martín": {
+    "alineamiento": 80,
+    "peso": 30,
+    "nota": "Presidente del PRO rionegrino y legislador."
+   },
+   "Andrés Barresi": {
+    "alineamiento": 50,
+    "peso": 15,
+    "nota": "Excandidato a intendente de Roca."
+   },
+   "Marcial Peralta": {
+    "alineamiento": 70,
+    "peso": 15,
+    "nota": "Radical cercano a LLA, mencionado como candidato en Roca."
+   },
+   "Javier Milei": {
+    "alineamiento": 100,
+    "peso": 100,
+    "nota": "Presidente de la Nación: marca el clima nacional."
+   }
+  }
+ },
+ "intenciones": {
+  "quiere": [
+   "queremos",
+   "quiero",
+   "hay que",
+   "necesitamos",
+   "necesita",
+   "necesitan",
+   "hace falta",
+   "falta de",
+   "que se vaya",
+   "que se vayan",
+   "se tiene que ir",
+   "que renuncie",
+   "fuera",
+   "pedimos",
+   "exigimos",
+   "reclamamos",
+   "que pongan",
+   "que arreglen",
+   "que paguen",
+   "aumento",
+   "trabajo genuino",
+   "que vuelva",
+   "que gobierne",
+   "que se presente",
+   "candidato ya"
+  ],
+  "espera": [
+   "ojalá",
+   "ojala",
+   "espero",
+   "esperamos",
+   "a ver si",
+   "tengo fe",
+   "fe en",
+   "confío",
+   "confio",
+   "confiamos",
+   "se viene",
+   "se vienen",
+   "en 2027",
+   "el año que viene",
+   "vamos a ganar",
+   "vamos a volver",
+   "volver a gobernar",
+   "recuperar santa cruz",
+   "recuperar la provincia",
+   "ilusión",
+   "ilusion",
+   "esperanza",
+   "sueño",
+   "próximo gobernador",
+   "proximo gobernador",
+   "futuro gobernador",
+   "gobernador 2027"
+  ],
+  "critica": [
+   "vergüenza",
+   "verguenza",
+   "desastre",
+   "fracaso",
+   "horrible",
+   "inútil",
+   "inutil",
+   "no sabe",
+   "no saben",
+   "mediocre",
+   "culpa",
+   "culpable",
+   "pésimo",
+   "pesimo",
+   "un asco",
+   "basta",
+   "lamentable",
+   "patético",
+   "patetico",
+   "ridículo",
+   "ridiculo",
+   "nefasto",
+   "incapaz",
+   "chanta",
+   "mentiroso",
+   "mentira",
+   "se robó",
+   "se robo",
+   "chorro",
+   "chorros",
+   "ladrón",
+   "ladron",
+   "corrupto",
+   "corruptos",
+   "corrupción",
+   "corrupcion",
+   "kukas",
+   "kuka",
+   "caradura",
+   "decepción",
+   "decepcion",
+   "hipócrita",
+   "hipocrita",
+   "traidor",
+   "oportunista",
+   "cínico",
+   "cinico",
+   "peor",
+   "fundieron",
+   "destruyeron",
+   "nunca más",
+   "nunca mas"
+  ],
+  "apoya": [
+   "gracias",
+   "excelente",
+   "bien ahí",
+   "bien ahi",
+   "acierto",
+   "felicitaciones",
+   "bravo",
+   "aplausos",
+   "el mejor",
+   "impecable",
+   "lo banco",
+   "bancamos",
+   "todos con",
+   "vamos pablo",
+   "vamos padre",
+   "fuerza padre",
+   "fuerza pablo",
+   "gran persona",
+   "gran tipo",
+   "un lujo",
+   "coherente",
+   "honesto",
+   "buen intendente",
+   "buena gestión",
+   "buena gestion",
+   "orgullo",
+   "genio",
+   "capo",
+   "querido",
+   "sí se puede",
+   "si se puede",
+   "mi voto",
+   "tiene mi voto",
+   "lo voto",
+   "la voto"
+  ]
+ },
+ "temas": {
+  "Inseguridad": [
+   "insegur",
+   "robo",
+   "robaron",
+   "roban",
+   "asalt",
+   "delinc",
+   "motochorr",
+   "entradera",
+   "tiroteo",
+   "balacera",
+   "baleado",
+   "arrebat",
+   "policía",
+   "policia",
+   "narco",
+   "droga",
+   "homicid"
+  ],
+  "Calles, ripio y polvo": [
+   "bache",
+   "pozo",
+   "asfalt",
+   "pavimen",
+   "ripio",
+   "calle de tierra",
+   "calles de tierra",
+   "polvo",
+   "regador",
+   "enripi",
+   "cordón cuneta",
+   "cordon cuneta",
+   "vereda"
+  ],
+  "Agua potable": [
+   "sin agua",
+   "falta de agua",
+   "falta agua",
+   "baja presión",
+   "baja presion",
+   "aguas rionegrinas",
+   "corte de agua",
+   "cortes de agua",
+   "agua potable",
+   "red de agua"
+  ],
+  "Cloacas y desagües": [
+   "cloaca",
+   "desagüe",
+   "desague",
+   "pluvial",
+   "inund",
+   "anegad",
+   "líquidos cloacales",
+   "liquidos cloacales",
+   "pozo ciego"
+  ],
+  "Luz y alumbrado": [
+   "corte de luz",
+   "cortes de luz",
+   "sin luz",
+   "edersa",
+   "alumbrado",
+   "luminaria",
+   "a oscuras"
+  ],
+  "Gas": [
+   "sin gas",
+   "red de gas",
+   "camuzzi",
+   "garrafa",
+   "pérdida de gas",
+   "perdida de gas"
+  ],
+  "Basura y microbasurales": [
+   "basura",
+   "residuo",
+   "recolecci",
+   "microbasural",
+   "basural",
+   "contenedo",
+   "escombro",
+   "limpieza"
+  ],
+  "Tránsito y transporte": [
+   "tránsito",
+   "transito",
+   "colectivo",
+   "pasaje",
+   "ruta 22",
+   "ruta 6",
+   "semáforo",
+   "semaforo",
+   "accidente",
+   "choque",
+   "lomo de burro",
+   "velocidad",
+   "picada",
+   "estacionam"
+  ],
+  "Tierras, tomas y vivienda": [
+   "toma de tierra",
+   "tomas de tierra",
+   "una toma",
+   "la toma",
+   "usurpa",
+   "lotes sociales",
+   "loteo",
+   "terrenos",
+   "vivienda",
+   "viviendas",
+   "alquiler",
+   "desalojo",
+   "asentamiento"
+  ],
+  "Canales y riego": [
+   "canal de riego",
+   "canales de riego",
+   "canal grande",
+   "canal principal",
+   "riego",
+   "acequia",
+   "desagüe agrícola",
+   "desague agricola",
+   "drenaje"
+  ],
+  "Salud": [
+   "hospital",
+   "lópez lima",
+   "lopez lima",
+   "salita",
+   "centro de salud",
+   "guardia",
+   "turno",
+   "médico",
+   "medico",
+   "ambulancia"
+  ],
+  "Educación": [
+   "escuela",
+   "colegio",
+   "jardín",
+   "jardin",
+   "docente",
+   "aula",
+   "vacante",
+   "comedor escolar"
+  ],
+  "Espacios verdes y arbolado": [
+   "plaza",
+   "árbol",
+   "arbol",
+   "árboles",
+   "arboles",
+   "álamo",
+   "alamo",
+   "poda",
+   "espacio verde",
+   "costanera",
+   "parque"
+  ],
+  "Situación social y empleo": [
+   "situación de calle",
+   "situacion de calle",
+   "comedor",
+   "olla popular",
+   "hambre",
+   "pobreza",
+   "desocup",
+   "despido",
+   "trabajo"
+  ],
+  "Tasas y municipio": [
+   "tasa",
+   "tasas",
+   "impuesto",
+   "aumento",
+   "boleta",
+   "municipales",
+   "paritaria",
+   "concejo deliberante"
+  ],
+  "Perros y convivencia": [
+   "perros sueltos",
+   "jauría",
+   "jauria",
+   "mordedura",
+   "ruido",
+   "fiesta clandestina",
+   "boliche",
+   "picadas"
+  ],
+  "Elecciones 2027 y candidaturas": [
+   "2027",
+   "elecciones",
+   "candidat",
+   "precandidat",
+   "reelección",
+   "reeleccion",
+   "gobernación",
+   "gobernacion",
+   "intendencia",
+   "lista",
+   "internas",
+   "encuesta"
+  ]
+ },
+ "narrativas": {
+  "Gestión y obra pública": [
+   "obra",
+   "obras",
+   "asfalt",
+   "pavimen",
+   "cloaca",
+   "inaugur",
+   "licitaci",
+   "plaza",
+   "luminaria",
+   "gestión municipal",
+   "gestion municipal"
+  ],
+  "Candidatura 2027": [
+   "gobernación",
+   "gobernacion",
+   "gobernadora",
+   "2027",
+   "candidatura",
+   "candidata",
+   "precandidat",
+   "vamos río negro",
+   "vamos rio negro"
+  ],
+  "Unidad e interna peronista": [
+   "peronismo",
+   "peronista",
+   "justicialista",
+   "pj",
+   "unidad",
+   "interna",
+   "fuerza patria",
+   "kirchner",
+   "cristina"
+  ],
+  "Confrontación con Milei": [
+   "milei",
+   "gobierno nacional",
+   "motosierra",
+   "ajuste",
+   "recorte",
+   "libertari",
+   "nación"
+  ],
+  "Relación con la Provincia": [
+   "weretilneck",
+   "gobierno provincial",
+   "provincia",
+   "gobernador",
+   "legislatura",
+   "pacto"
+  ],
+  "Dinastía y sucesión Soria": [
+   "dinastía",
+   "dinastia",
+   "clan",
+   "familia soria",
+   "hermano",
+   "sucesi",
+   "carlitos",
+   "gringo soria",
+   "apellido"
+  ],
+  "Seguridad": [
+   "insegur",
+   "robo",
+   "policía",
+   "policia",
+   "delito",
+   "homicid",
+   "crimen"
+  ],
+  "Economía regional": [
+   "fruticultura",
+   "frutícola",
+   "fruticola",
+   "fruta",
+   "chacra",
+   "productores",
+   "vaca muerta",
+   "petróleo",
+   "petroleo",
+   "empleo",
+   "comercio"
+  ],
+  "Servicios": [
+   "sin agua",
+   "aguas rionegrinas",
+   "corte de luz",
+   "cortes de luz",
+   "edersa",
+   "camuzzi",
+   "garrafa",
+   "red de gas",
+   "transporte publico",
+   "colectivo"
+  ],
+  "Salarios, tasas y municipales": [
+   "paritaria",
+   "salario",
+   "municipales",
+   "sindicato",
+   "aumento",
+   "tasa",
+   "tasas",
+   "impuesto"
+  ],
+  "Cultura, deporte y eventos": [
+   "fiesta",
+   "festival",
+   "cultura",
+   "deporte",
+   "vendimia",
+   "manzana",
+   "evento"
+  ],
+  "Denuncias y justicia": [
+   "denuncia",
+   "causa judicial",
+   "justicia",
+   "irregular",
+   "corrupci",
+   "fiscalia",
+   "fiscalía",
+   "imputad",
+   "allanamiento"
+  ]
+ },
+ "positivo": [
+  "gracias",
+  "excelente",
+  "bien hecho",
+  "muy bien",
+  "mejoró",
+  "mejoro",
+  "felicit",
+  "impecable",
+  "genial",
+  "bravo",
+  "buenísimo",
+  "buenisimo",
+  "por fin",
+  "aplaudo",
+  "orgullo",
+  "gran gestión",
+  "gran gestion",
+  "inaugur"
+ ],
+ "negativo": [
+  "chorro",
+  "corrupt",
+  "inútil",
+  "inutil",
+  "mentiroso",
+  "mentirosa",
+  "verso",
+  "vergüenza",
+  "verguenza",
+  "desastre",
+  "basura",
+  "ladr",
+  "nefasto",
+  "patético",
+  "patetico",
+  "fuera",
+  "vende humo",
+  "no hace nada",
+  "no hacen nada",
+  "abandon",
+  "peor",
+  "feudo",
+  "clan"
+ ],
+ "contexto": [
+  "general roca",
+  "roca",
+  "fiske menuco",
+  "roquense",
+  "roquenses",
+  "alto valle",
+  "soria",
+  "stefenelli",
+  "chacra monte",
+  "mosconi",
+  "paso córdoba",
+  "paso cordoba",
+  "alta barda",
+  "quinta 25",
+  "villa obrera"
+ ],
+ "excluir_frases": [],
+ "medios_locales": [],
+ "sitios_locales": [],
+ "rss": [
+  {
+   "name": "Diario Río Negro",
+   "url": "https://www.rionegro.com.ar/feed/",
+   "local": true
+  },
+  {
+   "name": "ADN Río Negro",
+   "url": "https://www.adnrionegro.com.ar/feed/",
+   "local": true
+  }
+ ],
+ "trends": {
+  "terminos": [
+   "María Emilia Soria",
+   "Alberto Weretilneck",
+   "Aníbal Tortoriello",
+   "Pedro Pesatti",
+   "Lorena Villaverde"
+  ],
+  "geos": {
+   "AR-R": "Río Negro",
+   "AR": "Argentina"
+  },
+  "geo_local": "AR-R"
+ },
+ "wiki_provincia": [
+  "General Roca (Río Negro)",
+  "General Roca (ciudad)"
+ ],
+ "stop_extra": [],
+ "textos_comentarios": "extracto",
+ "figuras": {
+  "María Emilia Soria": {
+   "alias": [
+    "maría emilia soria",
+    "maria emilia soria",
+    "emilia soria",
+    "intendenta soria",
+    "intendenta de roca",
+    "intendenta de general roca",
+    "maría emilia",
+    "maria emilia"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Intendenta de General Roca · precandidata a gobernadora 2027",
+   "wiki": [
+    "María Emilia Soria"
+   ],
+   "trends": "María Emilia Soria",
+   "foco": true
+  },
+  "Martín Soria": {
+   "alias": [
+    "martín soria",
+    "martin soria"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Senador nacional por Río Negro",
+   "wiki": [
+    "Martín Soria"
+   ],
+   "trends": "Martín Soria"
+  },
+  "Carlos Soria (h)": {
+   "alias": [
+    "carlitos soria",
+    "carlos soria (h)",
+    "carlos soria hijo"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Mencionado para suceder a su hermana en Roca",
+   "wiki": [
+    "Carlos Soria (hijo)",
+    "Carlos Soria (político)"
+   ],
+   "trends": "Carlos Soria (h)"
+  },
+  "Alberto Weretilneck": {
+   "alias": [
+    "weretilneck",
+    "weretilnek",
+    "weretilnec"
+   ],
+   "bando": "Juntos Somos Río Negro",
+   "cargo": "Gobernador de Río Negro",
+   "wiki": [
+    "Alberto Weretilneck"
+   ],
+   "trends": "Alberto Weretilneck"
+  },
+  "Pedro Pesatti": {
+   "alias": [
+    "pesatti"
+   ],
+   "bando": "Juntos Somos Río Negro",
+   "cargo": "Vicegobernador de Río Negro",
+   "wiki": [
+    "Pedro Pesatti"
+   ],
+   "trends": "Pedro Pesatti"
+  },
+  "Aníbal Tortoriello": {
+   "alias": [
+    "tortoriello"
+   ],
+   "bando": "CREO",
+   "cargo": "Precandidato a gobernador",
+   "wiki": [
+    "Aníbal Tortoriello"
+   ],
+   "trends": "Aníbal Tortoriello"
+  },
+  "Enzo Fullone": {
+   "alias": [
+    "fullone"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Armador de LLA en Río Negro",
+   "wiki": [
+    "Enzo Fullone"
+   ],
+   "trends": "Enzo Fullone"
+  },
+  "Lorena Villaverde": {
+   "alias": [
+    "lorena villaverde",
+    "villaverde"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Dirigente de LLA Río Negro",
+   "wiki": [
+    "Lorena Villaverde"
+   ],
+   "trends": "Lorena Villaverde"
+  },
+  "Juan Martín": {
+   "alias": [
+    "juan martín",
+    "juan martin"
+   ],
+   "bando": "PRO",
+   "cargo": "Presidente del PRO Río Negro, legislador",
+   "wiki": [
+    "Juan Martín"
+   ],
+   "trends": "Juan Martín"
+  },
+  "Andrés Barresi": {
+   "alias": [
+    "barresi"
+   ],
+   "bando": "Otros",
+   "cargo": "Excandidato a intendente de Roca (2019)",
+   "wiki": [
+    "Andrés Barresi"
+   ],
+   "trends": "Andrés Barresi"
+  },
+  "Marcial Peralta": {
+   "alias": [
+    "marcial peralta"
+   ],
+   "bando": "UCR",
+   "cargo": "Mencionado como candidato en Roca",
+   "wiki": [
+    "Marcial Peralta"
+   ],
+   "trends": "Marcial Peralta"
+  },
+  "Javier Milei": {
+   "alias": [
+    "milei"
+   ],
+   "bando": "Nacional",
+   "cargo": "Presidente de la Nación",
+   "wiki": [
+    "Javier Milei"
+   ],
+   "trends": "Javier Milei"
+  }
+ },
+ "titulo_elecciones": "Titulares sobre la gobernación 2027",
+ "pais": {
+  "hito": "2027"
+ }
+}

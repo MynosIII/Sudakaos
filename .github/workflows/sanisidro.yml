@@ -2,6 +2,10 @@ name: San Isidro reclamos
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'sanisidro/tablero/config.json'
+      - '.github/workflows/sanisidro.yml'
   schedule:
     - cron: '10 11 * * *'
 
@@ -15,12 +19,25 @@ concurrency:
 jobs:
   collect-and-analyze:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Install dependencies
+        run: python -m pip install pandas
+      # Tono, emoción y agresividad con pysentimiento (gratis, CPU). Si falla, el análisis usa diccionarios.
+      - name: Install NLP models
+        continue-on-error: true
+        run: |
+          python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install pysentimiento
+      - name: Cache NLP models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-pysentimiento-v1
       # Los textos recolectados no se suben al repositorio: viven en la caché del workflow.
       - name: Restore store
         uses: actions/cache/restore@v4
@@ -32,19 +49,26 @@ jobs:
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: timeout 900 python sanisidro/collect.py || echo "recolección cortada por tiempo"
+      - name: Analyze
+        run: python sanisidro/analyze.py
+      # Formato único: el mismo motor que los tableros de dirigentes, sobre el almacén de este módulo
+      - name: Analyze (formato único)
+        env:
+          RADAR_NLP_SECONDS: '900'
+        run: |
+          timeout 300 python dirigentes/collect.py sanisidro/tablero --solo extras || echo "wiki/trends cortado"
+          python dirigentes/analyze.py sanisidro/tablero
       - name: Save store
         if: always()
         uses: actions/cache/save@v4
         with:
           path: sanisidro/.store
           key: sanisidro-store-${{ github.run_id }}
-      - name: Analyze
-        run: python sanisidro/analyze.py
       - name: Commit aggregates
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add sanisidro/data/sanisidro.json
+          git add sanisidro/data/sanisidro.json sanisidro/tablero/data
           if ! git diff --cached --quiet; then
             git commit -m 'San Isidro: actualizar agregados de reclamos'
             git pull --rebase origin "${GITHUB_REF_NAME}"
