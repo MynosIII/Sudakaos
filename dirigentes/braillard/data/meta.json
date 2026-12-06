@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -75,14 +75,14 @@
    "foco": false,
    "ads": {
     "n": 137,
-    "activos": 8,
+    "activos": 2,
     "gasto": [
-     4764300,
-     5722963
+     4789300,
+     5757963
     ],
     "impresiones": [
-     4492700,
-     5519963
+     4497700,
+     5532963
     ],
     "moneda": "ARS",
     "regiones": {
@@ -91,7 +91,7 @@
     },
     "edades": {
      "25-34": 31.8,
-     "18-24": 23.9,
+     "18-24": 24.0,
      "35-44": 18.3,
      "45-54": 12.5,
      "55-64": 8.1,
@@ -130,18 +130,25 @@
    }
   },
   {
+   "name": "Gustavo Valdés",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
    "name": "Claudio Polich",
    "foco": false,
    "ads": {
     "n": 33,
     "activos": 2,
     "gasto": [
-     332500,
-     444467
+     340000,
+     452967
     ],
     "impresiones": [
-     694000,
-     814967
+     702000,
+     826967
     ],
     "moneda": "ARS",
     "regiones": {
@@ -151,13 +158,13 @@
      "Santa Fe": 0.0,
      "Córdoba": 0.0,
      "Formosa": 0.0,
-     "Entre Rios": 0.0,
+     "Misiones": 0.0,
      "Tucuman": 0.0
     },
     "edades": {
-     "18-24": 33.6,
+     "18-24": 33.7,
      "25-34": 32.9,
-     "35-44": 14.5,
+     "35-44": 14.4,
      "45-54": 9.1,
      "55-64": 6.1,
      "65+": 3.8,
@@ -204,13 +211,6 @@
   },
   {
    "name": "Lisandro Almirón",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
-   "name": "Gustavo Valdés",
    "foco": false,
    "ads": {
     "n": 0

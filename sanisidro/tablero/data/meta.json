@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -11,12 +11,12 @@
     "n": 62,
     "activos": 3,
     "gasto": [
-     4350400,
-     5065438
+     4410400,
+     5130438
     ],
     "impresiones": [
-     4515100,
-     5325938
+     4550100,
+     5365938
     ],
     "moneda": "ARS",
     "regiones": {
@@ -24,11 +24,11 @@
      "Ciudad Autónoma de Buenos Aires": 0.0
     },
     "edades": {
-     "25-34": 24.2,
+     "25-34": 24.1,
      "45-54": 18.6,
-     "35-44": 18.1,
-     "55-64": 13.6,
-     "65+": 12.8,
+     "35-44": 18.2,
+     "55-64": 13.7,
+     "65+": 12.9,
      "18-24": 12.6,
      "Unknown": 0.0
     },
@@ -108,27 +108,6 @@
       "u": "https://www.facebook.com/ads/library/?id=1737398145057397"
      }
     ]
-   }
-  },
-  {
-   "name": "Axel Kicillof",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
-   "name": "Diego Santilli",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
-   "name": "Sergio Massa",
-   "foco": false,
-   "ads": {
-    "n": 0
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -11,12 +11,12 @@
     "n": 36,
     "activos": 8,
     "gasto": [
-     861000,
-     1029964
+     869000,
+     1041964
     ],
     "impresiones": [
-     1445000,
-     1715964
+     1456000,
+     1734964
     ],
     "moneda": "ARS",
     "regiones": {
@@ -33,9 +33,9 @@
      "25-34": 33.2,
      "35-44": 20.7,
      "18-24": 15.4,
-     "45-54": 14.1,
+     "45-54": 14.2,
      "55-64": 8.9,
-     "65+": 7.6,
+     "65+": 7.7,
      "Unknown": 0.0
     },
     "genero": {
@@ -70,6 +70,78 @@
    }
   },
   {
+   "name": "Gabriel Katopodis",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Leonardo Grosso",
+   "foco": false,
+   "ads": {
+    "n": 15,
+    "activos": 1,
+    "gasto": [
+     1011900,
+     1199085
+    ],
+    "impresiones": [
+     517200,
+     621985
+    ],
+    "moneda": "ARS",
+    "regiones": {
+     "Buenos Aires": 100.0,
+     "Ciudad Autónoma de Buenos Aires": 0.0,
+     "Chaco": 0.0,
+     "Santa Fe": 0.0,
+     "Jujuy": 0.0,
+     "Tucuman": 0.0,
+     "La Rioja": 0.0,
+     "Mendoza": 0.0
+    },
+    "edades": {
+     "65+": 22.1,
+     "45-54": 17.6,
+     "35-44": 17.2,
+     "55-64": 17.1,
+     "25-34": 17.0,
+     "18-24": 9.0,
+     "Unknown": 0.0
+    },
+    "genero": {
+     "male": 59.3,
+     "female": 40.3,
+     "unknown": 0.4
+    },
+    "plataformas": {
+     "facebook": 8,
+     "instagram": 7
+    },
+    "paginas": {
+     "Leonardo Grosso": 15
+    },
+    "avisos": [
+     {
+      "t": "Hoy es el día de la industria y no hay nada que festejar. Desde que llego Milei cerraron más de 30mil empresas, perdimos más de 400mil puest",
+      "d": "2026-09-09",
+      "u": "https://www.facebook.com/ads/library/?id=2833168397058647"
+     },
+     {
+      "t": "Hoy es el día de la industria y no hay nada que festejar. Desde que llego Milei cerraron más de 30mil empresas, perdimos más de 400mil puest",
+      "d": "2026-09-09",
+      "u": "https://www.facebook.com/ads/library/?id=2361005387768088"
+     },
+     {
+      "t": "Así vivimos el lanzamiento de Futuro San Martín. Escuchamos a trabajadores de fábrica, empresarios, docentes, estudiantes, jubilados y hasta",
+      "d": "2026-11-24",
+      "u": "https://www.facebook.com/ads/library/?id=2662720927514255"
+     }
+    ]
+   }
+  },
+  {
    "name": "Mauricio D'Alessandro",
    "foco": false,
    "ads": {
@@ -87,8 +159,8 @@
      1481988
     ],
     "impresiones": [
-     2796200,
-     3079089
+     2846200,
+     3129089
     ],
     "moneda": "ARS",
     "regiones": {
@@ -124,95 +196,16 @@
       "u": "https://www.facebook.com/ads/library/?id=918098491370886"
      },
      {
-      "t": "Los pozos de San Martín ya tienen nombre. Se llaman KATOPOZOS. Desde hoy salimos a señalarlos, uno por uno, para que nadie pueda seguir mira",
-      "d": "2026-10-07",
-      "u": "https://www.facebook.com/ads/library/?id=1411579257615031"
-     },
-     {
       "t": "KATOPOZO 800: UN VECINO NOS ESCRIBIÓ Y FUIMOS Hace años que reclama por el pozo de la puerta de su casa. Tiene los números de reclamo en la ",
       "d": "2026-11-16",
       "u": "https://www.facebook.com/ads/library/?id=1790802138883681"
-     }
-    ]
-   }
-  },
-  {
-   "name": "Gabriel Katopodis",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
-   "name": "Leonardo Grosso",
-   "foco": false,
-   "ads": {
-    "n": 15,
-    "activos": 1,
-    "gasto": [
-     996900,
-     1184085
-    ],
-    "impresiones": [
-     507200,
-     611985
-    ],
-    "moneda": "ARS",
-    "regiones": {
-     "Buenos Aires": 100.0,
-     "Ciudad Autónoma de Buenos Aires": 0.0,
-     "Chaco": 0.0,
-     "Santa Fe": 0.0,
-     "Jujuy": 0.0,
-     "Tucuman": 0.0,
-     "La Rioja": 0.0,
-     "Mendoza": 0.0
-    },
-    "edades": {
-     "65+": 22.4,
-     "45-54": 17.6,
-     "55-64": 17.2,
-     "35-44": 17.2,
-     "25-34": 16.8,
-     "18-24": 8.8,
-     "Unknown": 0.0
-    },
-    "genero": {
-     "male": 59.3,
-     "female": 40.3,
-     "unknown": 0.4
-    },
-    "plataformas": {
-     "facebook": 8,
-     "instagram": 7
-    },
-    "paginas": {
-     "Leonardo Grosso": 15
-    },
-    "avisos": [
-     {
-      "t": "Hoy es el día de la industria y no hay nada que festejar. Desde que llego Milei cerraron más de 30mil empresas, perdimos más de 400mil puest",
-      "d": "2026-09-09",
-      "u": "https://www.facebook.com/ads/library/?id=2833168397058647"
      },
      {
-      "t": "Hoy es el día de la industria y no hay nada que festejar. Desde que llego Milei cerraron más de 30mil empresas, perdimos más de 400mil puest",
-      "d": "2026-09-09",
-      "u": "https://www.facebook.com/ads/library/?id=2361005387768088"
-     },
-     {
-      "t": "Así vivimos el lanzamiento de Futuro San Martín. Escuchamos a trabajadores de fábrica, empresarios, docentes, estudiantes, jubilados y hasta",
-      "d": "2026-11-24",
-      "u": "https://www.facebook.com/ads/library/?id=2662720927514255"
+      "t": "Los pozos de San Martín ya tienen nombre. Se llaman KATOPOZOS. Desde hoy salimos a señalarlos, uno por uno, para que nadie pueda seguir mira",
+      "d": "2026-10-07",
+      "u": "https://www.facebook.com/ads/library/?id=1411579257615031"
      }
     ]
-   }
-  },
-  {
-   "name": "Axel Kicillof",
-   "foco": false,
-   "ads": {
-    "n": 0
    }
   }
  ]

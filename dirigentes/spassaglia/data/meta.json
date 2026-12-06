@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -11,36 +11,36 @@
     "n": 39,
     "activos": 18,
     "gasto": [
-     5673300,
-     6529462
+     5908400,
+     6813562
     ],
     "impresiones": [
-     7391100,
-     8297063
+     7732100,
+     8638063
     ],
     "moneda": "ARS",
     "regiones": {
-     "Buenos Aires": 39.2,
-     "Ciudad Autónoma de Buenos Aires": 22.0,
+     "Buenos Aires": 39.0,
+     "Ciudad Autónoma de Buenos Aires": 22.1,
      "Santa Fe": 8.3,
      "Córdoba": 7.6,
-     "Mendoza": 6.1,
+     "Mendoza": 6.0,
      "Entre Rios": 2.0,
      "Misiones": 1.9,
      "Chaco": 1.7
     },
     "edades": {
-     "18-24": 31.9,
+     "18-24": 31.7,
      "25-34": 22.1,
-     "65+": 12.9,
+     "65+": 12.8,
+     "35-44": 11.3,
      "55-64": 11.3,
-     "35-44": 11.2,
-     "45-54": 10.7,
+     "45-54": 10.8,
      "Unknown": 0.0
     },
     "genero": {
-     "male": 59.9,
-     "female": 39.8,
+     "male": 60.0,
+     "female": 39.7,
      "unknown": 0.3
     },
     "plataformas": {
@@ -76,48 +76,48 @@
    "name": "Javier Milei",
    "foco": false,
    "ads": {
-    "n": 15,
+    "n": 13,
     "activos": 0,
     "gasto": [
-     127000,
-     165485
+     113000,
+     149487
     ],
     "impresiones": [
-     77000,
-     99985
+     70000,
+     90987
     ],
     "moneda": "ARS",
     "regiones": {
-     "Misiones": 59.1,
-     "Río Negro": 15.3,
-     "Buenos Aires": 5.4,
-     "Santa Fe": 2.4,
-     "Chaco": 2.2,
-     "Córdoba": 1.7,
-     "Tucuman": 1.6,
-     "Entre Rios": 1.6
+     "Misiones": 55.0,
+     "Río Negro": 16.9,
+     "Buenos Aires": 6.0,
+     "Santa Fe": 2.7,
+     "Chaco": 2.4,
+     "Córdoba": 1.9,
+     "Tucuman": 1.8,
+     "Entre Rios": 1.7
     },
     "edades": {
-     "65+": 21.2,
-     "18-24": 18.4,
-     "55-64": 17.7,
-     "25-34": 16.5,
+     "18-24": 19.7,
+     "65+": 19.3,
+     "25-34": 17.4,
+     "55-64": 17.2,
      "45-54": 13.9,
-     "35-44": 12.3,
+     "35-44": 12.5,
      "Unknown": 0.0
     },
     "genero": {
-     "male": 58.1,
-     "female": 41.6,
+     "male": 59.1,
+     "female": 40.6,
      "unknown": 0.3
     },
     "plataformas": {
-     "facebook": 12,
-     "instagram": 11,
-     "threads": 7
+     "facebook": 10,
+     "instagram": 9,
+     "threads": 6
     },
     "paginas": {
-     "Yo estoy con Milei": 14,
+     "Yo estoy con Milei": 12,
      "Yo banco a Milei": 1
     },
     "avisos": [
@@ -148,13 +148,6 @@
   },
   {
    "name": "Diego Santilli",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
-   "name": "Mauricio Macri",
    "foco": false,
    "ads": {
     "n": 0

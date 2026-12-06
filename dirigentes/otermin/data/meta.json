@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -11,16 +11,16 @@
     "n": 27,
     "activos": 14,
     "gasto": [
-     3526000,
-     4100973
+     3621000,
+     4227973
     ],
     "impresiones": [
-     7290000,
-     8124975
+     7535000,
+     8369975
     ],
     "moneda": "ARS",
     "regiones": {
-     "Buenos Aires": 97.7,
+     "Buenos Aires": 97.8,
      "Ciudad Autónoma de Buenos Aires": 1.6,
      "Río Negro": 0.4,
      "Santa Fe": 0.1,
@@ -31,11 +31,11 @@
     },
     "edades": {
      "25-34": 32.5,
-     "18-24": 31.3,
-     "35-44": 15.1,
-     "45-54": 9.7,
-     "55-64": 6.4,
-     "65+": 5.1,
+     "18-24": 31.5,
+     "35-44": 15.0,
+     "45-54": 9.6,
+     "55-64": 6.3,
+     "65+": 5.0,
      "Unknown": 0.0
     },
     "genero": {
@@ -71,13 +71,6 @@
    }
   },
   {
-   "name": "Diego Santilli",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
    "name": "Jorge Ferraresi",
    "foco": false,
    "ads": {
@@ -86,6 +79,13 @@
   },
   {
    "name": "Máximo Kirchner",
+   "foco": false,
+   "ads": {
+    "n": 0
+   }
+  },
+  {
+   "name": "Diego Santilli",
    "foco": false,
    "ads": {
     "n": 0

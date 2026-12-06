@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T17:41-03:00",
+ "updated_at": "2026-12-06T17:42-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -56,19 +56,19 @@
    "name": "Alberto Weretilneck",
    "foco": false,
    "ads": {
-    "n": 361,
-    "activos": 5,
+    "n": 367,
+    "activos": 16,
     "gasto": [
-     57979600,
-     68440341
+     57446600,
+     67854335
     ],
     "impresiones": [
-     37656200,
-     44431640
+     37331200,
+     44052634
     ],
     "moneda": "ARS",
     "regiones": {
-     "Río Negro": 81.1,
+     "Río Negro": 81.0,
      "Neuquén": 11.4,
      "Buenos Aires": 3.1,
      "Santa Fe": 0.5,
@@ -78,27 +78,27 @@
      "Entre Rios": 0.3
     },
     "edades": {
-     "25-34": 22.1,
-     "65+": 17.4,
+     "25-34": 22.0,
+     "65+": 17.5,
      "35-44": 16.8,
      "45-54": 15.4,
      "55-64": 14.6,
-     "18-24": 13.7,
+     "18-24": 13.6,
      "Unknown": 0.0
     },
     "genero": {
-     "male": 55.9,
-     "female": 43.6,
+     "male": 55.8,
+     "female": 43.8,
      "unknown": 0.4
     },
     "plataformas": {
-     "instagram": 341,
-     "facebook": 274,
+     "instagram": 347,
+     "facebook": 284,
      "threads": 8,
      "audience_network": 1
     },
     "paginas": {
-     "Alberto Weretilneck": 361
+     "Alberto Weretilneck": 367
     },
     "avisos": [
      {
@@ -120,64 +120,51 @@
    }
   },
   {
-   "name": "Aníbal Tortoriello",
-   "foco": false,
-   "ads": {
-    "n": 0
-   }
-  },
-  {
    "name": "Pedro Pesatti",
    "foco": false,
    "ads": {
-    "n": 3,
+    "n": 2,
     "activos": 0,
     "gasto": [
-     79500,
-     90997
+     9500,
+     10998
     ],
     "impresiones": [
-     37000,
-     43997
+     2000,
+     3998
     ],
     "moneda": "ARS",
     "regiones": {
-     "Río Negro": 96.7,
-     "Buenos Aires": 1.4,
-     "Santa Fe": 0.3,
-     "Córdoba": 0.3,
-     "Ciudad Autónoma de Buenos Aires": 0.3,
-     "Mendoza": 0.1,
-     "Entre Rios": 0.1,
-     "Corrientes": 0.1
+     "Río Negro": 55.4,
+     "Buenos Aires": 19.3,
+     "Santa Fe": 3.9,
+     "Córdoba": 3.8,
+     "Ciudad Autónoma de Buenos Aires": 3.6,
+     "Mendoza": 1.4,
+     "Entre Rios": 1.4,
+     "Corrientes": 1.3
     },
     "edades": {
-     "25-34": 29.4,
-     "18-24": 28.4,
-     "35-44": 14.7,
-     "65+": 10.0,
-     "45-54": 9.8,
-     "55-64": 7.8,
-     "Unknown": 0.0
+     "25-34": 31.1,
+     "35-44": 20.4,
+     "18-24": 19.8,
+     "45-54": 13.1,
+     "55-64": 7.9,
+     "65+": 7.7
     },
     "genero": {
-     "male": 51.2,
-     "female": 48.7,
-     "unknown": 0.1
+     "male": 60.4,
+     "female": 39.3,
+     "unknown": 0.4
     },
     "plataformas": {
-     "facebook": 3,
-     "instagram": 3
+     "facebook": 2,
+     "instagram": 2
     },
     "paginas": {
-     "Pedro Pesatti": 3
+     "Pedro Pesatti": 2
     },
     "avisos": [
-     {
-      "t": "This ad ran without a required disclaimer.",
-      "d": "2026-09-04",
-      "u": "https://www.facebook.com/ads/library/?id=1753139065736740"
-     },
      {
       "t": "This ad ran without a required disclaimer.",
       "d": "2026-10-03",
@@ -189,6 +176,13 @@
       "u": "https://www.facebook.com/ads/library/?id=1151571117406800"
      }
     ]
+   }
+  },
+  {
+   "name": "Aníbal Tortoriello",
+   "foco": false,
+   "ads": {
+    "n": 0
    }
   },
   {
@@ -263,31 +257,31 @@
    "name": "Juan Martín",
    "foco": false,
    "ads": {
-    "n": 58,
+    "n": 57,
     "activos": 0,
     "gasto": [
-     855700,
-     1028942
+     854200,
+     1026943
     ],
     "impresiones": [
-     511600,
-     648942
+     510600,
+     646943
     ],
     "moneda": "ARS",
     "regiones": {
-     "Río Negro": 35.3,
-     "San Juan": 32.3,
-     "Buenos Aires": 13.9,
+     "Río Negro": 35.4,
+     "San Juan": 32.4,
+     "Buenos Aires": 13.8,
      "Santa Fe": 9.8,
      "La Pampa": 4.0,
-     "Ciudad Autónoma de Buenos Aires": 0.8,
      "Córdoba": 0.8,
+     "Ciudad Autónoma de Buenos Aires": 0.8,
      "Mendoza": 0.4
     },
     "edades": {
      "25-34": 22.3,
      "35-44": 17.9,
-     "65+": 16.5,
+     "65+": 16.4,
      "45-54": 16.4,
      "55-64": 13.8,
      "18-24": 13.1,
@@ -295,16 +289,16 @@
     },
     "genero": {
      "male": 49.9,
-     "female": 49.7,
+     "female": 49.8,
      "unknown": 0.4
     },
     "plataformas": {
-     "facebook": 47,
-     "instagram": 44
+     "facebook": 46,
+     "instagram": 43
     },
     "paginas": {
      "Fabian Martin": 25,
-     "El Ojo De San Martín": 13,
+     "El Ojo De San Martín": 12,
      "Juan Martín": 7,
      "Municipalidad de San Martín": 6
     },
@@ -325,13 +319,6 @@
       "u": "https://www.facebook.com/ads/library/?id=1130336042743151"
      }
     ]
-   }
-  },
-  {
-   "name": "Martín Soria",
-   "foco": false,
-   "ads": {
-    "n": 0
    }
   }
  ]
