@@ -10,3 +10,11 @@ cp brujula/datos/ejes.json brujula/datos/preguntas.json brujula/datos/figuras.js
 V=$(git rev-parse --short HEAD 2>/dev/null || date +%s)
 sed -e "s#<script src=\"config.js\"></script>#<script src=\"https://mynosiii.github.io/Sudakaos/quiz/config.js\"></script>\n<script>window.BRUJULA = window.BRUJULA || { endpoint: '' }; window.BRUJULA.datos = 'datos/';</script>#" \
     -e "s#\(quiz\.js\|quiz\.css\|i18n\.js\)\"#\1?v=$V\"#g" brujula/quiz/index.html > out/index.html
+# Directorio de intendentes en /intendentes/: los datos se leen de GitHub Pages (se actualizan cada 4 horas
+# sin tener que volver a desplegar en Vercel); el quiz está en la raíz.
+mkdir -p out/intendentes
+cp brujula/intendentes/int.js brujula/intendentes/int.css out/intendentes/
+sed -e "s#<script src=\"../quiz/config.js\"></script>#<script src=\"https://mynosiii.github.io/Sudakaos/quiz/config.js\"></script>#" \
+    -e "s#window.INT = { datos: '../quiz/datos/' };#window.INT = { datos: '../datos/', data: 'https://mynosiii.github.io/Sudakaos/intendentes/data/', quiz: '../' };#" \
+    -e "s#href=\"../quiz/\"#href=\"../\"#g" \
+    -e "s#\(int\.js\|int\.css\)\"#\1?v=$V\"#g" brujula/intendentes/index.html > out/intendentes/index.html

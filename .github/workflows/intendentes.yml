@@ -1,0 +1,68 @@
+name: Intendentes directorio
+
+# Directorio público de intendentes (brujula/intendentes/): autoridades desde municipiosargentinos.net (solo hechos
+# públicos), noticias de Google News por tandas y ranking de opiniones (planilla privada vía Apps Script, solo agregados).
+on:
+  workflow_dispatch:
+    inputs:
+      lote:
+        description: 'Intendentes a consultar en Google News en esta corrida'
+        default: '350'
+  # cada 4 horas; las autoridades se vuelven a bajar una vez por día (corrida de las 06:20 UTC) o si faltan
+  schedule:
+    - cron: '20 */4 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'brujula/intendentes/*.mjs'
+      - '.github/workflows/intendentes.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: intendentes
+  cancel-in-progress: false
+
+jobs:
+  intendentes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      QUIZ_ENDPOINT: ${{ secrets.QUIZ_ENDPOINT }}
+      QUIZ_TOKEN: ${{ secrets.QUIZ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update to latest
+        run: git fetch --depth=50 origin "${GITHUB_REF_NAME}" && git merge --ff-only FETCH_HEAD || true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Autoridades
+        run: |
+          H=$(date -u +%H)
+          if [ ! -f brujula/intendentes/data/intendentes.json ] || [ "$H" = "06" ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            node brujula/intendentes/datos.mjs
+          else
+            echo "Autoridades: se actualizan una vez por día"
+          fi
+      - name: Ranking de opiniones
+        run: node brujula/intendentes/opiniones.mjs
+      - name: Noticias (Google News)
+        run: |
+          if [ -f brujula/intendentes/data/intendentes.json ]; then
+            timeout 1800 node brujula/intendentes/noticias.mjs "${{ inputs.lote || '350' }}" || echo "noticias cortadas por tiempo"
+          fi
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add brujula/intendentes/data
+          if ! git diff --cached --quiet; then
+            git commit -m 'Intendentes: actualizar directorio, opiniones y noticias'
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+              sleep $((i * 5))
+            done
+            exit 1
+          fi

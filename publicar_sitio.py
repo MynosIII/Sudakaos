@@ -191,6 +191,11 @@ if ep and not re.fullmatch(r"https://script\.google\.com/macros/s/[A-Za-z0-9_-]+
     sys.exit("publicar: QUIZ_ENDPOINT no parece una URL de Apps Script (/exec)")
 (q / "config.js").write_text("window.BRUJULA = { datos: 'datos/', endpoint: %s };\n" % repr(ep), encoding="utf8")
 editar(q / "index.html", ('quiz.js"', f'quiz.js?v={SHA}"'), ('quiz.css"', f'quiz.css?v={SHA}"'), ('config.js"', f'config.js?v={SHA}"'), ('i18n.js"', f'i18n.js?v={SHA}"'))
+# Directorio de intendentes (público, /intendentes/): usa config.js y datos/ del quiz
+it = SITE / "intendentes"
+for f in ("index.html", "int.js", "int.css", "data"):
+    cp(f"brujula/intendentes/{f}", it / f)
+editar(it / "index.html", ('int.js"', f'int.js?v={SHA}"'), ('int.css"', f'int.css?v={SHA}"'), ('config.js"', f'config.js?v={SHA}"'))
 
 # Demo pública de Trump (free trial): ruta abierta web/demo/trump/, fuera del índice secreto
 subprocess.run([sys.executable, str(REPO / "trump" / "build_demo.py"), str(SITE / "web" / "demo" / "trump")], check=True,
