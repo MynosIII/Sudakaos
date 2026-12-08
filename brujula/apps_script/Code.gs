@@ -18,6 +18,9 @@ const COLS = ['recibido', 'schema', 'version', 'ids', 'ans', 'scores', 'top', 'd
   'edad', 'genero', 'pais_res', 'prov', 'pais_nac', 'red', 'mobile', 'lang', 'cert', 'autodef'];
 const EDADES = ['16-17', '18-24', '25-34', '35-44', '45-54', '55-64', '65+'];
 const MAX_BYTES = 6000;
+// Opiniones sobre intendentes (directorio /intendentes/): una fila por opinión, sin datos personales.
+const HOJA_INT = 'intendentes';
+const COLS_INT = ['recibido', 'gl', 'voto', 'motivos', 'cid_hash'];
 
 function hoja_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -26,6 +29,26 @@ function hoja_() {
   // planillas creadas con una versión anterior: completar los encabezados que falten
   if (sh.getLastColumn() < COLS.length) sh.getRange(1, 1, 1, COLS.length).setValues([COLS]);
   return sh;
+}
+
+function hojaInt_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(HOJA_INT);
+  if (!sh) { sh = ss.insertSheet(HOJA_INT); sh.appendRow(COLS_INT); sh.setFrozenRows(1) }
+  return sh;
+}
+
+/** Opinión Bueno / Regular / Malo sobre un intendente. Una por dispositivo y municipio (se depura al agregar). */
+function opinionIntendente_(p) {
+  if (!/^[a-z0-9-]{2,80}$/.test(p.gl || '')) return out_({ ok: false, error: 'municipio' });
+  if (['bueno', 'regular', 'malo'].indexOf(p.voto) < 0) return out_({ ok: false, error: 'voto' });
+  if (!/^[a-z,]{0,120}$/.test(p.motivos || '')) return out_({ ok: false, error: 'motivos' });
+  const lock = LockService.getScriptLock();
+  lock.waitLock(10000);
+  try {
+    hojaInt_().appendRow([new Date().toISOString().slice(0, 13) + ':00Z', p.gl, p.voto, p.motivos || '', p.cid ? sha_(corto_(p.cid, 80)) : '']);
+  } finally { lock.releaseLock() }
+  return out_({ ok: true });
 }
 
 function corto_(s, n) { return String(s == null ? '' : s).slice(0, n) }
@@ -40,6 +63,7 @@ function doPost(e) {
     const raw = e && e.postData && e.postData.contents || '';
     if (raw.length > MAX_BYTES) return out_({ ok: false, error: 'grande' });
     const p = JSON.parse(raw);
+    if (p.tipo === 'intendente') return opinionIntendente_(p);
     const d = p.demo || {};
     // Validación mínima: consentimiento, formato de respuestas y edad permitida (16+)
     if (p.consent !== true) return out_({ ok: false, error: 'consentimiento' });
@@ -66,11 +90,11 @@ function doPost(e) {
   }
 }
 
-/** Lectura para GitHub Actions: GET ?token=...  → JSON con todas las filas. Sin token correcto, nada. */
+/** Lectura para GitHub Actions: GET ?token=... (&hoja=intendentes) → JSON con todas las filas. Sin token correcto, nada. */
 function doGet(e) {
   const tok = PropertiesService.getScriptProperties().getProperty('TOKEN');
   if (!tok || !e || !e.parameter || e.parameter.token !== tok) return out_({ ok: false });
-  const v = hoja_().getDataRange().getValues();
+  const v = (e.parameter.hoja === HOJA_INT ? hojaInt_() : hoja_()).getDataRange().getValues();
   const head = v.shift();
   return out_({ ok: true, cols: head, rows: v });
 }

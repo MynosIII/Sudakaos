@@ -18,6 +18,14 @@ Tres piezas:
 3. **Tablero** (`index.html` + `panel.js`): Panorama, Encuesta, Conversación, Cruce, Resumen accionable (PDF) y Fuentes y método.
    Se publica en ruta secreta (`/brujula/t<hash>/`). Con `?demo=1` muestra datos simulados, marcados como tales.
 
+4. **Intendentes** (`intendentes/`, público en `/intendentes/`): directorio de los 2.280 gobiernos locales con buscador,
+   filtros por provincia y espacio, ranking por opinión de los vecinos (Bueno 100 / Regular 50 / Malo 0, mínimo 5 opiniones),
+   ficha con datos del cargo, mapa político (codificación de la Brújula si el dirigente está en `figuras.json`; si no,
+   promedio de su espacio; sin espacio reconocible no se ubica) y noticias de Google News. Workflow *Intendentes directorio*
+   cada 4 horas: `datos.mjs` (autoridades de municipiosargentinos.net, solo hechos públicos, una vez por día),
+   `opiniones.mjs` (hoja `intendentes` de la misma planilla, solo agregados) y `noticias.mjs` (350 intendentes por corrida).
+   Las opiniones se habilitan cuando la planilla tiene la hoja nueva: hay que volver a pegar `apps_script/Code.gs`.
+
 ## Datos y privacidad
 
 - Las opiniones políticas son **datos sensibles** (Ley 25.326, art. 7): el quiz es anónimo, no pide nada identificatorio,
