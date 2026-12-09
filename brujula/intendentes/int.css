@@ -74,7 +74,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 @media (max-width:760px){.fi .cols{grid-template-columns:1fr}.fi{padding:16px}}
 .dl{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;margin:0}
 .dl dt{font:600 11.5px var(--mono);letter-spacing:1.3px;text-transform:uppercase;color:var(--dim)}.dl dd{margin:0}.dl dd small{display:block;color:var(--dim);font-size:13px}
-.box{background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:14px}
+.box{align-self:start;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:14px}
 .box h3{margin:0 0 8px;font-size:17px}
 .sec{margin-top:22px}.sec>h3{margin:0 0 8px;font-size:19px}
 .votar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
@@ -102,3 +102,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 @media (max-width:560px){.tabs{width:100%}.tabs button{flex:1;padding:7px 6px;font-size:13.5px}.sels{width:100%}.sels select{flex:1;max-width:none}
   .logo small{display:none}.grid{grid-template-columns:1fr 1fr;gap:10px}.card{padding:12px 8px}.av{--t:72px}.card h3{font-size:15.5px}.sc b{font-size:24px}
   .card .chips{display:none}.card .bot{flex-direction:column;width:100%}.dl{grid-template-columns:1fr}}
+.causas{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.causas li{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
+.causas b{display:block;margin-top:4px}.causas small{display:block;color:var(--dim);font-size:13px}
+.est{font:600 11.5px var(--mono);letter-spacing:1px;text-transform:uppercase}.est::before{content:"●";margin-right:5px}

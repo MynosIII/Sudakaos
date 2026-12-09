@@ -146,12 +146,14 @@
         <div>
           <dl class="dl">
             <div><dt>Cargo</dt><dd>${esc(cargo)}${o.situacion && o.situacion !== 'titular' ? ` <small>${esc(o.situacion)}</small>` : ''}</dd></div>
-            <div><dt>Espacio político</dt><dd>${esc(o.espacio || 'Sin dato')}</dd></div>
+            ${o.partido ? `<div><dt>Partido</dt><dd>${esc(o.partido)}</dd></div>` : ''}
+            <div><dt>${o.partido ? 'Frente o espacio' : 'Espacio político'}</dt><dd>${esc(o.espacio && o.espacio !== o.partido ? o.espacio : (o.partido ? '—' : 'Sin dato'))}</dd></div>
             <div><dt>En el cargo desde</dt><dd>${esc(fecha(o.desde) || 'Sin dato')}</dd></div>
             <div><dt>Gobierno local</dt><dd>${esc(o.municipio)}, ${esc(o.provNom)}<small>${esc(TIPO[o.tipo] || o.tipo || '')}</small></dd></div>
             ${o.poblacion ? `<div><dt>Población</dt><dd>${miles(o.poblacion)} habitantes<small>Censo ${esc(o.censo || '')}</small></dd></div>` : ''}
           </dl>
-          ${o.fuente ? `<p class="nota">Verificado${o.verificado ? ' el ' + esc(fecha(o.verificado)) : ''} · <a href="${esc(o.fuente)}" target="_blank" rel="noopener nofollow">fuente</a></p>` : ''}
+          ${causas(o)}${tribunal(o)}
+          <p class="nota">${o.foto_credito ? `Foto: ${esc(o.foto_credito)}<br>` : ''}${o.fuente ? `Verificado${o.verificado ? ' el ' + esc(fecha(o.verificado)) : ''} en <a href="${esc(o.fuente)}" target="_blank" rel="noopener nofollow">${esc(o.fuente_nombre || 'la fuente')}</a><br>` : ''}Datos de <a href="https://municipiosargentinos.net/#${encodeURIComponent(o.id)}" target="_blank" rel="noopener">municipiosargentinos.net</a>: ver la ficha completa del municipio.</p>
         </div>
         <div class="box" id="opinar"></div>
       </div>
@@ -164,6 +166,31 @@
     $('#fx').onclick = () => dlg.close();
     $('.comp2').onclick = e => compartir(o, e.target);
     opinar(o); mapa(o); noticias(o); fotos($('#ficha-c'));
+  }
+
+  // ------------------------------------------------------------ causas judiciales y Tribunal de Cuentas (tal como las publica la fuente)
+  const ESTADO = { denuncia: 'Denuncia', investigacion: 'En investigación', imputacion: 'Imputación', procesamiento: 'Procesamiento', elevacion_juicio: 'Elevada a juicio',
+    condena_no_firme: 'Condena no firme', condena_firme: 'Condena firme', sobreseimiento: 'Sobreseimiento', absolucion: 'Absolución', absolucion_no_firme: 'Absolución no firme',
+    archivo: 'Archivada', falta_merito: 'Falta de mérito' };
+  const tonoE = e => /condena/.test(e) ? 'bad' : /procesamiento|elevacion/.test(e) ? 'mid' : /sobresei|absolu|archivo|falta_merito/.test(e) ? 'ok' : 'gris';
+  const fuentes = (l, txt) => l.length ? `<small>${l.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener nofollow">${txt || 'Fuente'} ${l.length > 1 || !txt ? i + 1 : ''}</a>`).join(' · ')}</small>` : '';
+  function causas(o) {
+    let h = '<div class="sec"><h3>Causas judiciales</h3>';
+    const l = o.causas || [];
+    if (!o.relevado) return h + '<p class="meta">Sin relevar todavía.</p></div>';
+    if (!l.length) return h + `<p class="meta">Sin causas registradas${o.busqueda ? ` (búsqueda del ${esc(fecha(o.busqueda))})` : ''}.</p></div>`;
+    const ape = norm(o.nombre).split(' ').pop();
+    h += `<ul class="causas">${l.map(([e, c, d, j, f, p, noAdm, u]) => `<li><span class="est ${tonoE(e)}">${esc(ESTADO[e] || (e ? e[0].toUpperCase() + e.slice(1) : 'Sin dato'))}</span>
+      <b>${esc(c)}</b>${[d, j, f && /^\d{4}-\d\d-\d\d$/.test(f) ? fecha(f) : f].filter(Boolean).length ? `<small>${esc([d, j, /^\d{4}-\d\d-\d\d$/.test(f) ? fecha(f) : f].filter(Boolean).join(' · '))}</small>` : ''}
+      ${p && !norm(p).includes(ape) ? `<small>${esc(p)}</small>` : ''}${noAdm ? '<small>No es un delito contra la administración pública.</small>' : ''}${fuentes(u || [])}</li>`).join('')}</ul>
+      <p class="nota">Una denuncia o una imputación no implican culpabilidad: rige la presunción de inocencia hasta una condena firme.</p>`;
+    return h + '</div>';
+  }
+  function tribunal(o) {
+    if (!Array.isArray(o.tc)) return '';
+    if (!o.tc.length) return '<div class="sec"><h3>Tribunal de Cuentas</h3><p class="meta">Sin cargos ni multas registrados.</p></div>';
+    return `<div class="sec"><h3>Tribunal de Cuentas</h3><ul class="causas">${o.tc.map(([t, , u]) => `<li>${esc(t)}.${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener nofollow">Ver el fallo</a>` : ''}</li>`).join('')}</ul>
+      <p class="nota">Un cargo obliga a reintegrar un gasto observado; una multa es una sanción administrativa. No son condenas penales y pueden recurrirse.</p></div>`;
   }
 
   // ------------------------------------------------------------ opinión
@@ -265,14 +292,15 @@
     } catch (e) { }
   }
 
-  // ------------------------------------------------------------ fotos (Wikipedia, en el navegador)
-  // Solo si el artículo es de un político y nombra el municipio: evita fotos de homónimos. Si no, quedan las iniciales.
+  // ------------------------------------------------------------ fotos
+  // La foto de la fuente (con su crédito en la ficha); si no tiene, Wikipedia en el navegador, solo si el artículo es de un político y nombra el municipio: evita fotos de homónimos. Si no, quedan las iniciales.
   let FC = {}; try { FC = JSON.parse(sessionStorage.getItem('int_fotos') || '{}') } catch (e) { }
   const PEND = new Map(); let act = 0; const cola = [];
   const turno = () => act < 3 ? (act++, Promise.resolve()) : new Promise(ok => cola.push(ok));
   const libre = () => { const s = cola.shift(); if (s) s(); else act-- };
   const CARGO = /intendent|alcalde|pol[ií]tic|jef[ea] comunal|president[ea] (de la )?(junta|comisi[oó]n|comuna)|concejal|diputad|senador|municip/i;
   function foto(o) {
+    if (o.foto) return Promise.resolve(o.foto);
     if (o.id in FC) return Promise.resolve(FC[o.id]);
     if (PEND.has(o.id)) return PEND.get(o.id);
     const p = (async () => {
