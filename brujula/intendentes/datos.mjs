@@ -1,8 +1,8 @@
-// Directorio de intendentes: baja los datos públicos de autoridades (nombre, cargo, espacio, desde cuándo, población)
-// de municipiosargentinos.net y escribe data/intendentes.json. Corre en GitHub Actions (node 20+).
+// Directorio de intendentes: baja los datos de autoridades de municipiosargentinos.net y escribe data/intendentes.json. Corre en GitHub Actions (node 20+).
 //   node brujula/intendentes/datos.mjs            -> baja y escribe
 //   node brujula/intendentes/datos.mjs --local D  -> lee autoridades.js y ficha/*.js desde la carpeta D (pruebas)
-// Solo se toman hechos públicos. No se copian fotos, causas judiciales, fallos ni textos editoriales del sitio.
+// Toma todos los datos de la ficha del intendente: cargo, partido y frente, población, causas judiciales con su estado
+// y fuentes, Tribunal de Cuentas, foto (enlazada, con su crédito) y verificación.
 // Se lee como datos (literal.mjs), nunca se ejecuta el JavaScript descargado.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
@@ -43,12 +43,17 @@ for (const ps of A.ps) {
 
 const tx = s => String(s || '').replace(/\s+/g, ' ').trim();
 const url = u => typeof u === 'string' && /^https?:\/\//.test(u) ? u : '';
-const items = A.g.map(([id, municipio, pi, nombre, , cargo]) => {
-  const ps = A.ps[pi], f = (fichas[ps] && fichas[ps].g && fichas[ps].g[id]) || {};
-  const h = Array.isArray(f.h) ? f.h : [];
-  const fv = Array.isArray(f.fv) ? f.fv : [];
-  // [id, municipio, provincia (índice), nombre, cargo, espacio, situación, desde, tipo de gobierno local, población, censo, fuente de verificación, fecha de verificación]
-  return [id, tx(municipio), pi, tx(nombre), tx(f.c || cargo), tx(f.e), tx(f.s), tx(f.d), tx(f.t), Number(h[0]) || 0, h[1] || '', url(fv[2]), fv[3] || ''];
+const lista = x => Array.isArray(x) ? x : [];
+const items = A.g.map(([id, municipio, pi, nombre, foto, cargo]) => {
+  const ps = A.ps[pi], F = fichas[ps] || {}, f = (F.g && F.g[id]) || {};
+  const h = lista(f.h), fv = lista(f.fv);
+  // causas: [estado, caso, delito, juzgado o fuero, fecha, persona, no es contra la administración (1), fuentes[]]
+  const causas = lista(f.j).map(c => [tx(c.e), tx(c.c), tx(c.d), tx(c.j), tx(c.f), tx(c.p), c.k === false ? 1 : 0, lista(c.u).filter(url)]);
+  // Tribunal de Cuentas: [texto, ejercicio, fallo]
+  const tc = Array.isArray(f.sg) ? f.sg.map(x => [tx(x[0]), tx(x[1]), url(x[2])]) : null;
+  const fotoUrl = foto ? `https://municipiosargentinos.net/img/intendentes/${id}.webp?v=${foto}` : '';
+  return [id, tx(municipio), pi, tx(nombre), tx(f.c || cargo), tx(f.e), tx(f.s), tx(f.d), tx(f.t), Number(h[0]) || 0, tx(h[1]), url(fv[2]), tx(fv[3]),
+    tx(f.p), 'r' in f && f.r !== 0 ? 1 : 0, tx(F.jf), causas, tc, fotoUrl, tx(f.fc).replace(/^foto:\s*/i, ''), tx(fv[0] || fv[1])];
 });
 
 const nombres = items.filter(x => x[3]).length;
@@ -59,7 +64,8 @@ const out = {
   fuente: 'municipiosargentinos.net (autoridades verificadas con la Junta Electoral PBA, boletines oficiales y sitios municipales)',
   verificado: Object.values(fichas).map(f => f.jf).filter(Boolean).sort().pop() || '',
   provincias: A.p, slugs: A.ps,
-  campos: ['id', 'municipio', 'prov', 'nombre', 'cargo', 'espacio', 'situacion', 'desde', 'tipo', 'poblacion', 'censo', 'fuente', 'verificado'],
+  campos: ['id', 'municipio', 'prov', 'nombre', 'cargo', 'espacio', 'situacion', 'desde', 'tipo', 'poblacion', 'censo', 'fuente', 'verificado',
+    'partido', 'relevado', 'busqueda', 'causas', 'tc', 'foto', 'foto_credito', 'fuente_nombre'],
   items,
 };
 await mkdir(dirname(SALIDA), { recursive: true });

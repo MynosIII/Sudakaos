@@ -46,6 +46,12 @@ jobs:
           else
             echo "Autoridades: se actualizan una vez por día"
           fi
+      - name: Fichas de municipios
+        run: |
+          H=$(date -u +%H)
+          if [ ! -d brujula/intendentes/data/municipios ] || [ "$H" = "06" ] || [ "${{ github.event_name }}" != "schedule" ]; then
+            node brujula/intendentes/municipios.mjs || echo "fichas de municipios: fallo, se reintenta en la próxima corrida"
+          fi
       - name: Ranking de opiniones
         run: node brujula/intendentes/opiniones.mjs
       - name: Noticias (Google News)
