@@ -38,8 +38,14 @@ async function rss(q) {
   throw new Error('Google News no responde');
 }
 
+// nombres de pila frecuentes: solos no alcanzan para decir que una nota habla del intendente
+const PILA = new Set(('juan jose jorge carlos luis miguel javier daniel pablo diego martin sergio mario ricardo roberto raul ruben oscar hector '
+  + 'gustavo fernando alejandro andres eduardo gabriel marcelo claudio hugo walter julio victor alberto antonio francisco manuel '
+  + 'maria ana laura silvia claudia mariana gabriela andrea patricia monica marcela susana alejandra natalia veronica cecilia '
+  + 'lorena paula carolina adrian ariel cristian norberto rodrigo nicolas sebastian matias facundo leonardo maximiliano federico').split(' '));
+
 function items(xml, nombre, municipio) {
-  const ape = sinAcento(nombre).split(/\s+/).filter(p => p.length > 3);
+  const ape = sinAcento(nombre).split(/\s+/).filter(p => p.length > 3 && !PILA.has(p));
   const mun = sinAcento(municipio);
   const lim = Date.now() - DIAS * 864e5;
   const vistos = new Set();
