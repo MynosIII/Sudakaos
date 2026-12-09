@@ -106,3 +106,11 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .causas li{background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px}
 .causas b{display:block;margin-top:4px}.causas small{display:block;color:var(--dim);font-size:13px}
 .est{font:600 11.5px var(--mono);letter-spacing:1px;text-transform:uppercase}.est::before{content:"●";margin-right:5px}
+#muni h4{font:600 15px var(--head);margin:16px 0 6px}
+.ixm{display:flex;gap:24px;flex-wrap:wrap;align-items:center;background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:14px}
+.ixm>div:first-child b{font:700 38px/1 var(--head)}.ixm>div:first-child span{color:var(--dim)}.ixm small{display:block;color:var(--dim);font-size:13px}
+.pil{display:flex;gap:16px;flex-wrap:wrap;flex:1}.pil>div{min-width:140px;flex:1}.pil b{font:700 20px var(--head)}
+.tb{width:100%;border-collapse:collapse;font-size:14.5px;table-layout:fixed}.tb td:first-child{width:50%}.tb td.v{width:25%}.tb td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}.tb td.v{white-space:nowrap;font-weight:600}
+.tb small{color:var(--dim)}
+.tcrit{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:14.5px}.tcrit small{display:block;color:var(--dim);font-size:13px}
+@media (max-width:560px){.tb td{display:block;border:0;padding:0}.tb tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}}

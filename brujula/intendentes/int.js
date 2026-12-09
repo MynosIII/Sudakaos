@@ -157,6 +157,7 @@
         </div>
         <div class="box" id="opinar"></div>
       </div>
+      <div class="sec" id="muni"></div>
       <div class="sec mapa" id="mapa"></div>
       <div class="sec" id="nots"><h3>Noticias</h3><p class="meta">Cargando…</p></div>
     </div>`;
@@ -165,7 +166,7 @@
     dlg.scrollTop = 0;
     $('#fx').onclick = () => dlg.close();
     $('.comp2').onclick = e => compartir(o, e.target);
-    opinar(o); mapa(o); noticias(o); fotos($('#ficha-c'));
+    opinar(o); municipio(o); mapa(o); noticias(o); fotos($('#ficha-c'));
   }
 
   // ------------------------------------------------------------ causas judiciales y Tribunal de Cuentas (tal como las publica la fuente)
@@ -262,6 +263,35 @@
     el.innerHTML = `<h3>Mapa político</h3><div class="cols" style="margin-top:6px"><div>${g}</div>
       <div><div class="ejes">${EJES.map(e => `<div class="eje"><div>${esc(e.nombre)}<small>${esc(e.a)} ↔ ${esc(e.b)}</small></div><div class="tr" title="${Math.round(P.pos[e.id])}"><i style="left:${P.pos[e.id]}%"></i></div></div>`).join('')}</div></div></div>
       <p class="nota">${esc(P.como)} Puntos grises: referentes nacionales. <a href="${QUIZ}">Hacé el test</a> y comparate.</p>`;
+  }
+
+  // ------------------------------------------------------------ ficha del municipio (índice, transparencia, servicios, finanzas, personal)
+  const num = (v, u) => {
+    if (typeof v !== 'number') return esc(v);
+    if (/pesos|ARS/i.test(u || '')) return '$ ' + Math.round(v).toLocaleString('es-AR');
+    return v.toLocaleString('es-AR', { maximumFractionDigits: Math.abs(v) < 100 ? 1 : 0 });
+  };
+  const ftes = f => f && f[1] ? ` <a href="${esc(f[1])}" target="_blank" rel="noopener nofollow" title="${esc(f[2] || f[0])}">fuente</a>` : f && f[0] ? ` <span class="gris">${esc(f[0])}</span>` : '';
+  const SEM = { verde: 'ok', amarillo: 'mid', rojo: 'bad' };
+  const EST = { si: ['ok', 'Publica'], parcial: ['mid', 'Parcial'], no: ['bad', 'No publica'] };
+  async function municipio(o) {
+    const el = $('#muni');
+    const m = await json(DATA + 'municipios/' + o.id + '.json', true);
+    if (!el.isConnected) return;
+    if (!m) { el.innerHTML = ''; return }
+    let h = `<h3>Datos del municipio</h3>`;
+    if (m.ix) {
+      const t = SEM[m.ix.sem] || tono(m.ix.v);
+      h += `<div class="ixm"><div><b class="${t}">${num(m.ix.v)}</b><span>/100</span><small>Índice municipal${m.ix.r ? ` · puesto ${m.ix.r}${m.ix.n ? ' de ' + m.ix.n : ''} en ${esc(o.provNom)}` : ''}${m.ix.rg && m.grupo ? ` · ${m.ix.rg} de ${m.ix.ng} en ${esc(m.grupo)}` : ''}</small></div>
+        <div class="pil">${[['T', 'Transparencia'], ['R', 'Servicios y seguridad'], ['C', 'Control']].filter(([k]) => m.ix[k] != null).map(([k, n]) => `<div><small>${n}</small><b>${num(m.ix[k])}</b><div class="bar2"><i class="bg-${tono(m.ix[k])}" style="width:${m.ix[k]}%"></i></div></div>`).join('')}</div></div>`;
+    }
+    if (m.emp) h += `<p><b>Empleados municipales: ${num(m.emp.v)}</b> <small class="gris">${esc(m.emp.per)} · ${esc(m.emp.tipo)}${m.emp.k ? ` · ${num(m.emp.k)} cada 1.000 habitantes` : ''}${m.emp.cat && m.emp.cat.length ? ' · ' + m.emp.cat.map(([c, n]) => `${esc(c)} ${num(n)}`).join(' · ') : ''}</small></p>`;
+    const tabla = (tit, l) => l && l.length ? `<h4>${tit}</h4><table class="tb">${l.map(([n, v, u, p, f]) => `<tr><td>${esc(n)}</td><td class="v">${num(v, u)}${u && !/pesos|ARS/i.test(u) ? ` <small>${esc(u)}</small>` : ''}</td><td><small>${esc(p)}${ftes(f)}</small></td></tr>`).join('')}</table>` : '';
+    h += tabla('Indicadores', m.ind) + tabla('Finanzas', m.fin) + tabla('Personal', m.per);
+    if (m.tcrit && m.tcrit.length) h += `<h4>Transparencia: qué publica</h4><ul class="tcrit">${m.tcrit.map(([c, e, u, n]) => { const [t, tx2] = EST[e] || ['gris', e || 'Sin dato']; return `<li><span class="est ${t}">${esc(tx2)}</span> ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(c)}</a>` : esc(c)}${n ? `<small>${esc(n)}</small>` : ''}</li>` }).join('')}</ul>`;
+    if (m.jud && m.jud.length) h += `<h4>Causas que involucran al municipio</h4><ul class="causas">${m.jud.map(j => `<li><span class="est ${tonoE(j.etapa)}">${esc(ESTADO[j.etapa] || j.etapa || 'Sin dato')}</span><b>${esc(j.causa)}</b><small>${esc([j.persona, j.rol].filter(Boolean).join(' · '))}</small><small>${esc([j.delitos, j.fuero, j.fecha].filter(Boolean).join(' · '))}</small>${j.url ? `<small><a href="${esc(j.url)}" target="_blank" rel="noopener nofollow">Fuente</a></small>` : ''}</li>`).join('')}</ul>`;
+    if (m.web) h += `<p class="nota">Sitio oficial: <a href="${esc(m.web)}" target="_blank" rel="noopener">${esc(m.web.replace(/^https?:\/\//, ''))}</a></p>`;
+    el.innerHTML = h;
   }
 
   // ------------------------------------------------------------ noticias
