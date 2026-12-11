@@ -22,5 +22,12 @@
  "spassaglia": {
   "query": "(\"Santiago Passaglia\" OR \"Santi Passaglia\" OR \"intendente Passaglia\" OR \"hermanos Passaglia\") -is:retweet",
   "max_posts": 100
+ },
+ "milei": {
+  "query": "(Milei OR \"Javier Milei\" OR @JMilei) lang:es -is:retweet -is:nullcast",
+  "max_posts": 420,
+  "max_posts_por_corrida": 420,
+  "tramos_dias": 7,
+  "_nota": "Matías 2026-12-11 habilitó \"algo de crédito\": muestra de 60 posts por día en los últimos 7 días (420 posts ≈ USD 2,10). Solo corrida manual."
  }
 }

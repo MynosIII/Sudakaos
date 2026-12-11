@@ -37,7 +37,8 @@ PUB = {"nacional": "nacional", "boca": "boca", "roca": "soria", "santacruz": "sa
        "pagano": "pagano", "casielles": "casielles", "braillard": "braillard", "clark": "clark",
        "raverta": "raverta", "otermin": "otermin", "rehl": "rehl", "ramos": "ramos", "avila": "avila", "akirchner": "alicia", "zicarelli": "zicarelli", "presto": "presto", "danann": "danann", "letcher": "letcher",
        "brujula": "brujula", "sanmartin": "moreira",
-       "strada": "strada", "mpassaglia": "manuelpassaglia", "spassaglia": "santiagopassaglia"}
+       "strada": "strada", "mpassaglia": "manuelpassaglia", "spassaglia": "santiagopassaglia",
+       "milei": "milei"}
 
 
 def carpeta(nombre):
@@ -167,7 +168,7 @@ for b in MODULOS:
 
 DIRIGENTES = ("pagano", "casielles", "braillard", "clark",
               "raverta", "otermin", "rehl", "ramos", "avila", "akirchner", "zicarelli", "presto", "danann", "letcher",
-              "strada", "mpassaglia", "spassaglia")
+              "strada", "mpassaglia", "spassaglia", "milei")
 # Dirigentes del módulo dirigentes: build_page.py arma cada uno nombrando solo a su dirigente
 for slug in DIRIGENTES:
     d = carpeta(slug)

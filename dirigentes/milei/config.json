@@ -1,0 +1,881 @@
+{
+ "nombre": "Monitor Javier Milei",
+ "slug": "milei",
+ "color": "#9085e9",
+ "distrito": "Argentina",
+ "perfil": {
+  "nombre": "Javier Milei",
+  "corto": "Milei",
+  "cargo": "Presidente de la Nación (La Libertad Avanza)",
+  "resumen": "Economista, presidente desde diciembre de 2023. Cierra su tercer año con la inflación bajando más lento de lo prometido, una aprobación que oscila entre 35% y 40% según la encuestadora y un Congreso en extraordinarias para aprobar el Presupuesto 2027, la reforma electoral (sin PASO) y el Súper RIGI. Los casos $LIBRA y Adorni pesan en la percepción de corrupción.",
+  "objetivo": "Llegar a octubre de 2027 con la economía ordenada y ganarle la reelección a Kicillof, que hoy lo empata o lo supera en el balotaje en varias encuestas.",
+  "fuentes": [
+   "https://www.mdzol.com/politica/2026/12/5/milei-recupera-apoyo-en-las-encuestas-pero-el-balance-de-la-imagen-negativa-complica-la-pelea-por-2027-2000148.html",
+   "https://www.elesquiu.com/nacionales/2026/12/10/aprobacion-de-milei-cae-a-351-y-kicillof-supera-su-imagen-606588.html",
+   "https://www.codigobaires.com.ar/2026-12-11/milei-va-a-estados-unidos-y-busca-cerrar-el-ano-con-un-triunfo-en-el-congreso-252343/"
+  ],
+  "peso": {
+   "competencia": 45,
+   "opinion": 55,
+   "porque": "Va por la reelección: el rival es Kicillof, pero la elección la define si la gente aprueba o no su gestión."
+  }
+ },
+ "focos": [
+  "Javier Milei"
+ ],
+ "rivales": [
+  "Axel Kicillof",
+  "Sergio Massa",
+  "Myriam Bregman",
+  "Maximiliano Pullaro"
+ ],
+ "co_clave": [
+  "Karina Milei",
+  "Luis Caputo",
+  "Manuel Adorni",
+  "Patricia Bullrich",
+  "Victoria Villarruel",
+  "Cristina Kirchner",
+  "Mauricio Macri",
+  "Donald Trump"
+ ],
+ "window_days": 365,
+ "conversacion_dias": 90,
+ "eleccion": "2027-10-24",
+ "eleccion_nota": "Fecha de referencia: generales de octubre de 2027, cuando Milei va por la reelección.",
+ "tema_elecciones": "Elecciones 2027 y reelección",
+ "titulo_elecciones": "Titulares sobre la elección de 2027",
+ "figuras": {
+  "Javier Milei": {
+   "alias": [
+    "javier milei",
+    "milei",
+    "@jmilei",
+    "presidente milei"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Presidente",
+   "wiki": [
+    "Javier Milei"
+   ],
+   "trends": "Milei",
+   "foco": true
+  },
+  "Axel Kicillof": {
+   "alias": [
+    "axel kicillof",
+    "kicillof"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Gobernador de Buenos Aires",
+   "wiki": [
+    "Axel Kicillof"
+   ],
+   "trends": "Kicillof"
+  },
+  "Sergio Massa": {
+   "alias": [
+    "sergio massa",
+    "massa"
+   ],
+   "bando": "Peronismo / Frente Renovador",
+   "cargo": "Ex ministro de Economía",
+   "wiki": [
+    "Sergio Massa"
+   ],
+   "trends": "Massa"
+  },
+  "Myriam Bregman": {
+   "alias": [
+    "myriam bregman",
+    "bregman"
+   ],
+   "bando": "Frente de Izquierda",
+   "cargo": "Diputada nacional",
+   "wiki": [
+    "Myriam Bregman"
+   ],
+   "trends": "Bregman"
+  },
+  "Maximiliano Pullaro": {
+   "alias": [
+    "maximiliano pullaro",
+    "pullaro"
+   ],
+   "bando": "Provincias Unidas",
+   "cargo": "Gobernador de Santa Fe",
+   "wiki": [
+    "Maximiliano Pullaro"
+   ],
+   "trends": "Pullaro"
+  },
+  "Karina Milei": {
+   "alias": [
+    "karina milei",
+    "karina",
+    "el jefe"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Secretaria General de la Presidencia",
+   "wiki": [
+    "Karina Milei"
+   ],
+   "alias_contexto": [
+    "karina",
+    "el jefe"
+   ]
+  },
+  "Luis Caputo": {
+   "alias": [
+    "luis caputo",
+    "toto caputo",
+    "caputo"
+   ],
+   "bando": "Gobierno",
+   "cargo": "Ministro de Economía",
+   "wiki": [
+    "Luis Caputo"
+   ]
+  },
+  "Manuel Adorni": {
+   "alias": [
+    "manuel adorni",
+    "adorni"
+   ],
+   "bando": "Gobierno",
+   "cargo": "Jefe de Gabinete",
+   "wiki": [
+    "Manuel Adorni"
+   ]
+  },
+  "Patricia Bullrich": {
+   "alias": [
+    "patricia bullrich",
+    "bullrich",
+    "pato bullrich"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Senadora nacional",
+   "wiki": [
+    "Patricia Bullrich"
+   ],
+   "trends": "Bullrich"
+  },
+  "Victoria Villarruel": {
+   "alias": [
+    "victoria villarruel",
+    "villarruel"
+   ],
+   "bando": "Vicepresidencia",
+   "cargo": "Vicepresidenta",
+   "wiki": [
+    "Victoria Villarruel"
+   ]
+  },
+  "Cristina Kirchner": {
+   "alias": [
+    "cristina kirchner",
+    "cristina fernández",
+    "cristina fernandez",
+    "cfk",
+    "cristina"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Ex presidenta",
+   "wiki": [
+    "Cristina Fernández de Kirchner"
+   ],
+   "alias_contexto": [
+    "cristina"
+   ]
+  },
+  "Mauricio Macri": {
+   "alias": [
+    "mauricio macri",
+    "macri"
+   ],
+   "bando": "PRO",
+   "cargo": "Ex presidente, titular del PRO",
+   "wiki": [
+    "Mauricio Macri"
+   ]
+  },
+  "Donald Trump": {
+   "alias": [
+    "donald trump",
+    "trump"
+   ],
+   "bando": "Estados Unidos",
+   "cargo": "Presidente de Estados Unidos",
+   "wiki": [
+    "Donald Trump"
+   ]
+  }
+ },
+ "obj_fig": {
+  "milei": "Milei",
+  "kicillof": "Kicillof",
+  "massa": "Massa",
+  "bregman": "Bregman",
+  "pullaro": "Pullaro",
+  "karina": "Karina Milei",
+  "caputo": "Caputo",
+  "adorni": "Adorni",
+  "bullrich": "Bullrich",
+  "villarruel": "Villarruel",
+  "cristina": "Cristina Kirchner",
+  "macri": "Macri",
+  "trump": "Trump"
+ },
+ "mapa_poder": {
+  "metodo": "Codificación editorial inicial, a revisar con el cliente. Eje horizontal: 0 = kirchnerismo / izquierda, 100 = Milei/LLA. Eje vertical: peso propio en la carrera 2027 (cargo, votos en encuestas, aparato). El tamaño de cada punto sale de las menciones medidas.",
+  "eje_x": "← izquierda / kirchnerismo · · · centro · · · LLA →",
+  "anot": [
+   [
+    6,
+    "PERONISMO / IZQ.",
+    "#5fb3c9"
+   ],
+   [
+    50,
+    "CENTRO / PROVINCIAS",
+    "#f2b705"
+   ],
+   [
+    94,
+    "LLA",
+    "#9085e9"
+   ]
+  ],
+  "puntos": {
+   "Javier Milei": {
+    "alineamiento": 97,
+    "peso": 98,
+    "nota": "Presidente; primera vuelta entre 27% y 35% según la encuestadora."
+   },
+   "Axel Kicillof": {
+    "alineamiento": 10,
+    "peso": 88,
+    "nota": "Rival principal: empata o gana el balotaje en la mayoría de las encuestas de noviembre."
+   },
+   "Sergio Massa": {
+    "alineamiento": 30,
+    "peso": 55,
+    "nota": "Alternativa peronista; algunas encuestas lo miden en balotaje contra Milei."
+   },
+   "Myriam Bregman": {
+    "alineamiento": 2,
+    "peso": 35,
+    "nota": "Izquierda; entre 5% y 8% en primera vuelta, imagen positiva alta."
+   },
+   "Maximiliano Pullaro": {
+    "alineamiento": 55,
+    "peso": 40,
+    "nota": "Provincias Unidas; tercera vía de gobernadores, 3-4% hoy."
+   },
+   "Patricia Bullrich": {
+    "alineamiento": 85,
+    "peso": 60,
+    "nota": "Aliada que varias encuestas miden como alternativa dentro del mismo electorado."
+   },
+   "Victoria Villarruel": {
+    "alineamiento": 75,
+    "peso": 35,
+    "nota": "Vicepresidenta enfrentada con Milei; compite por el votante de derecha."
+   },
+   "Cristina Kirchner": {
+    "alineamiento": 4,
+    "peso": 60,
+    "nota": "Condenada y sin poder ser candidata; ordena la interna peronista."
+   },
+   "Mauricio Macri": {
+    "alineamiento": 70,
+    "peso": 40,
+    "nota": "Socio con condiciones; su PRO mide 5%."
+   }
+  }
+ },
+ "intenciones": {
+  "quiere": [
+   "queremos",
+   "quiero",
+   "hay que",
+   "necesitamos",
+   "necesita",
+   "necesitan",
+   "hace falta",
+   "falta de",
+   "que se vaya",
+   "que se vayan",
+   "se tiene que ir",
+   "que renuncie",
+   "fuera",
+   "pedimos",
+   "exigimos",
+   "reclamamos",
+   "que pongan",
+   "que arreglen",
+   "que paguen",
+   "aumento",
+   "trabajo genuino",
+   "que vuelva",
+   "que gobierne",
+   "que se presente",
+   "candidato ya",
+   "que investiguen",
+   "que expliquen",
+   "que devuelvan"
+  ],
+  "espera": [
+   "ojalá",
+   "ojala",
+   "espero",
+   "esperamos",
+   "a ver si",
+   "tengo fe",
+   "fe en",
+   "confío",
+   "confio",
+   "confiamos",
+   "se viene",
+   "se vienen",
+   "en 2027",
+   "el año que viene",
+   "vamos a ganar",
+   "vamos a volver",
+   "volver a gobernar",
+   "recuperar la provincia",
+   "ilusión",
+   "ilusion",
+   "esperanza",
+   "sueño",
+   "próximo gobierno",
+   "proximo gobierno",
+   "que gane",
+   "ojalá sea",
+   "ojala sea"
+  ],
+  "critica": [
+   "vergüenza",
+   "verguenza",
+   "desastre",
+   "fracaso",
+   "horrible",
+   "inútil",
+   "inutil",
+   "no sabe",
+   "no saben",
+   "mediocre",
+   "culpa",
+   "culpable",
+   "pésimo",
+   "pesimo",
+   "un asco",
+   "basta",
+   "lamentable",
+   "patético",
+   "patetico",
+   "ridículo",
+   "ridiculo",
+   "nefasto",
+   "incapaz",
+   "chanta",
+   "mentiroso",
+   "mentira",
+   "se robó",
+   "se robo",
+   "chorro",
+   "chorros",
+   "ladrón",
+   "ladron",
+   "corrupto",
+   "corruptos",
+   "corrupción",
+   "corrupcion",
+   "kukas",
+   "kuka",
+   "caradura",
+   "decepción",
+   "decepcion",
+   "hipócrita",
+   "hipocrita",
+   "traidor",
+   "oportunista",
+   "cínico",
+   "cinico",
+   "peor",
+   "fundieron",
+   "destruyeron",
+   "nunca más",
+   "nunca mas"
+  ],
+  "apoya": [
+   "gracias",
+   "excelente",
+   "bien ahí",
+   "bien ahi",
+   "acierto",
+   "felicitaciones",
+   "bravo",
+   "aplausos",
+   "el mejor",
+   "impecable",
+   "lo banco",
+   "bancamos",
+   "todos con",
+   "gran persona",
+   "gran tipo",
+   "un lujo",
+   "coherente",
+   "honesto",
+   "buena gestión",
+   "buena gestion",
+   "orgullo",
+   "genio",
+   "capo",
+   "querido",
+   "sí se puede",
+   "si se puede",
+   "mi voto",
+   "tiene mi voto",
+   "lo voto",
+   "la voto",
+   "valiente",
+   "la única",
+   "la unica",
+   "el único",
+   "el unico",
+   "gran trabajo",
+   "buen trabajo",
+   "tiene razón",
+   "tiene razon",
+   "dice la verdad"
+  ]
+ },
+ "temas": {
+  "Inflación y precios": [
+   "inflación",
+   "inflacion",
+   "precios",
+   "ipc",
+   "indec",
+   "tarifas",
+   "aumentos",
+   "alquiler",
+   "alquileres",
+   "canasta"
+  ],
+  "Salarios, empleo y fin de mes": [
+   "salario",
+   "salarios",
+   "sueldo",
+   "sueldos",
+   "no llego",
+   "fin de mes",
+   "empleo",
+   "desempleo",
+   "despidos",
+   "reforma laboral",
+   "consumo",
+   "poder adquisitivo",
+   "paritaria"
+  ],
+  "Dólar, reservas y FMI": [
+   "dólar",
+   "dolar",
+   "reservas",
+   "cepo",
+   "bcra",
+   "banco central",
+   "fmi",
+   "deuda",
+   "riesgo país",
+   "riesgo pais",
+   "bandas",
+   "devaluación",
+   "devaluacion"
+  ],
+  "Jubilaciones, salud y universidades": [
+   "jubilad",
+   "jubilación",
+   "jubilacion",
+   "haberes",
+   "pami",
+   "universidad",
+   "universidades",
+   "discapacidad",
+   "hospital",
+   "garrahan",
+   "medicamentos"
+  ],
+  "Corrupción y causas": [
+   "libra",
+   "$libra",
+   "cripto",
+   "coimas",
+   "andis",
+   "spagnuolo",
+   "adorni",
+   "cascada",
+   "enriquecimiento",
+   "corrupción",
+   "corrupcion",
+   "juicio político",
+   "juicio politico",
+   "novelli"
+  ],
+  "Congreso y leyes": [
+   "presupuesto",
+   "presupuesto 2027",
+   "extraordinarias",
+   "súper rigi",
+   "super rigi",
+   "rigi",
+   "hojarasca",
+   "reforma electoral",
+   "paso",
+   "senado",
+   "diputados",
+   "veto",
+   "decreto",
+   "dnu"
+  ],
+  "Seguridad y soberanía": [
+   "seguridad",
+   "inseguridad",
+   "bullrich",
+   "malvinas",
+   "soberanía",
+   "soberania",
+   "fuerzas armadas",
+   "narco",
+   "delito"
+  ],
+  "Estados Unidos y política exterior": [
+   "trump",
+   "estados unidos",
+   "eeuu",
+   "g20",
+   "miami",
+   "alianza estratégica",
+   "alianza estrategica",
+   "israel",
+   "viaje",
+   "viajes"
+  ],
+  "Estilo, insultos y periodistas": [
+   "insulto",
+   "insultos",
+   "periodistas",
+   "ensobrados",
+   "kukas",
+   "zurdos",
+   "gritos",
+   "streaming",
+   "tuits",
+   "tuit",
+   "forro",
+   "mandriles",
+   "degenerados fiscales"
+  ],
+  "Elecciones 2027 y reelección": [
+   "2027",
+   "reelección",
+   "reeleccion",
+   "candidato",
+   "elecciones",
+   "encuesta",
+   "balotaje",
+   "ballotage",
+   "kicillof",
+   "oposición",
+   "oposicion"
+  ]
+ },
+ "narrativas": {
+  "La inflación baja / el modelo funciona": [
+   "baja la inflación",
+   "baja la inflacion",
+   "superávit",
+   "superavit",
+   "orden",
+   "estabilidad",
+   "funciona",
+   "déficit cero",
+   "deficit cero"
+  ],
+  "No llego a fin de mes": [
+   "no llego",
+   "no llegamos",
+   "fin de mes",
+   "no alcanza",
+   "hambre",
+   "deudas",
+   "tarjeta",
+   "changuito"
+  ],
+  "Casta y corrupción propia": [
+   "libra",
+   "coimas",
+   "adorni",
+   "karina",
+   "casta",
+   "chorros",
+   "estafa",
+   "cripto"
+  ],
+  "Volvé, kirchnerismo nunca más": [
+   "kukas",
+   "kuka",
+   "kirchnerismo",
+   "nunca más",
+   "nunca mas",
+   "choreo k",
+   "cristina presa",
+   "se robaron todo"
+  ],
+  "Motosierra / ajuste": [
+   "motosierra",
+   "ajuste",
+   "recorte",
+   "jubilados",
+   "universidades",
+   "licuadora",
+   "licuación",
+   "licuacion"
+  ],
+  "Formas y violencia verbal": [
+   "insulta",
+   "insultos",
+   "maltrato",
+   "gritos",
+   "violento",
+   "loco",
+   "desequilibrado",
+   "periodistas"
+  ],
+  "Alineamiento con Trump": [
+   "trump",
+   "estados unidos",
+   "rescate",
+   "bessent",
+   "alianza",
+   "sumiso",
+   "colonia"
+  ]
+ },
+ "positivo": [
+  "gracias",
+  "excelente",
+  "bien hecho",
+  "muy bien",
+  "felicit",
+  "impecable",
+  "genial",
+  "bravo",
+  "gran persona",
+  "orgullo",
+  "el mejor",
+  "esperanza",
+  "honesto",
+  "coherente",
+  "claro",
+  "explica bien",
+  "clarísimo",
+  "clarisimo",
+  "crack",
+  "grande milei",
+  "viva la libertad",
+  "vlllc",
+  "fenómeno",
+  "fenomeno",
+  "león",
+  "leon",
+  "fuerza presidente"
+ ],
+ "negativo": [
+  "vergüenza",
+  "verguenza",
+  "desastre",
+  "fracaso",
+  "inútil",
+  "inutil",
+  "mentiroso",
+  "chorro",
+  "corrupto",
+  "mediocre",
+  "basta",
+  "patético",
+  "patetico",
+  "horrible",
+  "peor",
+  "nefasto",
+  "kuka",
+  "traidora",
+  "traidor",
+  "panquequ",
+  "estafa",
+  "cripto",
+  "loco",
+  "cipayo",
+  "vendepatria",
+  "cruel"
+ ],
+ "contexto": [
+  "milei",
+  "presidente",
+  "gobierno",
+  "libertad avanza",
+  "casa rosada",
+  "karina",
+  "caputo"
+ ],
+ "excluir_frases": [],
+ "excluir_textos": [
+  "raverta",
+  "otermin",
+  "otermín",
+  "rehl",
+  "letcher",
+  "strada",
+  "moreira",
+  "zicarelli",
+  "casielles",
+  "pagano",
+  "braillard",
+  "passaglia",
+  "el presto",
+  "danann",
+  "emilia soria",
+  "clark",
+  "riquelme",
+  "grasso",
+  "molina",
+  "lanús",
+  "lanus",
+  "alicia kirchner",
+  "ávila",
+  "avila",
+  "juan ramos"
+ ],
+ "medios_locales": [],
+ "sitios_locales": [],
+ "rss": [
+  {
+   "name": "Letra P",
+   "url": "https://www.letrap.com.ar/rss/home.xml"
+  },
+  {
+   "name": "Página/12",
+   "url": "https://www.pagina12.com.ar/rss/portada"
+  },
+  {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "name": "Clarín",
+   "url": "https://www.clarin.com/rss/politica/"
+  },
+  {
+   "name": "Perfil",
+   "url": "https://www.perfil.com/feed/politica"
+  },
+  {
+   "name": "La Política Online",
+   "url": "https://www.lapoliticaonline.com/rss/"
+  },
+  {
+   "name": "El Destape",
+   "url": "https://www.eldestapeweb.com/rss/"
+  },
+  {
+   "name": "Ámbito",
+   "url": "https://www.ambito.com/rss/pages/economia.xml"
+  },
+  {
+   "name": "La Nación",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "name": "El Cronista",
+   "url": "https://www.cronista.com/files/rss/politica.xml"
+  }
+ ],
+ "google_news": {
+  "queries": [
+   "\"Milei\"",
+   "\"Javier Milei\" encuesta",
+   "\"Milei\" Kicillof",
+   "\"Milei\" Congreso presupuesto",
+   "\"Milei\" imagen aprobación",
+   "\"Milei\" 2027 reelección",
+   "\"Milei\" Trump"
+  ],
+  "sites": [
+   "ambito.com",
+   "c5n.com",
+   "clarin.com",
+   "cronista.com",
+   "eldestapeweb.com",
+   "elintransigente.com",
+   "infobae.com",
+   "lanacion.com.ar",
+   "lapoliticaonline.com",
+   "letrap.com.ar",
+   "pagina12.com.ar",
+   "perfil.com",
+   "tiempoar.com.ar",
+   "tn.com.ar",
+   "mdzol.com",
+   "lavoz.com.ar"
+  ],
+  "site_terms": [
+   "Milei"
+  ]
+ },
+ "youtube": {
+  "region": "AR",
+  "language": "es",
+  "videos_per_query": 6,
+  "comments_per_video": 100,
+  "queries": [
+   "Javier Milei entrevista",
+   "Milei cadena nacional",
+   "Milei discurso",
+   "Milei Kicillof encuesta 2027",
+   "Milei Congreso presupuesto",
+   "Milei inflación"
+  ],
+  "contexto": [
+   "milei",
+   "presidente",
+   "gobierno",
+   "libertad",
+   "caputo",
+   "karina",
+   "inflación",
+   "inflacion"
+  ],
+  "excluir": []
+ },
+ "trends": {
+  "terminos": [
+   "Javier Milei",
+   "Axel Kicillof",
+   "Patricia Bullrich"
+  ],
+  "geos": {
+   "AR": "Argentina"
+  },
+  "geo_local": "AR"
+ },
+ "wiki_provincia": [],
+ "stop_extra": [
+  "milei",
+  "javier",
+  "presidente",
+  "gobierno"
+ ],
+ "textos_comentarios": "extracto"
+}
