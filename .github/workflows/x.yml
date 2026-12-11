@@ -88,6 +88,7 @@ jobs:
           path: |
             dirigentes/mpassaglia/.store
             dirigentes/spassaglia/.store
+            dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
           restore-keys: dirigentes4-store-
       - name: Collect X and analyze
@@ -136,6 +137,7 @@ jobs:
           path: |
             dirigentes/mpassaglia/.store
             dirigentes/spassaglia/.store
+            dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
       - name: Commit
         run: |
