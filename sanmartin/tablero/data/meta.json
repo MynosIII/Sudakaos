@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T00:19-03:00",
+ "updated_at": "2026-12-11T02:58-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -8,15 +8,15 @@
    "name": "Fernando Moreira",
    "foco": true,
    "ads": {
-    "n": 36,
-    "activos": 8,
+    "n": 42,
+    "activos": 6,
     "gasto": [
-     900000,
-     1084964
+     909000,
+     1095358
     ],
     "impresiones": [
-     1497000,
-     1779964
+     1513200,
+     1801058
     ],
     "moneda": "ARS",
     "regiones": {
@@ -32,9 +32,9 @@
     "edades": {
      "25-34": 33.1,
      "35-44": 20.7,
-     "18-24": 15.4,
+     "18-24": 15.3,
      "45-54": 14.2,
-     "55-64": 8.9,
+     "55-64": 9.0,
      "65+": 7.7,
      "Unknown": 0.0
     },
@@ -44,11 +44,11 @@
      "unknown": 0.5
     },
     "plataformas": {
-     "instagram": 18,
-     "facebook": 18
+     "facebook": 22,
+     "instagram": 20
     },
     "paginas": {
-     "Fernando Moreira": 36
+     "Fernando Moreira": 42
     },
     "avisos": [
      {
@@ -153,7 +153,7 @@
    "foco": false,
    "ads": {
     "n": 12,
-    "activos": 2,
+    "activos": 0,
     "gasto": [
      1290200,
      1506988
@@ -165,7 +165,11 @@
     "moneda": "ARS",
     "regiones": {
      "Buenos Aires": 76.7,
-     "Ciudad Autónoma de Buenos Aires": 23.3
+     "Ciudad Autónoma de Buenos Aires": 23.3,
+     "Formosa": 0.0,
+     "Santiago del Estero": 0.0,
+     "Tucuman": 0.0,
+     "Córdoba": 0.0
     },
     "edades": {
      "18-24": 38.5,
