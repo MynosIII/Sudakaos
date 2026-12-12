@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T18:54-03:00",
+ "updated_at": "2026-12-12T02:57-03:00",
  "ads_days": 90,
  "estado": "ok",
  "error": null,
@@ -8,46 +8,51 @@
    "name": "María Emilia Soria",
    "foco": true,
    "ads": {
-    "n": 1,
+    "n": 2,
     "activos": 0,
     "gasto": [
-     60000,
-     69999
+     64000,
+     74498
     ],
     "impresiones": [
-     35000,
-     39999
+     39000,
+     44998
     ],
     "moneda": "ARS",
     "regiones": {
      "Río Negro": 100.0
     },
     "edades": {
-     "25-34": 22.7,
-     "35-44": 17.4,
-     "45-54": 16.7,
-     "18-24": 14.7,
-     "55-64": 14.5,
-     "65+": 14.0,
+     "25-34": 21.8,
+     "35-44": 17.5,
+     "45-54": 17.1,
+     "55-64": 15.3,
+     "65+": 14.6,
+     "18-24": 13.7,
      "Unknown": 0.0
     },
     "genero": {
-     "male": 60.9,
-     "female": 38.7,
+     "male": 61.6,
+     "female": 38.0,
      "unknown": 0.4
     },
     "plataformas": {
-     "facebook": 1,
-     "instagram": 1
+     "facebook": 2,
+     "instagram": 2
     },
     "paginas": {
-     "María Emilia Soria": 1
+     "María Emilia Soria": 2
     },
     "avisos": [
      {
       "t": "This ad ran without a required disclaimer.",
       "d": "2026-09-16",
       "u": "https://www.facebook.com/ads/library/?id=1398541045721853"
+     },
+     {
+      "t": "This ad ran without a required disclaimer.",
+      "d": "2026-12-11",
+      "u": "https://www.facebook.com/ads/library/?id=1130240799831965"
      }
     ]
    }
@@ -56,49 +61,49 @@
    "name": "Alberto Weretilneck",
    "foco": false,
    "ads": {
-    "n": 362,
-    "activos": 9,
+    "n": 366,
+    "activos": 19,
     "gasto": [
-     57579600,
-     67960340
+     56654600,
+     66876836
     ],
     "impresiones": [
-     37396200,
-     44076639
+     36668500,
+     43248635
     ],
     "moneda": "ARS",
     "regiones": {
-     "Río Negro": 81.4,
+     "Río Negro": 81.7,
      "Neuquén": 11.3,
-     "Buenos Aires": 3.0,
-     "Santa Fe": 0.5,
+     "Buenos Aires": 2.9,
+     "Santa Fe": 0.4,
      "Chubut": 0.4,
      "Córdoba": 0.4,
-     "Mendoza": 0.3,
-     "La Pampa": 0.3
+     "La Pampa": 0.3,
+     "Mendoza": 0.3
     },
     "edades": {
-     "25-34": 22.0,
-     "65+": 17.3,
+     "25-34": 22.2,
      "35-44": 17.0,
+     "65+": 17.0,
      "45-54": 15.6,
-     "55-64": 14.7,
-     "18-24": 13.4,
+     "55-64": 14.6,
+     "18-24": 13.6,
      "Unknown": 0.0
     },
     "genero": {
-     "male": 55.6,
-     "female": 44.0,
+     "male": 55.5,
+     "female": 44.1,
      "unknown": 0.4
     },
     "plataformas": {
-     "instagram": 341,
-     "facebook": 284,
+     "instagram": 342,
+     "facebook": 288,
      "threads": 8,
      "audience_network": 1
     },
     "paginas": {
-     "Alberto Weretilneck": 362
+     "Alberto Weretilneck": 366
     },
     "avisos": [
      {
@@ -265,18 +270,18 @@
     "n": 58,
     "activos": 1,
     "gasto": [
-     855200,
-     1028442
+     856700,
+     1029942
     ],
     "impresiones": [
-     511600,
-     648942
+     512600,
+     649942
     ],
     "moneda": "ARS",
     "regiones": {
      "Río Negro": 35.3,
-     "San Juan": 32.5,
-     "Buenos Aires": 13.8,
+     "San Juan": 32.7,
+     "Buenos Aires": 13.7,
      "Santa Fe": 9.8,
      "La Pampa": 4.0,
      "Córdoba": 0.8,
@@ -285,7 +290,7 @@
     },
     "edades": {
      "25-34": 22.3,
-     "35-44": 17.9,
+     "35-44": 18.0,
      "45-54": 16.4,
      "65+": 16.4,
      "55-64": 13.8,
@@ -293,7 +298,7 @@
      "Unknown": 0.0
     },
     "genero": {
-     "female": 49.8,
+     "female": 49.9,
      "male": 49.8,
      "unknown": 0.4
     },
