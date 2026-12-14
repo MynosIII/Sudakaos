@@ -1,6 +1,6 @@
 {
- "total_posts": 1482,
- "total_usd": 7.41,
+ "total_posts": 1622,
+ "total_usd": 8.11,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -37,6 +37,12 @@
    "usd": 2.1,
    "since_id": "2131509114085798260",
    "ultima": "2026-12-11T22:00:11Z"
+  },
+  "kicillof": {
+   "posts": 140,
+   "usd": 0.7,
+   "since_id": "2132472011247034641",
+   "ultima": "2026-12-14T13:46:35Z"
   }
  },
  "corridas": [
@@ -75,6 +81,12 @@
    "tablero": "milei",
    "posts": 420,
    "usd": 2.1
+  },
+  {
+   "fecha": "2026-12-14T13:46:35Z",
+   "tablero": "kicillof",
+   "posts": 140,
+   "usd": 0.7
   }
  ]
 }
