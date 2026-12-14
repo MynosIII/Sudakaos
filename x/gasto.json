@@ -1,6 +1,6 @@
 {
- "total_posts": 1622,
- "total_usd": 8.11,
+ "total_posts": 1698,
+ "total_usd": 8.49,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -43,6 +43,12 @@
    "usd": 0.7,
    "since_id": "2132472011247034641",
    "ultima": "2026-12-14T13:46:35Z"
+  },
+  "bianco": {
+   "posts": 76,
+   "usd": 0.38,
+   "since_id": "2132467531487089149",
+   "ultima": "2026-12-14T14:00:54Z"
   }
  },
  "corridas": [
@@ -87,6 +93,12 @@
    "tablero": "kicillof",
    "posts": 140,
    "usd": 0.7
+  },
+  {
+   "fecha": "2026-12-14T14:00:54Z",
+   "tablero": "bianco",
+   "posts": 76,
+   "usd": 0.38
   }
  ]
 }
