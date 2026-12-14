@@ -10,6 +10,7 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 | Alicia Kirchner | `44287190` | Unknown authorUnknown author | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Alicia_Kirchner_y_Wado_de_Pedro_02_(cropped).jpg |
 | Álvaro Zicarelli | `f0111bfd` | Instagram @alvarozicarelli | perfil público | https://www.instagram.com/alvarozicarelli/ |
 | Andrés Ibarra | `8cb08791` | Andres Ibarra | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Foto_de_Andres_Ibarra.jpg |
+| Andrés Larroque | `ed10221d` | Agussmina13 | CC0 | https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Larroque.jpg |
 | Andrés Velásquez | `ed2054a6` | Bolivarian Government of Venezuela | Public domain | https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Vel%C3%A1squez.png |
 | Ariel Sujarchuk | `eb122fa2` | GestionAplicada | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ariel_Sujarchuk.jpg |
 | Axel Kicillof | `80316a5a` | Fotografía oficial de la Presidencia de Colombia | Public domain | https://commons.wikimedia.org/wiki/File:20260417_Barcelona_Reuni%C3%B3n_Petro_Kicillof_1_(cropped).jpg |
@@ -66,6 +67,7 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 | Juan Román Riquelme | `3bb5c26a` | Fobaledit | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Juan-Roman-Riquelme-presidente-de-Boca-Juniors.webp |
 | Juan Schiaretti | `e54745a1` | Unknown authorUnknown author | CC BY-SA 2.5 ar | https://commons.wikimedia.org/wiki/File:XV_Reuni%C3%B3n_Institucional_de_la_Regi%C3%B3n_Centro_-_02_(cropped).jpg |
 | Julia Strada | `2d82a1e7` | Cámara de Diputados de la Nación Argentina | Public domain | https://commons.wikimedia.org/wiki/File:Julia_Strada_Diputada_Nacional_2023.png |
+| Julio Alak | `f6a63e5d` | FranPrince | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Julio_Alak_2021_(cropped).jpg |
 | Karina Milei | `f909be45` | [argentina.gob.ar Gobierno argentino] | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Karina_Milei.jpg |
 | Leandro Paredes | `1e0261f6` | Bryan Berlin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Leandro_Paredes_Argentina_v_Egypt_7_July_2026-048.jpg |
 | Leandro Santoro | `ab81060c` | Pboffi | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Santoro54372_(cropped).jpg |
@@ -129,12 +131,14 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 | Verónica Magario | `eb7016fa` | Embajada de EEUU en Argentina | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Marc_Stanley_y_Ver%C3%B3nica_Magario_(cropped).jpg |
 | Víctor Clark | `49e72bc3` | Instagram @vclarkb | perfil público | https://www.instagram.com/vclarkb/ |
 | Victoria Villarruel | `348f8da6` | Senado Argentina | Public domain | https://commons.wikimedia.org/wiki/File:Victoria_Villarruel_Abril_2025_(cropped).jpg |
+| Wado de Pedro | `96beeac1` | Patrick Haar | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Eduardo_de_Pedro_2019.jpg |
 | Walter Klix | `6a44cc1c` | Instagram @klixwalter | perfil público | https://www.instagram.com/klixwalter/ |
 
 ## Sin foto
 
 - Andrés Barresi
 - Aníbal Tortoriello
+- Carlos Bianco
 - Carlos Espínola
 - Carlos Soria (h)
 - Claudio Polich
@@ -158,6 +162,7 @@ Generado por `fotos/bajar.py`. Fotos de Wikimedia Commons (licencia libre, se re
 - Luis Manuel Piña
 - Marcial Peralta
 - Pablo González
+- Pablo López
 - Roberto Sánchez
 - Rodrigo Aybar
 - Santiago López Medrano
