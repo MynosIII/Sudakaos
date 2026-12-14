@@ -10,8 +10,9 @@ on:
         type: boolean
         default: false
   # 09:05 UTC = 06:05 ART: después de "Dirigentes monitor", con el cupo de YouTube recién reiniciado
-  schedule:
-    - cron: '5 9 * * *'
+  # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
+  # schedule:
+  #   - cron: '5 9 * * *'
   push:
     paths:
       - 'brujula/listener/*.py'

@@ -3,8 +3,9 @@ name: Trump monitor
 on:
   workflow_dispatch:
   # 08:05 UTC = 05:05 ART: right after the YouTube quota resets, before the other boards use the shared keys
-  schedule:
-    - cron: '5 8 * * *'
+  # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
+  # schedule:
+  #   - cron: '5 8 * * *'
   push:
     paths:
       - 'trump/*.py'

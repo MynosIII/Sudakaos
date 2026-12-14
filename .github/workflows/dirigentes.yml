@@ -102,15 +102,29 @@ jobs:
             dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
           restore-keys: dirigentes4-store-
+      - name: Restore store (tableros 2026-12-14)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            dirigentes/kicillof/.store
+            dirigentes/bianco/.store
+            dirigentes/larreta/.store
+          key: dirigentes5-store-${{ github.run_id }}
+          restore-keys: dirigentes5-store-
       - name: Collect and analyze
         env:
           SOLO: ${{ inputs.tablero }}
           EVENTO: ${{ github.event_name }}
           ANTES: ${{ github.event.before }}
         run: |
-          TODOS="pagano casielles braillard clark raverta otermin rehl ramos avila akirchner zicarelli presto danann letcher strada mpassaglia spassaglia milei"
+          TODOS="pagano casielles braillard clark raverta otermin rehl ramos avila akirchner zicarelli presto danann letcher strada mpassaglia spassaglia milei kicillof bianco larreta"
           LISTA="$TODOS"
           # A mano con un tablero, o un push que cambia configs sin tocar el código de recolección: correr solo esos (cuida el cupo de YouTube)
+          # Corrida diaria y pushes de código: solo los tableros de activos.json (Matías 2026-12-14: no actualizar más el resto).
+          # Los demás se corren solo a mano, con el input tablero.
+          if [ "$EVENTO" != workflow_dispatch ] && [ -f activos.json ]; then
+            LISTA=$(python -c "import json;print(' '.join(json.load(open('activos.json'))['tableros']))")
+          fi
           if [ -n "$SOLO" ]; then
             case "$SOLO" in *[!a-z]*) echo "tablero inválido"; exit 1;; esac
             LISTA="$SOLO"
@@ -119,7 +133,7 @@ jobs:
             case "$ANTES" in ''|0000000000000000000000000000000000000000) ANTES="$GITHUB_SHA~1";; esac
             CAMBIOS=$(git diff --name-only "$ANTES" "$GITHUB_SHA" 2>/dev/null || true)
             CFG=$(echo "$CAMBIOS" | sed -n 's#^dirigentes/\([a-z]*\)/config.json$#\1#p' | tr '\n' ' ')
-            if [ -n "$CFG" ] && ! echo "$CAMBIOS" | grep -q '^dirigentes/[a-z_]*\.py$\|^x/'; then
+            if [ -n "$CFG" ] && ! echo "$CAMBIOS" | grep -q '^dirigentes/[a-z_]*\.py$\|^x/[a-z_]*\.py$\|^x/config\.json$'; then
               LISTA="$CFG"
             fi
           fi
@@ -173,6 +187,15 @@ jobs:
             dirigentes/spassaglia/.store
             dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
+      - name: Save store (tableros 2026-12-14)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            dirigentes/kicillof/.store
+            dirigentes/bianco/.store
+            dirigentes/larreta/.store
+          key: dirigentes5-store-${{ github.run_id }}
       - name: Commit aggregates
         run: |
           git config user.name 'github-actions[bot]'

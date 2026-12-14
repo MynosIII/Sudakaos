@@ -1,0 +1,770 @@
+{
+ "nombre": "Monitor Horacio Rodríguez Larreta",
+ "slug": "larreta",
+ "color": "#f2b705",
+ "distrito": "Ciudad de Buenos Aires",
+ "perfil": {
+  "nombre": "Horacio Rodríguez Larreta",
+  "corto": "Larreta",
+  "cargo": "Legislador porteño (Volvamos Buenos Aires), ex jefe de Gobierno",
+  "resumen": "Jefe de Gobierno porteño entre 2015 y 2023, se fue del PRO, entró a la Legislatura en 2025 con su lista Volvamos Buenos Aires y anunció que va por la Jefatura de Gobierno en 2027 dentro de un «frente amplio» para «frenar a la extrema derecha», sin descartar acuerdos con el peronismo. Compite contra Jorge Macri (que busca el apoyo de LLA), el candidato de La Libertad Avanza y el peronismo porteño. DC Consultores (nov.) mide a Jorge Macri en 33,8% y a LLA y PRO empatados como espacios (29,9% y 28,3%).",
+  "objetivo": "Volver a ser jefe de Gobierno porteño en 2027 desde fuera del PRO, armando un frente amplio que le gane a Jorge Macri y a LLA.",
+  "fuentes": [
+   "https://www.iprofesional.com/politica/467679-larreta-acuerdo-peronismo-interna-cambia-futuro-politico-ciudad",
+   "https://www.eldestapeweb.com/politica/encuesta-elecciones-caba-2027-empate-tecnico-sorpresiva-respuesta-portenos-jorge-macri-2026113152952",
+   "https://www.lanacion.com.ar/politica/horacio-rodriguez-larreta-anuncio-que-competira-en-2027-para-volver-a-ser-jefe-de-gobierno-de-caba-nid17032026/",
+   "https://seccionciudad.com.ar/2026/05/02/larreta-anuncio-que-sera-candidato-a-jefe-de-gobierno-dentro-de-un-frente-amplio/"
+  ],
+  "peso": {
+   "competencia": 50,
+   "opinion": 50,
+   "porque": "Tiene que sacarle votos a Jorge Macri y a LLA en el mismo electorado porteño, y eso solo pasa si la gente vuelve a asociarlo con la gestión y no con la derrota de 2023."
+  }
+ },
+ "focos": [
+  "Horacio Rodríguez Larreta"
+ ],
+ "rivales": [
+  "Jorge Macri",
+  "Patricia Bullrich",
+  "Leandro Santoro",
+  "Martín Lousteau"
+ ],
+ "co_clave": [
+  "Mauricio Macri",
+  "Javier Milei",
+  "Karina Milei",
+  "Pilar Ramírez"
+ ],
+ "window_days": 365,
+ "conversacion_dias": 90,
+ "eleccion": "2027-10-24",
+ "eleccion_nota": "Fecha de referencia: elecciones porteñas de 2027 (Jefatura de Gobierno).",
+ "tema_elecciones": "Elecciones 2027 y Jefatura de Gobierno",
+ "titulo_elecciones": "Titulares sobre la elección porteña de 2027",
+ "figuras": {
+  "Horacio Rodríguez Larreta": {
+   "alias": [
+    "horacio rodríguez larreta",
+    "horacio rodriguez larreta",
+    "rodríguez larreta",
+    "rodriguez larreta",
+    "larreta",
+    "@horaciorlarreta"
+   ],
+   "bando": "Volvamos Buenos Aires",
+   "cargo": "Legislador porteño, ex jefe de Gobierno",
+   "wiki": [
+    "Horacio Rodríguez Larreta"
+   ],
+   "trends": "Larreta",
+   "foco": true
+  },
+  "Jorge Macri": {
+   "alias": [
+    "jorge macri",
+    "jefe de gobierno porteño"
+   ],
+   "bando": "PRO",
+   "cargo": "Jefe de Gobierno porteño",
+   "wiki": [
+    "Jorge Macri"
+   ],
+   "trends": "Jorge Macri"
+  },
+  "Patricia Bullrich": {
+   "alias": [
+    "patricia bullrich",
+    "bullrich"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Senadora nacional",
+   "wiki": [
+    "Patricia Bullrich"
+   ],
+   "trends": "Bullrich"
+  },
+  "Leandro Santoro": {
+   "alias": [
+    "leandro santoro",
+    "santoro"
+   ],
+   "bando": "Peronismo",
+   "cargo": "Diputado nacional",
+   "wiki": [
+    "Leandro Santoro"
+   ],
+   "trends": "Santoro"
+  },
+  "Martín Lousteau": {
+   "alias": [
+    "martín lousteau",
+    "martin lousteau",
+    "lousteau"
+   ],
+   "bando": "UCR / Evolución",
+   "cargo": "Diputado nacional",
+   "wiki": [
+    "Martín Lousteau"
+   ],
+   "trends": "Lousteau"
+  },
+  "Mauricio Macri": {
+   "alias": [
+    "mauricio macri"
+   ],
+   "bando": "PRO",
+   "cargo": "Ex presidente, jefe del PRO",
+   "wiki": [
+    "Mauricio Macri"
+   ]
+  },
+  "Javier Milei": {
+   "alias": [
+    "javier milei",
+    "milei",
+    "@jmilei",
+    "presidente milei"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Presidente",
+   "wiki": [
+    "Javier Milei"
+   ],
+   "trends": "Milei"
+  },
+  "Karina Milei": {
+   "alias": [
+    "karina milei",
+    "karina",
+    "el jefe"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Secretaria General de la Presidencia",
+   "wiki": [
+    "Karina Milei"
+   ],
+   "alias_contexto": [
+    "karina",
+    "el jefe"
+   ]
+  },
+  "Pilar Ramírez": {
+   "alias": [
+    "pilar ramírez",
+    "pilar ramirez"
+   ],
+   "bando": "La Libertad Avanza",
+   "cargo": "Legisladora porteña, jefa de LLA en la Ciudad",
+   "wiki": [
+    "Pilar Ramírez (política)",
+    "Pilar Ramírez"
+   ]
+  }
+ },
+ "obj_fig": {
+  "larreta": "Larreta",
+  "jorgemacri": "Jorge Macri",
+  "bullrich": "Bullrich",
+  "santoro": "Santoro",
+  "lousteau": "Lousteau",
+  "macri": "Mauricio Macri",
+  "milei": "Milei",
+  "karina": "Karina Milei",
+  "pilar": "Pilar Ramírez"
+ },
+ "mapa_poder": {
+  "metodo": "Codificación editorial inicial, a revisar con el cliente. Eje horizontal: 0 = peronismo, 100 = LLA. Eje vertical: peso propio en la carrera porteña de 2027.",
+  "eje_x": "← peronismo · · · centro · · · PRO · · · LLA →",
+  "anot": [
+   [
+    8,
+    "PERONISMO",
+    "#5fb3c9"
+   ],
+   [
+    45,
+    "CENTRO",
+    "#f2b705"
+   ],
+   [
+    70,
+    "PRO",
+    "#ffd34d"
+   ],
+   [
+    94,
+    "LLA",
+    "#9085e9"
+   ]
+  ],
+  "puntos": {
+   "Horacio Rodríguez Larreta": {
+    "alineamiento": 45,
+    "peso": 35,
+    "nota": "Legislador; va por un frente amplio sin el PRO."
+   },
+   "Jorge Macri": {
+    "alineamiento": 72,
+    "peso": 80,
+    "nota": "Jefe de Gobierno; 33,8% en DC Consultores, busca el apoyo de LLA."
+   },
+   "Patricia Bullrich": {
+    "alineamiento": 90,
+    "peso": 70,
+    "nota": "La figura de LLA mejor medida en la Ciudad (49% de imagen positiva)."
+   },
+   "Leandro Santoro": {
+    "alineamiento": 12,
+    "peso": 50,
+    "nota": "Peronismo porteño; el espacio mide 13,7%."
+   },
+   "Martín Lousteau": {
+    "alineamiento": 40,
+    "peso": 30,
+    "nota": "También propone una alianza amplia; compite por el mismo centro."
+   },
+   "Mauricio Macri": {
+    "alineamiento": 70,
+    "peso": 50,
+    "nota": "Jefe del PRO; Larreta rompió con él."
+   },
+   "Pilar Ramírez": {
+    "alineamiento": 95,
+    "peso": 35,
+    "nota": "Arma LLA en la Ciudad con Karina Milei."
+   }
+  }
+ },
+ "intenciones": {
+  "quiere": [
+   "queremos",
+   "quiero",
+   "hay que",
+   "necesitamos",
+   "necesita",
+   "necesitan",
+   "hace falta",
+   "falta de",
+   "que se vaya",
+   "que se vayan",
+   "se tiene que ir",
+   "que renuncie",
+   "fuera",
+   "pedimos",
+   "exigimos",
+   "reclamamos",
+   "que pongan",
+   "que arreglen",
+   "que paguen",
+   "aumento",
+   "trabajo genuino",
+   "que vuelva",
+   "que gobierne",
+   "que se presente",
+   "candidato ya",
+   "que investiguen",
+   "que expliquen",
+   "que devuelvan"
+  ],
+  "espera": [
+   "ojalá",
+   "ojala",
+   "espero",
+   "esperamos",
+   "a ver si",
+   "tengo fe",
+   "fe en",
+   "confío",
+   "confio",
+   "confiamos",
+   "se viene",
+   "se vienen",
+   "en 2027",
+   "el año que viene",
+   "vamos a ganar",
+   "vamos a volver",
+   "volver a gobernar",
+   "recuperar la provincia",
+   "ilusión",
+   "ilusion",
+   "esperanza",
+   "sueño",
+   "próximo gobierno",
+   "proximo gobierno",
+   "que gane",
+   "ojalá sea",
+   "ojala sea"
+  ],
+  "critica": [
+   "vergüenza",
+   "verguenza",
+   "desastre",
+   "fracaso",
+   "horrible",
+   "inútil",
+   "inutil",
+   "no sabe",
+   "no saben",
+   "mediocre",
+   "culpa",
+   "culpable",
+   "pésimo",
+   "pesimo",
+   "un asco",
+   "basta",
+   "lamentable",
+   "patético",
+   "patetico",
+   "ridículo",
+   "ridiculo",
+   "nefasto",
+   "incapaz",
+   "chanta",
+   "mentiroso",
+   "mentira",
+   "se robó",
+   "se robo",
+   "chorro",
+   "chorros",
+   "ladrón",
+   "ladron",
+   "corrupto",
+   "corruptos",
+   "corrupción",
+   "corrupcion",
+   "kukas",
+   "kuka",
+   "caradura",
+   "decepción",
+   "decepcion",
+   "hipócrita",
+   "hipocrita",
+   "traidor",
+   "oportunista",
+   "cínico",
+   "cinico",
+   "peor",
+   "fundieron",
+   "destruyeron",
+   "nunca más",
+   "nunca mas"
+  ],
+  "apoya": [
+   "gracias",
+   "excelente",
+   "bien ahí",
+   "bien ahi",
+   "acierto",
+   "felicitaciones",
+   "bravo",
+   "aplausos",
+   "el mejor",
+   "impecable",
+   "lo banco",
+   "bancamos",
+   "todos con",
+   "gran persona",
+   "gran tipo",
+   "un lujo",
+   "coherente",
+   "honesto",
+   "buena gestión",
+   "buena gestion",
+   "orgullo",
+   "genio",
+   "capo",
+   "querido",
+   "sí se puede",
+   "si se puede",
+   "mi voto",
+   "tiene mi voto",
+   "lo voto",
+   "la voto",
+   "valiente",
+   "la única",
+   "la unica",
+   "el único",
+   "el unico",
+   "gran trabajo",
+   "buen trabajo",
+   "tiene razón",
+   "tiene razon",
+   "dice la verdad"
+  ]
+ },
+ "temas": {
+  "Seguridad y orden": [
+   "seguridad",
+   "inseguridad",
+   "robo",
+   "delito",
+   "policía",
+   "policia",
+   "cuidacoches",
+   "trapitos",
+   "manteros",
+   "muro",
+   "general paz"
+  ],
+  "Limpieza, espacio público y basura": [
+   "limpieza",
+   "basura",
+   "sucia",
+   "sucio",
+   "ratas",
+   "espacio público",
+   "espacio publico",
+   "veredas",
+   "baches",
+   "plazas"
+  ],
+  "Transporte y movilidad": [
+   "subte",
+   "colectivo",
+   "colectivos",
+   "sarmiento",
+   "tren",
+   "bicisenda",
+   "ciclovías",
+   "ciclovias",
+   "metrobus",
+   "tránsito",
+   "transito",
+   "movilidad"
+  ],
+  "Vivienda y alquileres": [
+   "alquiler",
+   "alquileres",
+   "vivienda",
+   "viviendas",
+   "inquilinos",
+   "situación de calle",
+   "situacion de calle"
+  ],
+  "Educación y salud": [
+   "escuelas",
+   "docentes",
+   "educación",
+   "educacion",
+   "hospital",
+   "hospitales",
+   "salud",
+   "clases presenciales"
+  ],
+  "Obras y gestión": [
+   "obra",
+   "obras",
+   "gestión",
+   "gestion",
+   "paseo del bajo",
+   "boti",
+   "tecnología",
+   "tecnologia",
+   "infraestructura"
+  ],
+  "Alianzas y peronismo": [
+   "frente amplio",
+   "peronismo",
+   "acuerdo",
+   "alianza",
+   "lula",
+   "alckmin",
+   "kirchnerismo",
+   "santoro",
+   "lousteau"
+  ],
+  "Ruptura con el PRO y los Macri": [
+   "pro",
+   "macri",
+   "jorge macri",
+   "mauricio",
+   "traidor",
+   "ruptura",
+   "internas",
+   "primo"
+  ],
+  "Elecciones 2027 y Jefatura de Gobierno": [
+   "2027",
+   "jefe de gobierno",
+   "jefatura",
+   "candidato",
+   "encuesta",
+   "elecciones",
+   "volvamos buenos aires",
+   "volver"
+  ]
+ },
+ "narrativas": {
+  "Volver a la gestión": [
+   "volver",
+   "gestión",
+   "gestion",
+   "obras",
+   "cuando estaba larreta",
+   "extraño",
+   "extrano",
+   "mejor jefe",
+   "la ciudad estaba mejor"
+  ],
+  "Tibio / panqueque": [
+   "tibio",
+   "tibieza",
+   "panqueque",
+   "palomo",
+   "palomas",
+   "blando",
+   "ni chicha ni limonada"
+  ],
+  "Traidor al PRO / socio del peronismo": [
+   "traidor",
+   "kirchnerista",
+   "peronista",
+   "se pasó",
+   "se paso",
+   "socio de",
+   "con los k",
+   "kuka"
+  ],
+  "Frenar a la extrema derecha": [
+   "extrema derecha",
+   "ultraderecha",
+   "milei",
+   "libertarios",
+   "frenar"
+  ],
+  "La derrota de 2023": [
+   "perdió",
+   "perdio",
+   "bullrich le ganó",
+   "bullrich le gano",
+   "2023",
+   "fracaso",
+   "derrota",
+   "acabado"
+  ]
+ },
+ "positivo": [
+  "gracias",
+  "excelente",
+  "bien hecho",
+  "muy bien",
+  "felicit",
+  "impecable",
+  "genial",
+  "bravo",
+  "gran gestión",
+  "gran gestion",
+  "el mejor",
+  "volvé",
+  "volve",
+  "extraño",
+  "extrano",
+  "prolijo",
+  "gestión",
+  "gestion",
+  "obras"
+ ],
+ "negativo": [
+  "vergüenza",
+  "verguenza",
+  "desastre",
+  "fracaso",
+  "inútil",
+  "inutil",
+  "mentiroso",
+  "chorro",
+  "corrupto",
+  "mediocre",
+  "basta",
+  "patético",
+  "patetico",
+  "horrible",
+  "peor",
+  "nefasto",
+  "traidor",
+  "panquequ",
+  "chanta",
+  "caradura",
+  "tibio",
+  "panqueque",
+  "palomo",
+  "kuka",
+  "kirchnerista",
+  "acabado"
+ ],
+ "contexto": [
+  "larreta",
+  "jefe de gobierno",
+  "ciudad",
+  "porteño",
+  "porteños",
+  "porteña",
+  "caba",
+  "legislatura porteña",
+  "buenos aires",
+  "volvamos buenos aires"
+ ],
+ "excluir_frases": [],
+ "excluir_textos": [
+  "raverta",
+  "otermin",
+  "otermín",
+  "rehl",
+  "letcher",
+  "strada",
+  "moreira",
+  "zicarelli",
+  "casielles",
+  "pagano",
+  "braillard",
+  "passaglia",
+  "el presto",
+  "danann",
+  "emilia soria",
+  "clark",
+  "riquelme",
+  "grasso",
+  "molina",
+  "lanús",
+  "lanus",
+  "alicia kirchner",
+  "ávila",
+  "avila",
+  "juan ramos"
+ ],
+ "medios_locales": [],
+ "sitios_locales": [],
+ "rss": [
+  {
+   "name": "Sección Ciudad",
+   "url": "https://seccionciudad.com.ar/feed/",
+   "local": true
+  },
+  {
+   "name": "Noticias Urbanas",
+   "url": "https://noticiasurbanas.com.ar/feed/",
+   "local": true
+  },
+  {
+   "name": "Letra P",
+   "url": "https://www.letrap.com.ar/rss/home.xml"
+  },
+  {
+   "name": "Página/12",
+   "url": "https://www.pagina12.com.ar/rss/portada"
+  },
+  {
+   "name": "Infobae",
+   "url": "https://www.infobae.com/arc/outboundfeeds/rss/"
+  },
+  {
+   "name": "Clarín",
+   "url": "https://www.clarin.com/rss/politica/"
+  },
+  {
+   "name": "Perfil",
+   "url": "https://www.perfil.com/feed/politica"
+  },
+  {
+   "name": "La Política Online",
+   "url": "https://www.lapoliticaonline.com/rss/"
+  },
+  {
+   "name": "El Destape",
+   "url": "https://www.eldestapeweb.com/rss/"
+  },
+  {
+   "name": "Ámbito",
+   "url": "https://www.ambito.com/rss/pages/economia.xml"
+  },
+  {
+   "name": "La Nación",
+   "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "name": "El Cronista",
+   "url": "https://www.cronista.com/files/rss/politica.xml"
+  }
+ ],
+ "google_news": {
+  "queries": [
+   "\"Rodríguez Larreta\"",
+   "\"Larreta\" 2027",
+   "\"Larreta\" Jorge Macri",
+   "\"Larreta\" Legislatura porteña",
+   "\"Larreta\" frente amplio",
+   "\"Larreta\" encuesta Ciudad",
+   "elecciones porteñas 2027 encuesta"
+  ],
+  "sites": [
+   "ambito.com",
+   "c5n.com",
+   "clarin.com",
+   "cronista.com",
+   "eldestapeweb.com",
+   "elintransigente.com",
+   "infobae.com",
+   "lanacion.com.ar",
+   "lapoliticaonline.com",
+   "lavoz.com.ar",
+   "letrap.com.ar",
+   "mdzol.com",
+   "noticiasurbanas.com.ar",
+   "pagina12.com.ar",
+   "parlamentario.com",
+   "perfil.com",
+   "seccionciudad.com.ar",
+   "tiempoar.com.ar",
+   "tn.com.ar"
+  ],
+  "site_terms": [
+   "Larreta"
+  ]
+ },
+ "youtube": {
+  "region": "AR",
+  "language": "es",
+  "videos_per_query": 6,
+  "comments_per_video": 100,
+  "queries": [
+   "Horacio Rodríguez Larreta entrevista",
+   "Larreta 2027 jefe de gobierno",
+   "Larreta Jorge Macri",
+   "Larreta Legislatura porteña",
+   "Larreta frente amplio"
+  ],
+  "contexto": [
+   "larreta",
+   "horacio",
+   "ciudad",
+   "porteño",
+   "jefe de gobierno",
+   "caba"
+  ],
+  "excluir": []
+ },
+ "trends": {
+  "terminos": [
+   "Rodríguez Larreta",
+   "Jorge Macri",
+   "Leandro Santoro"
+  ],
+  "geos": {
+   "AR-C": "Ciudad de Buenos Aires",
+   "AR": "Argentina"
+  },
+  "geo_local": "AR-C"
+ },
+ "wiki_provincia": [
+  "Buenos Aires"
+ ],
+ "stop_extra": [
+  "larreta",
+  "horacio",
+  "rodríguez",
+  "rodriguez",
+  "ciudad"
+ ],
+ "textos_comentarios": "extracto"
+}

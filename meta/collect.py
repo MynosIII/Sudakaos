@@ -37,6 +37,29 @@ OUT = HERE / "data" / "meta.json"
 ART = timezone(timedelta(hours=-3))
 TOKEN = os.environ.get("META_TOKEN", "").strip()
 IG_USER = os.environ.get("META_IG_USER_ID", "").strip()
+
+
+def activos():
+    """Tableros que se siguen actualizando (activos.json en la raíz). None = todos (o META_TODOS=1)."""
+    if os.environ.get("META_TODOS") == "1":
+        return None
+    try:
+        return json.loads((HERE.parent / "activos.json").read_text(encoding="utf8"))["tableros"]
+    except Exception:
+        return None
+
+
+def nombres_activos(act):
+    """Foco y competencia de los tableros activos: las únicas figuras que se consultan a Meta."""
+    out = set()
+    for slug in act:
+        base = HERE.parent / slug if "/" in slug else HERE.parent / "dirigentes" / slug
+        try:
+            tc = json.loads((base / "config.json").read_text(encoding="utf8"))
+        except Exception:
+            continue
+        out |= set(tc.get("focos", [])) | set(tc.get("rivales", []))
+    return out
 API = f"https://graph.facebook.com/{CFG.get('api_version', 'v21.0')}"
 DIAS = ["lun", "mar", "mié", "jue", "vie", "sáb", "dom"]
 STOP = set("""de la el en y a los las del que con por para un una se su sus al es lo como más mas
@@ -267,7 +290,12 @@ def main():
     diag = diagnostico()
     print("Diagnóstico:", json.dumps(diag, ensure_ascii=False))
     out, ads_err = [], None
+    act = activos()
+    vivos = nombres_activos(act) if act is not None else None
     for d in CFG["dirigentes"]:
+        if vivos is not None and d["name"] not in vivos and d["name"] in old:
+            out.append(old[d["name"]])  # tablero pausado: se mantiene el último dato, sin gastar llamadas
+            continue
         row = {k: d.get(k) for k in ("name", "grupo", "espacio", "distrito")}
         bd, media, err = instagram(d.get("ig", []), CFG.get("media_limit", 60))
         hist = (old.get(d["name"], {}).get("historia") or [])[-120:]
@@ -304,7 +332,10 @@ def pauta_tableros(now, cache):
     Escribe dirigentes/<slug>/data/meta.json para cada slug de "tableros_dirigentes" (meta/config.json)."""
     root = HERE.parent / "dirigentes"
     days = CFG.get("ads_days", 90)
+    act = activos()
     for slug in CFG.get("tableros_dirigentes", []):
+        if act is not None and slug not in act:
+            continue  # tablero pausado (activos.json)
         try:
             base = HERE.parent / slug if "/" in slug else root / slug  # "roca/tablero": formato único de otro módulo
             tcfg = json.loads((base / "config.json").read_text(encoding="utf8"))

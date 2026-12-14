@@ -2,8 +2,9 @@ name: Massa Galmarini monitor
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '50 11 * * *'
+  # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
+  # schedule:
+  #   - cron: '50 11 * * *'
   # Primera corrida (y cada vez que cambia el código o la configuración) en cualquier rama
   push:
     paths:

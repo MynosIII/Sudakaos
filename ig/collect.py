@@ -29,6 +29,9 @@ meta = importlib.util.module_from_spec(_spec)  # meta/collect.py: get(), token y
 _spec.loader.exec_module(meta)
 
 CFG = json.loads((HERE / "config.json").read_text(encoding="utf8"))
+_ACT = meta.activos()
+if _ACT is not None:  # solo los tableros que se siguen actualizando (activos.json); los demás quedan con su último reporte
+    CFG["tableros"] = {k: v for k, v in CFG["tableros"].items() if k.removeprefix("dirigentes-") in _ACT}
 STORE = HERE / "store"
 OUT = HERE / "data"
 ART = timezone(timedelta(hours=-3))

@@ -6,8 +6,9 @@ on:
     paths:
       - 'sanisidro/tablero/config.json'
       - '.github/workflows/sanisidro.yml'
-  schedule:
-    - cron: '10 11 * * *'
+  # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
+  # schedule:
+  #   - cron: '10 11 * * *'
 
 permissions:
   contents: write

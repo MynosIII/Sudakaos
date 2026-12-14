@@ -1,0 +1,123 @@
+{
+ "_nota": "Pauta política en Google por tablero. En Argentina Google verifica partidos y alianzas, no personas: cada 'espacio' junta anunciantes por nombre (regex 'patron', 'excluir' opcional) y lista las figuras que representa. 'propio': el espacio de la figura del tablero.",
+ "tableros": {
+  "kicillof": {
+   "nota": "Kicillof pauta a través de Fuerza Patria / Unión por la Patria (provincia y nación). Su Movimiento Derecho al Futuro no figura como anunciante verificado.",
+   "espacios": [
+    {
+     "nombre": "Fuerza Patria / Unión por la Patria",
+     "figuras": [
+      "Axel Kicillof"
+     ],
+     "propio": true,
+     "patron": "fuerza patria|uni[oó]n por la patria",
+     "excluir": "salta|r[ií]o negro|505|capital federal|caba"
+    },
+    {
+     "nombre": "La Libertad Avanza",
+     "figuras": [
+      "Javier Milei"
+     ],
+     "patron": "libertad avanza"
+    },
+    {
+     "nombre": "Frente Renovador",
+     "figuras": [
+      "Sergio Massa"
+     ],
+     "patron": "frente renovador"
+    },
+    {
+     "nombre": "Provincias Unidas",
+     "figuras": [
+      "Maximiliano Pullaro"
+     ],
+     "patron": "provincias unidas|unidos para cambiar santa fe"
+    },
+    {
+     "nombre": "Frente de Izquierda",
+     "figuras": [
+      "Myriam Bregman"
+     ],
+     "patron": "frente de izquierda|trabajadores por el socialismo"
+    }
+   ]
+  },
+  "bianco": {
+   "nota": "En la provincia el peronismo pauta como Fuerza Patria PBA (antes Unión por la Patria PBA): es el mismo sello para Bianco y para los demás aspirantes peronistas a la gobernación.",
+   "espacios": [
+    {
+     "nombre": "Fuerza Patria PBA",
+     "figuras": [
+      "Carlos Bianco",
+      "Gabriel Katopodis",
+      "Wado de Pedro",
+      "Julio Alak"
+     ],
+     "propio": true,
+     "patron": "fuerza patria pba|fuerza patria.*buenos aires|uni[oó]n por la patria de la provincia de buenos aires"
+    },
+    {
+     "nombre": "La Libertad Avanza · PBA",
+     "figuras": [
+      "Diego Santilli"
+     ],
+     "patron": "libertad avanza.*(bs\\.? ?as|buenos aires)"
+    },
+    {
+     "nombre": "Frente Renovador",
+     "figuras": [
+      "Sergio Massa"
+     ],
+     "patron": "frente renovador"
+    },
+    {
+     "nombre": "Somos Buenos Aires / Provincias Unidas",
+     "figuras": [],
+     "patron": "somos buenos aires|provincias unidas.*buenos aires"
+    }
+   ]
+  },
+  "larreta": {
+   "nota": "En la Ciudad cada lista pautó con su propio sello en 2025: Larreta con Volvamos Buenos Aires, Jorge Macri con Buenos Aires Primero, el peronismo con Es Ahora Buenos Aires.",
+   "espacios": [
+    {
+     "nombre": "Volvamos Buenos Aires",
+     "figuras": [
+      "Horacio Rodríguez Larreta"
+     ],
+     "propio": true,
+     "patron": "volvamos buenos aires"
+    },
+    {
+     "nombre": "Buenos Aires Primero (PRO)",
+     "figuras": [
+      "Jorge Macri"
+     ],
+     "patron": "buenos aires primero|juntos por el cambio distrito capital"
+    },
+    {
+     "nombre": "La Libertad Avanza · CABA",
+     "figuras": [
+      "Patricia Bullrich"
+     ],
+     "patron": "libertad avanza.*(caba|capital)"
+    },
+    {
+     "nombre": "Es Ahora Buenos Aires / Fuerza Patria CABA",
+     "figuras": [
+      "Leandro Santoro"
+     ],
+     "patron": "es ahora buenos aires|es ahora a\\. ?p|fuerza patria capital|uni[oó]n por la patria caba"
+    },
+    {
+     "nombre": "Evolución / UCR Capital",
+     "figuras": [
+      "Martín Lousteau"
+     ],
+     "patron": "^evoluci[oó]n( |$)|radical.*(capital|caba)"
+    }
+   ]
+  }
+ }
+}
