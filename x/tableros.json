@@ -29,5 +29,26 @@
   "max_posts_por_corrida": 420,
   "tramos_dias": 7,
   "_nota": "Matías 2026-12-11 habilitó \"algo de crédito\": muestra de 60 posts por día en los últimos 7 días (420 posts ≈ USD 2,10). Solo corrida manual."
+ },
+ "kicillof": {
+  "query": "(Kicillof OR \"Axel Kicillof\" OR @Kicillofok) lang:es -is:retweet -is:nullcast",
+  "max_posts": 140,
+  "max_posts_por_corrida": 140,
+  "tramos_dias": 7,
+  "_nota": "Matías 2026-12-14: \"solo usá los créditos de API para nuevos\". Muestra repartida en 7 días; el saldo bajo el tope de x/config.json (USD 9,0) alcanzaba para ~310 posts entre los tres tableros nuevos. Solo corrida manual. 140 posts ≈ USD 0,70."
+ },
+ "larreta": {
+  "query": "(Larreta OR \"Rodríguez Larreta\" OR \"Rodriguez Larreta\" OR @horaciorlarreta) -is:retweet -is:nullcast",
+  "max_posts": 91,
+  "max_posts_por_corrida": 91,
+  "tramos_dias": 7,
+  "_nota": "Matías 2026-12-14: \"solo usá los créditos de API para nuevos\". Muestra repartida en 7 días; el saldo bajo el tope de x/config.json (USD 9,0) alcanzaba para ~310 posts entre los tres tableros nuevos. Solo corrida manual. 91 posts ≈ USD 0,46."
+ },
+ "bianco": {
+  "query": "(\"Carlos Bianco\" OR \"Carli Bianco\" OR \"ministro Bianco\" OR \"Bianco Kicillof\") -is:retweet -is:nullcast",
+  "max_posts": 77,
+  "max_posts_por_corrida": 77,
+  "tramos_dias": 7,
+  "_nota": "Matías 2026-12-14: \"solo usá los créditos de API para nuevos\". Muestra repartida en 7 días; el saldo bajo el tope de x/config.json (USD 9,0) alcanzaba para ~310 posts entre los tres tableros nuevos. Solo corrida manual. 77 posts ≈ USD 0,39."
  }
 }

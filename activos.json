@@ -1,0 +1,4 @@
+{
+ "_nota": "Matías 2026-12-14: \"No actualices más el resto y solo usá los créditos de API para nuevos\". Solo estos tableros se actualizan solos (dirigentes.yml, meta.yml, ig.yml, gads.yml). Los demás quedan publicados con su último dato y se pueden correr a mano (workflow con input tablero). Para reactivar uno, sumarlo acá o volver a poner el schedule en su workflow.",
+ "tableros": ["kicillof", "bianco", "larreta"]
+}

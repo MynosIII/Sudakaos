@@ -9,8 +9,9 @@ on:
         description: 'Intendentes a consultar en Google News en esta corrida'
         default: '350'
   # cada 4 horas; las autoridades se vuelven a bajar una vez por día (corrida de las 06:20 UTC) o si faltan
-  schedule:
-    - cron: '20 */4 * * *'
+  # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
+  # schedule:
+  #   - cron: '20 */4 * * *'
   push:
     branches: [main]
     paths:

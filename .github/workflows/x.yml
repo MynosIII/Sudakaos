@@ -91,6 +91,15 @@ jobs:
             dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
           restore-keys: dirigentes4-store-
+      - name: Restore store (tableros 2026-12-14)
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            dirigentes/kicillof/.store
+            dirigentes/bianco/.store
+            dirigentes/larreta/.store
+          key: dirigentes5-store-${{ github.run_id }}
+          restore-keys: dirigentes5-store-
       - name: Collect X and analyze
         run: |
           python dirigentes/collect.py "$TABLERO" --solo x
@@ -139,6 +148,15 @@ jobs:
             dirigentes/spassaglia/.store
             dirigentes/milei/.store
           key: dirigentes4-store-${{ github.run_id }}
+      - name: Save store (tableros 2026-12-14)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            dirigentes/kicillof/.store
+            dirigentes/bianco/.store
+            dirigentes/larreta/.store
+          key: dirigentes5-store-${{ github.run_id }}
       - name: Commit
         run: |
           git config user.name 'github-actions[bot]'
