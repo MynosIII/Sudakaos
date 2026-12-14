@@ -1,0 +1,429 @@
+{
+ "titulo": "Carlos Bianco · Informe de situación",
+ "nombre": "Carlos Bianco",
+ "fecha": "14 de diciembre de 2026",
+ "que_y_por_que": true,
+ "resumen": [
+  "**Carlos «Carli» Bianco** es el ministro de Gobierno y vocero de Kicillof, y desde el 2 de diciembre se anotó para la gobernación 2027 («ya sé dónde está la botonera»).",
+  "**A favor:** es la cara de los anuncios de la provincia todos los lunes, controla la agenda política del gabinete y tiene el respaldo del espacio que hoy lidera la oposición.",
+  "**En contra:** no figura en las encuestas de gobernador (Tres Punto Zero: Santilli 38%, Katopodis 19,4%, De Pedro 9,4%), en la conversación aparece como vocero y no como candidato, y no tiene una cuenta de Instagram profesional que el monitor pueda medir.",
+  "**Qué hacer:** dejar de ser solo el que anuncia y pasar a ser el que propone: recorrer el interior con una serie propia, ganar conocimiento antes que imagen, y no pelear la interna en público."
+ ],
+ "accionable_fecha": "datos al 14/12/2026",
+ "accionable": [
+  {
+   "que": "Lanzar una serie semanal propia («un municipio por semana») fuera de la conferencia de los lunes.",
+   "porque": "Hoy solo se lo ve como vocero; Katopodis le saca ventaja porque se lo asocia a obras en todos los municipios."
+  },
+  {
+   "que": "Pedir que lo midan: que el MDF encargue una encuesta de conocimiento con su nombre.",
+   "porque": "No aparece en ninguna lista de gobernador; sin dato de conocimiento no se puede medir si avanza."
+  },
+  {
+   "que": "Abrir (o profesionalizar) su cuenta de Instagram y TikTok y publicar 4 piezas por semana.",
+   "porque": "El monitor no encontró una cuenta profesional suya; Santilli, su rival real, sí la tiene."
+  },
+  {
+   "que": "Convertir la frase de la «botonera» en propuesta: qué botones toca primero.",
+   "porque": "Fue su frase más citada; si no le da contenido, la oposición la usa como soberbia."
+  },
+  {
+   "que": "Hablar de seguridad y salarios estatales con anuncios concretos y fechas.",
+   "porque": "Son los temas en los que él ya es la voz del gobierno (7% para seguridad, 6% para estatales en 2026)."
+  },
+  {
+   "que": "No contestar a La Cámpora ni a Massa: repetir «no vamos por afuera, vamos a competir».",
+   "porque": "El votante peronista premia la unidad; el que rompe pierde."
+  }
+ ],
+ "secciones": [
+  {
+   "titulo": "Lo que mide el monitor hoy",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "El monitor mide todos los días lo que se publica y se comenta sobre Bianco y su competencia real: Katopodis, De Pedro, Alak y Santilli."
+     ],
+     "porque": [
+      "Es la foto de hoy; las otras pestañas tienen el detalle con los textos de origen y su link."
+     ]
+    },
+    {
+     "t": "monitor"
+    },
+    {
+     "t": "p",
+     "x": "Fuentes: medios (RSS y Google Noticias), comentarios públicos de YouTube, Google Trends, Wikipedia, Instagram y pauta en Meta (API oficial), pauta política en Google (informe de transparencia) y una muestra de X (API paga, corrida manual)."
+    }
+   ]
+  },
+  {
+   "titulo": "1. Dónde está parado",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "Ministro de Gobierno desde 2023, vocero de Kicillof y aspirante declarado a la gobernación."
+     ],
+     "porque": [
+      "Tiene el cargo que más se ve del gabinete, pero todavía no un perfil de candidato."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "",
+      "Carlos Bianco"
+     ],
+     "filas": [
+      [
+       "Cargo",
+       "Ministro de Gobierno de la Provincia de Buenos Aires (desde diciembre de 2023); antes jefe de Asesores de Kicillof."
+      ],
+      [
+       "Candidatura",
+       "«¿Quién no quiere ser gobernador? Ya sé cómo funciona una provincia, dónde está la botonera» (Gelatina, 2/12). Descartó ir por fuera del peronismo: el MDF tendrá candidato en las PASO. [La Plata 1](https://www.laplata1.com/2026-12-02/bianco-se-anota-en-la-carrera-por-la-gobernacion-ya-se-como-funciona-una-provincia-donde-esta-la-botonera-127423/) · [Código Baires](https://www.codigobaires.com.ar/2026-12-02/bianco-descarto-competir-por-fuera-del-peronismo-252195/)"
+      ],
+      [
+       "Agenda 2026",
+       "Anunció 7% para seguridad (junio) y 6% para estatales y docentes (octubre); presentó Presupuesto, financiamiento e Impositiva 2027 (16/11); defendió las PASO; balance de universidades en el CIN (19/11). [Hacemos Prensa](https://www.hacemosprensa.com/2026/11/carlos-carly-bianco-un-2026-al-frente.html)"
+      ],
+      [
+       "Esta semana",
+       "Aseguró que el aguinaldo de los estatales se paga antes del 24, con las cuentas al límite; «2027 es el año de la construcción política». (La Tecla, 14/12, y Radio Suárez, 9/12; las notas están en la pestaña Medios del tablero)."
+      ],
+      [
+       "Discurso",
+       "Kicillof es «la persona más formada para gobernar el país»; el plan económico de Milei es «pésimo». [Prensa Mercosur](https://prensamercosur.org/2026/12/01/bianco-el-plan-economico-del-gobierno-nacional-es-pesimo/)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "2. Qué dicen las encuestas",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "No lo miden todavía: la última encuesta de gobernador lo deja afuera de la lista.",
+      "El peronista mejor medido es Katopodis (19,4%); Santilli (LLA) lidera con 38%."
+     ],
+     "porque": [
+      "Primero tiene que ser conocido; recién después se discute si gusta o no."
+     ]
+    },
+    {
+     "t": "barras",
+     "titulo": "¿A quién preferís para gobernador en 2027? (lista cerrada)",
+     "sub": "Tres Punto Zero, 21 al 24 de noviembre de 2026, 1.520 casos, provincia de Buenos Aires",
+     "items": [
+      [
+       "Diego Santilli",
+       38.0
+      ],
+      [
+       "Gabriel Katopodis",
+       19.4
+      ],
+      [
+       "Wado de Pedro",
+       9.4
+      ],
+      [
+       "Jorge Ferraresi",
+       3.3
+      ],
+      [
+       "Julio Alak",
+       2.2
+      ],
+      [
+       "Federico Achával",
+       1.6
+      ],
+      [
+       "Ninguno",
+       16.3
+      ]
+     ]
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Pregunta abierta (sin lista)",
+      "%"
+     ],
+     "filas": [
+      [
+       "Diego Santilli",
+       "17,5"
+      ],
+      [
+       "Gabriel Katopodis",
+       "13,0"
+      ],
+      [
+       "Patricia Bullrich",
+       "10,5"
+      ],
+      [
+       "Sergio Massa",
+       "5,6"
+      ],
+      [
+       "Axel Kicillof",
+       "5,2"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fuente: [Perfil, 11/12/2026](https://www.perfil.com/politica/nueva-encuesta-electoral-bonaerense-de-pedro-katopodis-y-santilli-en-la-carrera-por-la-gobernacion-2027-aPT2A6W9DKOR). La gestión de Kicillof tiene 42,3% de aprobación en la provincia (misma encuesta)."
+    },
+    {
+     "t": "lectura",
+     "x": "La aprobación de la gestión provincial (42%) es su techo natural: si logra que lo asocien con esa gestión, parte con un piso mayor que el de cualquier otro aspirante del MDF."
+    }
+   ]
+  },
+  {
+   "titulo": "3. Qué dice la conversación",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "En 90 días el monitor registra 351 menciones de Bianco.",
+      "En comentarios, el tono es 65% negativo y 10% positivo; lo que más se dice entra en «El hombre de Kicillof» (41%).",
+      "Le gana en menciones a Katopodis (25) y a De Pedro (3), pero muchas veces como vocero: «Conferencias y vocería» aparece en 73 de sus textos."
+     ],
+     "porque": [
+      "Si su nombre aparece solo en notas de anuncios oficiales, la gente lo ve como vocero, no como candidato."
+     ]
+    },
+    {
+     "t": "barras",
+     "titulo": "Menciones frente a su competencia real",
+     "sub": "Medios, comentarios de YouTube y X, foto del 14/12/2026",
+     "items": [
+      [
+       "Carlos Bianco",
+       351
+      ],
+      [
+       "Gabriel Katopodis",
+       25
+      ],
+      [
+       "Diego Santilli",
+       14
+      ],
+      [
+       "Julio Alak",
+       11
+      ],
+      [
+       "Wado de Pedro",
+       3
+      ]
+     ],
+     "destacar": 1
+    },
+    {
+     "t": "barras",
+     "titulo": "Lo que más se dice de él (narrativas)",
+     "sub": "% de los textos que lo nombran",
+     "items": [
+      [
+       "El hombre de Kicillof",
+       40.6
+      ],
+      [
+       "Interna con La Cámpora",
+       40.6
+      ],
+      [
+       "Defensa de la provincia frente a Milei",
+       21.9
+      ],
+      [
+       "Burocracia / casta bonaerense",
+       3.1
+      ],
+      [
+       "Vocero que no se conoce",
+       1.6
+      ]
+     ]
+    },
+    {
+     "t": "barras",
+     "titulo": "Temas con los que aparece",
+     "sub": "% de los textos que lo nombran",
+     "items": [
+      [
+       "Gobernación 2027 y candidaturas",
+       22.8
+      ],
+      [
+       "Conferencias y vocería",
+       20.8
+      ],
+      [
+       "Pelea con Milei y fondos",
+       17.7
+      ],
+      [
+       "Salarios estatales, docentes y policía",
+       12.3
+      ],
+      [
+       "Interna peronista",
+       11.1
+      ],
+      [
+       "Presupuesto, deuda y Legislatura",
+       3.7
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Cada barra tiene el detalle y los textos de origen en las pestañas Qué dice la gente, Temas y Versus competencia."
+    }
+   ]
+  },
+  {
+   "titulo": "4. Cómo comunica",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "Comunica desde la conferencia del lunes y en streaming; no tiene una cuenta profesional de Instagram que el monitor pueda leer."
+     ],
+     "porque": [
+      "Sus rivales internos ya construyen perfil propio en redes; él depende de la cuenta del gobierno."
+     ]
+    },
+    {
+     "t": "tabla",
+     "cols": [
+      "Figura",
+      "Cuenta",
+      "Seguidores",
+      "Posteos 2026",
+      "Likes (mediana)",
+      "Promedio de likes por formato"
+     ],
+     "filas": [
+      [
+       "Diego Santilli",
+       "@diegosantilliok",
+       "231.381",
+       "11",
+       "4.531",
+       "reels 7.380, fotos 5.032, carrusels 4.406"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "En Facebook e Instagram, Carlos Bianco tiene 0 avisos políticos en 90 días (Biblioteca de Anuncios de Meta).",
+      "En Google, Fuerza Patria PBA gastó $92 millones en avisos políticos en 2025 contra $225 millones de La Libertad Avanza · PBA; en 2026 gastó $0 millones (pestaña Pauta en Google).",
+      "Su frase más citada de diciembre fue la de la «botonera»: buena para instalarlo, riesgosa si no se llena de contenido."
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "5. Riesgos",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "El riesgo principal es quedar como vocero eterno."
+     ],
+     "porque": [
+      "Los candidatos se definen antes de que empiece la campaña, por conocimiento."
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Desconocimiento:** no figura en las encuestas; Katopodis y De Pedro sí.",
+      "**La botonera como soberbia:** la frase puede leerse como «el que maneja los hilos».",
+      "**Malas noticias de gestión:** como vocero pone la cara por la inseguridad, IOMA o la deuda.",
+      "**Interna:** La Cámpora tiene candidato propio (De Pedro) y negocia en bloque."
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "6. Oportunidades",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "Tiene micrófono todas las semanas y la confianza de Kicillof."
+     ],
+     "porque": [
+      "Ningún otro aspirante tiene una tribuna fija como la conferencia de los lunes."
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Tribuna semanal:** recortar la conferencia en videos de 30 segundos.",
+      "**Universidades y municipios:** políticas que él presentó (54 centros universitarios, 83 municipios).",
+      "**Heredero de la gestión:** la gestión provincial tiene 42% de aprobación.",
+      "**Canal vacío en Google y Meta:** nadie del peronismo bonaerense pauta hoy."
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "7. Qué monitorear",
+   "bloques": [
+    {
+     "t": "qyp",
+     "que": [
+      "Cinco señales semanales en el tablero."
+     ],
+     "porque": [
+      "Miden si pasa de vocero a candidato."
+     ]
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Menciones de Bianco frente a Katopodis y De Pedro (Versus competencia).",
+      "Búsquedas de «Carlos Bianco» en Google Trends (Perfil).",
+      "Textos que lo nombran como candidato y no solo como vocero (Temas).",
+      "Encuestas que lo incluyan en la lista.",
+      "Pauta de Santilli y LLA en la provincia (Meta y Google)."
+     ]
+    }
+   ]
+  }
+ ],
+ "fuentes": [
+  "[La Plata 1, 2/12/2026: Bianco se anota para la gobernación](https://www.laplata1.com/2026-12-02/bianco-se-anota-en-la-carrera-por-la-gobernacion-ya-se-como-funciona-una-provincia-donde-esta-la-botonera-127423/)",
+  "[Código Baires, 2/12/2026: descartó ir por fuera del peronismo](https://www.codigobaires.com.ar/2026-12-02/bianco-descarto-competir-por-fuera-del-peronismo-252195/)",
+  "[Perfil, 11/12/2026: Tres Punto Zero, gobernador 2027](https://www.perfil.com/politica/nueva-encuesta-electoral-bonaerense-de-pedro-katopodis-y-santilli-en-la-carrera-por-la-gobernacion-2027-aPT2A6W9DKOR)",
+  "[Hacemos Prensa: el 2026 de Bianco](https://www.hacemosprensa.com/2026/11/carlos-carly-bianco-un-2026-al-frente.html)",
+  "[Prensa Mercosur, 1/12/2026: «el plan económico es pésimo»](https://prensamercosur.org/2026/12/01/bianco-el-plan-economico-del-gobierno-nacional-es-pesimo/)"
+ ],
+ "metodo": "Fuentes abiertas consultadas al 14/12/2026: prensa, encuestas publicadas, Google Noticias, comentarios públicos de YouTube, Google Trends, Wikipedia, Instagram y Biblioteca de Anuncios (API oficial de Meta), informe de transparencia de anuncios políticos de Google y una muestra de X (API paga, corrida manual). Lo marcado [DATO A CONFIRMAR] no se pudo verificar. Los bloques «Lectura», «En simple» y el Resumen Accionable son análisis, no datos.",
+ "descargas": [
+  {
+   "label": "Descargar PDF",
+   "archivo": "informe-carlos-bianco.pdf"
+  },
+  {
+   "label": "Descargar Word",
+   "archivo": "informe-carlos-bianco.docx"
+  }
+ ]
+}

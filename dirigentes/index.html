@@ -557,7 +557,8 @@ function qypLines(id){const FEM=(D.perfil||{}).genero==='f',G=(m,w)=>FEM?w:m,la=
     const ars=n=>n>=1e6?'$ '+(n/1e6).toLocaleString('es-AR',{maximumFractionDigits:0})+' millones':'$ '+fmt(n);
     const con=E.filter(e=>e!==me).sort((a,b)=>(b.ars_2025||0)-(a.ars_2025||0)),c0=con[0],act=E.filter(e=>e.ars_90d>0);
     pasa.push(me.ars_2025?`En 2025 ${esc(me.nombre)} gastó ${ars(me.ars_2025)} en avisos políticos de Google${c0&&c0.ars_2025>me.ars_2025?`; ${esc(c0.nombre)} gastó ${ars(c0.ars_2025)}`:''}.`:`${esc(me.nombre)} no tiene gasto registrado en avisos políticos de Google en 2025.`);
-    pasa.push(act.length?`En los últimos 90 días pautó ${act.map(e=>esc(e.nombre)).join(', ')}.`:`En los últimos 90 días nadie de la competencia pautó en Google: el canal está vacío hasta la campaña.`);
+    const lst=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' y '+a[a.length-1];
+    pasa.push(act.length?`En los últimos 90 días ${act.length>1?"pautaron":"pautó"} ${lst(act.map(e=>`${esc(e.nombre)} (${ars(e.ars_90d)})`))}.`:`En los últimos 90 días nadie de la competencia pautó en Google: el canal está vacío hasta la campaña.`);
     hacer=act.length&&!me.ars_90d?`Ver los avisos de ${esc(act[0].nombre)} en el Centro de Transparencia y preparar la respuesta antes de que arranque la campaña.`:`Tener listos avisos de búsqueda y YouTube para el arranque de la campaña de 2027: en 2025 ${c0&&c0.ars_2025>me.ars_2025?`${esc(c0.nombre)} gastó más`:'se gastó poco'} y Google es donde la gente busca al candidato.`;
     break}
   case 'cubo':{const T=window.Territorio&&Territorio.D;if(!T||!T.cubo)return null;const pts=T.cubo.puntos||{},me=pts[FA.name];if(!me)return null;
