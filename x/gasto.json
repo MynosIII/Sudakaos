@@ -1,6 +1,6 @@
 {
- "total_posts": 1794,
- "total_usd": 8.97,
+ "total_posts": 1844,
+ "total_usd": 9.22,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -55,6 +55,12 @@
    "usd": 0.48,
    "since_id": "2132476402200924620",
    "ultima": "2026-12-14T14:03:51Z"
+  },
+  "boca": {
+   "posts": 50,
+   "usd": 0.25,
+   "since_id": "2135700294419845537",
+   "ultima": "2026-12-23T18:19:35Z"
   }
  },
  "corridas": [
@@ -111,6 +117,12 @@
    "tablero": "larreta",
    "posts": 96,
    "usd": 0.48
+  },
+  {
+   "fecha": "2026-12-23T18:19:35Z",
+   "tablero": "boca",
+   "posts": 50,
+   "usd": 0.25
   }
  ]
 }
