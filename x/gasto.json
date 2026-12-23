@@ -1,6 +1,6 @@
 {
- "total_posts": 1844,
- "total_usd": 9.22,
+ "total_posts": 1963,
+ "total_usd": 9.815,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -57,10 +57,10 @@
    "ultima": "2026-12-14T14:03:51Z"
   },
   "boca": {
-   "posts": 50,
-   "usd": 0.25,
-   "since_id": "2135700294419845537",
-   "ultima": "2026-12-23T18:19:35Z"
+   "posts": 169,
+   "usd": 0.845,
+   "since_id": "2135803749150982262",
+   "ultima": "2026-12-23T18:28:20Z"
   }
  },
  "corridas": [
@@ -123,6 +123,12 @@
    "tablero": "boca",
    "posts": 50,
    "usd": 0.25
+  },
+  {
+   "fecha": "2026-12-23T18:28:20Z",
+   "tablero": "boca",
+   "posts": 119,
+   "usd": 0.595
   }
  ]
 }
