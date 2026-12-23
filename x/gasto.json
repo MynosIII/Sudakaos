@@ -1,6 +1,6 @@
 {
- "total_posts": 1963,
- "total_usd": 9.815,
+ "total_posts": 2502,
+ "total_usd": 12.51,
  "tableros": {
   "clark": {
    "posts": 9,
@@ -61,6 +61,42 @@
    "usd": 0.845,
    "since_id": "2135803749150982262",
    "ultima": "2026-12-23T18:28:20Z"
+  },
+  "informe_massa_massa": {
+   "posts": 129,
+   "usd": 0.645,
+   "since_id": "2135882608579891430",
+   "ultima": "2026-12-23T23:39:30Z"
+  },
+  "informe_massa_kicillof": {
+   "posts": 100,
+   "usd": 0.5,
+   "since_id": "2135882631996682746",
+   "ultima": "2026-12-23T23:39:31Z"
+  },
+  "informe_massa_milei": {
+   "posts": 100,
+   "usd": 0.5,
+   "since_id": "2135882774104117705",
+   "ultima": "2026-12-23T23:39:32Z"
+  },
+  "informe_massa_bullrich": {
+   "posts": 80,
+   "usd": 0.4,
+   "since_id": "2135882492825514277",
+   "ultima": "2026-12-23T23:39:33Z"
+  },
+  "informe_massa_grabois": {
+   "posts": 70,
+   "usd": 0.35,
+   "since_id": "2135880973610828246",
+   "ultima": "2026-12-23T23:39:33Z"
+  },
+  "informe_massa_centro": {
+   "posts": 60,
+   "usd": 0.3,
+   "since_id": "2135882517680947429",
+   "ultima": "2026-12-23T23:39:34Z"
   }
  },
  "corridas": [
@@ -129,6 +165,42 @@
    "tablero": "boca",
    "posts": 119,
    "usd": 0.595
+  },
+  {
+   "fecha": "2026-12-23T23:39:30Z",
+   "tablero": "informe_massa_massa",
+   "posts": 129,
+   "usd": 0.645
+  },
+  {
+   "fecha": "2026-12-23T23:39:31Z",
+   "tablero": "informe_massa_kicillof",
+   "posts": 100,
+   "usd": 0.5
+  },
+  {
+   "fecha": "2026-12-23T23:39:32Z",
+   "tablero": "informe_massa_milei",
+   "posts": 100,
+   "usd": 0.5
+  },
+  {
+   "fecha": "2026-12-23T23:39:33Z",
+   "tablero": "informe_massa_bullrich",
+   "posts": 80,
+   "usd": 0.4
+  },
+  {
+   "fecha": "2026-12-23T23:39:33Z",
+   "tablero": "informe_massa_grabois",
+   "posts": 70,
+   "usd": 0.35
+  },
+  {
+   "fecha": "2026-12-23T23:39:34Z",
+   "tablero": "informe_massa_centro",
+   "posts": 60,
+   "usd": 0.3
   }
  ]
 }
