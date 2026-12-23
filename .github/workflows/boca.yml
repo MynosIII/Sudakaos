@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       x:
-        description: 'Leer también X (pago, tope en x/config.json): si / no'
+        description: 'X (pago, tope en x/config.json): si = todo + X; solo = solo X y análisis; no'
         required: false
         default: 'no'
   # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
@@ -61,12 +61,14 @@ jobs:
           key: boca-store-${{ github.run_id }}
           restore-keys: boca-store-
       - name: Collect public sources
+        if: inputs.x != 'solo'
         run: timeout 1200 python boca/collect.py || echo "recolección cortada por tiempo"
       - name: Analyze
+        if: inputs.x != 'solo'
         run: python boca/analyze.py
       # X es pago: solo a mano (input x=si) y solo en main. Usa x/tableros.json["boca"] y el tope compartido.
       - name: Collect X (manual)
-        if: github.event_name == 'workflow_dispatch' && inputs.x == 'si' && github.ref_name == 'main'
+        if: github.event_name == 'workflow_dispatch' && (inputs.x == 'si' || inputs.x == 'solo') && github.ref_name == 'main'
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: |
@@ -75,7 +77,7 @@ jobs:
       # Formato único: el mismo motor que los tableros de dirigentes, sobre el almacén de este módulo
       - name: Analyze (formato único)
         run: |
-          timeout 300 python dirigentes/collect.py boca/tablero --solo extras || echo "wiki/trends cortado"
+          [ "${{ inputs.x }}" = solo ] || timeout 300 python dirigentes/collect.py boca/tablero --solo extras || echo "wiki/trends cortado"
           python dirigentes/analyze.py boca/tablero
       - name: Save store
         if: always()
