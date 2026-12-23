@@ -50,5 +50,11 @@
   "max_posts_por_corrida": 77,
   "tramos_dias": 7,
   "_nota": "Matías 2026-12-14: \"solo usá los créditos de API para nuevos\". Muestra repartida en 7 días; el saldo bajo el tope de x/config.json (USD 9,0) alcanzaba para ~310 posts entre los tres tableros nuevos. Solo corrida manual. 77 posts ≈ USD 0,39."
+ },
+ "boca": {
+  "query": "(\"Walter Klix\" OR Klix) -is:retweet -is:nullcast",
+  "max_posts": 60,
+  "max_posts_por_corrida": 60,
+  "_nota": "Matías 2026-12-23: informe de Walter Klix (vice, oposición a Riquelme). Primera corrida solo Klix; la segunda cambia la query a sus adversarios. Solo corrida manual desde 'Boca monitor' con x=si."
  }
 }

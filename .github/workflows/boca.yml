@@ -2,6 +2,11 @@ name: Boca monitor
 
 on:
   workflow_dispatch:
+    inputs:
+      x:
+        description: 'Leer también X (pago, tope en x/config.json): si / no'
+        required: false
+        default: 'no'
   # Pausado 2026-12-14 (Matías: solo se actualizan los tableros de activos.json). Para reactivar, descomentar.
   # schedule:
   #   - cron: '10 12 * * *'
@@ -59,6 +64,14 @@ jobs:
         run: timeout 1200 python boca/collect.py || echo "recolección cortada por tiempo"
       - name: Analyze
         run: python boca/analyze.py
+      # X es pago: solo a mano (input x=si) y solo en main. Usa x/tableros.json["boca"] y el tope compartido.
+      - name: Collect X (manual)
+        if: github.event_name == 'workflow_dispatch' && inputs.x == 'si' && github.ref_name == 'main'
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: |
+          python dirigentes/collect.py boca/tablero --solo x
+          cat boca/.store/tablero_status.json || true
       # Formato único: el mismo motor que los tableros de dirigentes, sobre el almacén de este módulo
       - name: Analyze (formato único)
         run: |
@@ -77,7 +90,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add boca/data/boca.json boca/data/textos.json boca/tablero/data
+          git add boca/data/boca.json boca/data/textos.json boca/tablero/data x/gasto.json
           if ! git diff --cached --quiet; then
             git commit -m 'Boca: actualizar agregados'
             for i in 1 2 3; do
