@@ -1,0 +1,11 @@
+{
+ "_nota": "Búsquedas puntuales en X para informes (no tableros). Se corren a mano con el workflow \"X informe\" y el slug. Mismo tope de gasto que los tableros (x/config.json).",
+ "massa": {
+  "massa": {"query": "(\"Sergio Massa\" OR @SergioMassa OR massismo OR massista) lang:es -is:retweet -is:nullcast", "max_posts": 120, "max_posts_por_corrida": 120, "tramos_dias": 6},
+  "kicillof": {"query": "(Kicillof OR @Kicillofok) lang:es -is:retweet -is:nullcast", "max_posts": 100, "tramos_dias": 5},
+  "milei": {"query": "(Milei OR @JMilei) lang:es -is:retweet -is:nullcast", "max_posts": 100, "tramos_dias": 5},
+  "bullrich": {"query": "(Bullrich OR @PatoBullrich) lang:es -is:retweet -is:nullcast", "max_posts": 80, "tramos_dias": 4},
+  "grabois": {"query": "(Grabois OR @JuanGrabois) lang:es -is:retweet -is:nullcast", "max_posts": 70},
+  "centro": {"query": "(\"Provincias Unidas\" OR Pullaro OR Llaryora OR \"Mauricio Macri\") lang:es -is:retweet -is:nullcast", "max_posts": 60}
+ }
+}

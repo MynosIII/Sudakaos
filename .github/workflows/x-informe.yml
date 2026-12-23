@@ -1,0 +1,48 @@
+name: X informe
+
+# Búsquedas puntuales en X para un informe (x/informes.json). Se corre a mano; mismo tope de gasto que los tableros.
+on:
+  workflow_dispatch:
+    inputs:
+      informe:
+        description: 'Slug del informe en x/informes.json (p. ej. massa)'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dirigentes-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  x:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+      INFORME: ${{ inputs.informe }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Buscar en X
+        run: |
+          case "$INFORME" in *[!a-z]*|'') echo "informe inválido"; exit 1;; esac
+          python x/informe.py "$INFORME"
+          cat x/gasto.json | head -5
+      - name: Commit
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "x/informes/$INFORME.json" x/gasto.json
+          if ! git diff --cached --quiet; then
+            git commit -m "X: informe $INFORME"
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+              sleep $((i * 5))
+            done
+            exit 1
+          fi
